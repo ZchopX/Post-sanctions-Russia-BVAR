@@ -1,0 +1,104 @@
+{
+  "branch_id": "fevd_dominance",
+  "selected_transition_window": 1,
+  "branch_result": {
+    "branch_id": "fevd_dominance",
+    "status": "FAILED",
+    "failure_reason": "FEVD_DOMINANCE_THRESHOLD_NOT_MET: posterior median FEVD shares fell below 0.25 for monetary->i.",
+    "selected_transition_window": 1,
+    "artifact_path": "reports/robustness/fevd_dominance.json",
+    "diagnostic_summary": {
+      "accepted_structural_draw_count": 900,
+      "checked_mapping_count": 4,
+      "failing_mapping_count": 1,
+      "minimum_median_share": 0.05937028446246158,
+      "decision_statistic": "median_share",
+      "threshold": 0.25,
+      "horizon": 12
+    }
+  },
+  "decision_rule": {
+    "decision_statistic": "median_share",
+    "horizon": 12,
+    "threshold": 0.25,
+    "locked_mapping": [
+      {
+        "shock_name": "supply",
+        "variable_name": "pi"
+      },
+      {
+        "shock_name": "monetary",
+        "variable_name": "i"
+      },
+      {
+        "shock_name": "demand",
+        "variable_name": "y"
+      },
+      {
+        "shock_name": "fx",
+        "variable_name": "ex"
+      }
+    ]
+  },
+  "mapping_records": [
+    {
+      "shock_name": "supply",
+      "variable_name": "pi",
+      "horizon": 12,
+      "threshold": 0.25,
+      "draw_count": 900,
+      "pass_draw_count": 720,
+      "pass_draw_share": 0.8,
+      "min_share": 0.006632191179074626,
+      "max_share": 0.8670965630719534,
+      "mean_share": 0.4426178988048835,
+      "median_share": 0.4609053006479964,
+      "all_draws_pass": false
+    },
+    {
+      "shock_name": "monetary",
+      "variable_name": "i",
+      "horizon": 12,
+      "threshold": 0.25,
+      "draw_count": 900,
+      "pass_draw_count": 72,
+      "pass_draw_share": 0.08,
+      "min_share": 0.0031925322926586704,
+      "max_share": 0.6464561960319012,
+      "mean_share": 0.09520043535117984,
+      "median_share": 0.05937028446246158,
+      "all_draws_pass": false
+    },
+    {
+      "shock_name": "demand",
+      "variable_name": "y",
+      "horizon": 12,
+      "threshold": 0.25,
+      "draw_count": 900,
+      "pass_draw_count": 659,
+      "pass_draw_share": 0.7322222222222222,
+      "min_share": 0.004348981487098279,
+      "max_share": 0.9472324807174274,
+      "mean_share": 0.4030057167754823,
+      "median_share": 0.3906001227297022,
+      "all_draws_pass": false
+    },
+    {
+      "shock_name": "fx",
+      "variable_name": "ex",
+      "horizon": 12,
+      "threshold": 0.25,
+      "draw_count": 900,
+      "pass_draw_count": 733,
+      "pass_draw_share": 0.8144444444444444,
+      "min_share": 0.007090315839339202,
+      "max_share": 0.9441483145042899,
+      "mean_share": 0.5185464608059531,
+      "median_share": 0.5626757047198405,
+      "all_draws_pass": false
+    }
+  ],
+  "artifact_paths": {
+    "detail_json": "reports/robustness/fevd_dominance.json"
+  }
+}

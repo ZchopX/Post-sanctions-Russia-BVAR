@@ -1,0 +1,37 @@
+# Python bytecode and cache directories
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Pytest cache
+.pytest_cache/
+
+# Local virtual environments
+.venv/
+.venv-test/
+.conda/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+
+# JavaScript dependencies
+node_modules/
+
+# Local temp workdirs and scratch outputs
+.tmp*/
+temp_*/
+
+# Generated run outputs: keep only the published 2000-* result folders
+artifacts/runs/*
+!artifacts/runs/2000-cnyrub-brent/
+!artifacts/runs/2000-cnyrub-brent/**
+!artifacts/runs/2000-neer/
+!artifacts/runs/2000-neer/**
+!artifacts/runs/2000-neer-brent/
+!artifacts/runs/2000-neer-brent/**
+!artifacts/runs/2000-usdrub-brent/
+!artifacts/runs/2000-usdrub-brent/**

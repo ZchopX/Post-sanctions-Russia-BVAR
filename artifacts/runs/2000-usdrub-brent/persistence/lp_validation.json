@@ -1,0 +1,14 @@
+{
+  "phase": "phase7_persistence_estimation",
+  "run_id": "2000-usdrub-brent",
+  "lp_validation_status": "UNRESOLVED_METHODOLOGY",
+  "executed": false,
+  "reason": "LP validation remains unresolved because the current repo does not yet provide a locked persistence target, a persisted structural shock series, and a sign-restriction draw-collapse rule.",
+  "selected_transition_window": 1,
+  "missing_inputs": [
+    "persisted_structural_shock_series",
+    "time_varying_persistence_target",
+    "sign_restriction_draw_collapse_rule"
+  ],
+  "linked_issue_path": ".agent/reviews/phase-7-persistence-lp-integration-issue.md"
+}

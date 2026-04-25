@@ -1,0 +1,121 @@
+data:
+  sample_start: 2015-01
+  sample_end: 2025-12
+  sources:
+    primary_workbook: Data/all_data.xlsx
+    primary_sheet: alldata
+  columns:
+    date: DATE
+    cpi: CPI
+    ruonia: RUONIA
+    activity: IND
+    neer: NEER_BIS_2000
+    rubusd: RUBUSD
+    rubcny: RUBCNY
+    brent: Brent
+  qc:
+    outlier_method: zscore
+    outlier_zscore_threshold: 3.0
+    seasonality_alpha: 0.05
+    raw_seasonality_eligible_series:
+    - cpi_raw
+    - activity_raw
+    residual_seasonality_alpha: 0.05
+    stationarity_alpha: 0.05
+    stationarity_checked_variables:
+    - pi
+    - i
+    - y
+    - ex
+    rscript_cmd: Rscript
+    write_markdown_report: true
+model:
+  break_date: 2022-03
+  exchange_rate_variant: cnyrub
+  baseline_lag: 2
+  posterior_draws: 2000
+  robustness_lags:
+  - 3
+  - 4
+  - 6
+  transition_window_candidates:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 6
+  - 9
+  - 12
+robustness:
+  fevd:
+    enabled: true
+    horizon: 12
+    threshold: 0.25
+  stan:
+    enabled: true
+  stan_sensitivity:
+    enabled: false
+  brent_exogenous:
+    enabled: true
+    transform: diff_log_100
+    exogenous_tightness_multiplier: 1.0
+structural:
+  irf_horizon: 48
+  max_rotation_attempts_per_draw: 1000
+erpt:
+  report_horizons:
+  - 3
+  - 6
+  - 12
+  - 24
+  - 48
+  cumulative_denominator_floor_pp: 0.1
+persistence:
+  p_max: 12
+  bootstrap_replications: 2000
+phase9:
+  rolling_persistence:
+    windows:
+    - 36
+    - 48
+    bootstrap_replications: 250
+  anchor_erpt:
+    trailing_window_months: 60
+    fixed_anchor_end_dates:
+    - 2021-12
+    - 2022-12
+    - 2024-12
+    include_latest_available_anchor: true
+    report_horizons:
+    - 3
+    - 6
+    - 12
+    - 24
+random:
+  seed: 20260308
+artifacts:
+  root_dir: artifacts
+  subdirs:
+  - data
+  - models
+  - irf
+  - erpt
+  - persistence
+  - reports
+warnings:
+  codes:
+  - WARN_ERPT_DENOM_SMALL
+  - WARN_ERPT_EFFECTIVE_SAMPLE
+  - WARN_PERSISTENCE_HALF_LIFE_UNDEFINED
+  - WARN_PERSISTENCE_LP_UNRESOLVED
+tvp:
+  enabled: false
+  lag_order: 2
+  backend: bvarsv_rscript
+  rscript_cmd: Rscript
+  mcmc:
+    seed: 20260308
+    chains: 4
+    iter_warmup: 500
+    iter_sampling: 250
+    thin: 1

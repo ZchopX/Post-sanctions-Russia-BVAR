@@ -1,0 +1,10 @@
+Phase 11 Notebook Runner
+run_id: 2000-neer
+config_path: D:/PythonProjects/AI_BVAR/config/settings.yaml
+execution_mode: reuse_existing_run
+notebook_source_path: D:/PythonProjects/AI_BVAR/main.ipynb
+notebook_execution_succeeded: true
+helper_phase11_status: COMPLETED
+helper_phase10_status: COMPLETED
+helper_failure_reason: None
+posthoc_artifacts: {"fevd_results": "reports/fevd/fevd_results.json", "fevd_summary_table": "reports/fevd/fevd_summary_table.csv", "fevd_draws": "reports/fevd/fevd_draws.npz", "fevd_figure_h3": "reports/fevd/figures/fevd_h3.png", "fevd_figure_h6": "reports/fevd/figures/fevd_h6.png", "fevd_figure_h12": "reports/fevd/figures/fevd_h12.png"}

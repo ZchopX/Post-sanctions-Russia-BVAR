@@ -1,0 +1,203 @@
+{
+  "exchange_rate_variant": "baseline",
+  "exchange_rate_source_column": "NEER_BIS_2000",
+  "exchange_rate_formula": "-100 * Delta log(NEER_BIS_2000)",
+  "exchange_rate_positive_direction": "Positive ex means RUB depreciation; NEER appreciation is inverted by construction.",
+  "calibration_method": "empirical_bayes_marginal_likelihood",
+  "selected_overall_tightness": 0.39999999999999997,
+  "selected_log_marginal_likelihood": -401.5039525171726,
+  "grid_points": [
+    {
+      "overall_tightness": 0.05,
+      "log_marginal_likelihood": -423.83058887483594
+    },
+    {
+      "overall_tightness": 0.1,
+      "log_marginal_likelihood": -416.17826757087914
+    },
+    {
+      "overall_tightness": 0.15,
+      "log_marginal_likelihood": -409.873276279493
+    },
+    {
+      "overall_tightness": 0.2,
+      "log_marginal_likelihood": -405.77830921464397
+    },
+    {
+      "overall_tightness": 0.25,
+      "log_marginal_likelihood": -403.4205764791958
+    },
+    {
+      "overall_tightness": 0.3,
+      "log_marginal_likelihood": -402.18447540158377
+    },
+    {
+      "overall_tightness": 0.35,
+      "log_marginal_likelihood": -401.63479200877805
+    },
+    {
+      "overall_tightness": 0.39999999999999997,
+      "log_marginal_likelihood": -401.5039525171726
+    },
+    {
+      "overall_tightness": 0.44999999999999996,
+      "log_marginal_likelihood": -401.63367637358976
+    },
+    {
+      "overall_tightness": 0.49999999999999994,
+      "log_marginal_likelihood": -401.9306072714767
+    },
+    {
+      "overall_tightness": 0.5499999999999999,
+      "log_marginal_likelihood": -402.3389259804644
+    },
+    {
+      "overall_tightness": 0.6,
+      "log_marginal_likelihood": -402.82444192760136
+    },
+    {
+      "overall_tightness": 0.65,
+      "log_marginal_likelihood": -403.36551417013106
+    },
+    {
+      "overall_tightness": 0.7,
+      "log_marginal_likelihood": -403.94787991359476
+    },
+    {
+      "overall_tightness": 0.75,
+      "log_marginal_likelihood": -404.56169585929524
+    },
+    {
+      "overall_tightness": 0.7999999999999999,
+      "log_marginal_likelihood": -405.19983308822555
+    },
+    {
+      "overall_tightness": 0.85,
+      "log_marginal_likelihood": -405.8568850651252
+    },
+    {
+      "overall_tightness": 0.9,
+      "log_marginal_likelihood": -406.5285835439664
+    },
+    {
+      "overall_tightness": 0.95,
+      "log_marginal_likelihood": -407.2114491262537
+    },
+    {
+      "overall_tightness": 1.0,
+      "log_marginal_likelihood": -407.90257759878193
+    },
+    {
+      "overall_tightness": 1.0499999999999998,
+      "log_marginal_likelihood": -408.599505345332
+    },
+    {
+      "overall_tightness": 1.0999999999999999,
+      "log_marginal_likelihood": -409.30012117833144
+    },
+    {
+      "overall_tightness": 1.15,
+      "log_marginal_likelihood": -410.0026057278941
+    },
+    {
+      "overall_tightness": 1.2,
+      "log_marginal_likelihood": -410.705387466774
+    },
+    {
+      "overall_tightness": 1.25,
+      "log_marginal_likelihood": -411.4071090353625
+    },
+    {
+      "overall_tightness": 1.3,
+      "log_marginal_likelihood": -412.1066001818954
+    },
+    {
+      "overall_tightness": 1.3499999999999999,
+      "log_marginal_likelihood": -412.8028551652287
+    },
+    {
+      "overall_tightness": 1.4,
+      "log_marginal_likelihood": -413.4950133509209
+    },
+    {
+      "overall_tightness": 1.45,
+      "log_marginal_likelihood": -414.18234223882837
+    },
+    {
+      "overall_tightness": 1.5,
+      "log_marginal_likelihood": -414.86422245037113
+    },
+    {
+      "overall_tightness": 1.5499999999999998,
+      "log_marginal_likelihood": -415.540134368399
+    },
+    {
+      "overall_tightness": 1.5999999999999999,
+      "log_marginal_likelihood": -416.2096462158644
+    },
+    {
+      "overall_tightness": 1.65,
+      "log_marginal_likelihood": -416.87240341248116
+    },
+    {
+      "overall_tightness": 1.7,
+      "log_marginal_likelihood": -417.5281190791409
+    },
+    {
+      "overall_tightness": 1.75,
+      "log_marginal_likelihood": -418.1765655782849
+    },
+    {
+      "overall_tightness": 1.7999999999999998,
+      "log_marginal_likelihood": -418.8175669904974
+    },
+    {
+      "overall_tightness": 1.8499999999999999,
+      "log_marginal_likelihood": -419.4509924363949
+    },
+    {
+      "overall_tightness": 1.9,
+      "log_marginal_likelihood": -420.07675016011126
+    },
+    {
+      "overall_tightness": 1.95,
+      "log_marginal_likelihood": -420.69478229715946
+    },
+    {
+      "overall_tightness": 2.0,
+      "log_marginal_likelihood": -421.3050602555966
+    }
+  ],
+  "locked_hyperparameters": {
+    "lambda_cross": 0.5,
+    "alpha": 2.0,
+    "intercept_variance": 1000000.0,
+    "ruonia_own_first_lag_prior_mean": 1.0,
+    "other_own_first_lag_prior_mean": 0.0
+  },
+  "innovation_scales": {
+    "pi": 0.1744881928361517,
+    "i": 0.3527137861958017,
+    "y": 0.8659937352495405,
+    "ex": 3.5281256555748017
+  },
+  "sample_metadata": {
+    "sample_start_date": "2015-02-28",
+    "sample_end_date": "2022-02-28",
+    "raw_row_count": 85,
+    "effective_rows_after_lags": 83,
+    "lag_order": 2,
+    "variable_order": [
+      "pi",
+      "i",
+      "y",
+      "ex"
+    ],
+    "break_date": "2022-03",
+    "seed": 20260308
+  },
+  "prior_variance_assumption_provenance": {
+    "path": ".agent/references/Phase3_Minnesota_Prior_Assumption_2026-03-14.md",
+    "purpose": "Current-execution provenance for the unresolved initial pre-break coefficient-level Minnesota prior variance detail."
+  }
+}

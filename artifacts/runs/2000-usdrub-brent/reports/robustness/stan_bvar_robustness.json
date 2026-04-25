@@ -1,0 +1,26 @@
+{
+  "branch_id": "stan_bvar_robustness",
+  "selected_transition_window": 1,
+  "branch_result": {
+    "branch_id": "stan_bvar_robustness",
+    "status": "FAILED_RUNTIME_BACKEND",
+    "failure_reason": "STAN_BACKEND_EXECUTION_FAILURE: Argument \"refresh\" must be a positive integer value, found 0.",
+    "selected_transition_window": 1,
+    "artifact_path": "reports/robustness/stan_bvar_robustness.json",
+    "diagnostic_summary": {
+      "backend": "cmdstanpy"
+    }
+  },
+  "execution_stage": "sample",
+  "reference": {
+    "path": ".agent/references/Locked_Open_Decisions_Addendum_2026-03-08.md",
+    "section": "8) Stan Prior Specification and Diagnostics Thresholds"
+  },
+  "diagnostics_summary": {
+    "backend": "cmdstanpy"
+  },
+  "raw_metrics": null,
+  "artifact_paths": {
+    "detail_json": "reports/robustness/stan_bvar_robustness.json"
+  }
+}

@@ -1,0 +1,2 @@
+warning_code,regime,metric_type,affected_draws,total_draws,affected_share,valid_draws,valid_draws_share,detail,timestamp
+WARN_PERSISTENCE_LP_UNRESOLVED,,,,,,,,"LP validation remains unresolved because the current repo does not yet provide a locked persistence target, a persisted structural shock series, and a sign-restriction draw-collapse rule.",2026-04-20T06:44:36.797580+00:00

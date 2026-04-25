@@ -1,0 +1,165 @@
+{
+  "phase": "phase8_robustness_suite",
+  "run_id": "2000-usdrub-brent",
+  "phase8_status": "FAILED_REQUIRED_BRANCHES",
+  "failure_reason": "fevd_dominance: FEVD_DOMINANCE_THRESHOLD_NOT_MET: posterior median FEVD shares fell below 0.25 for monetary->i. | stan_bvar_robustness: STAN_BACKEND_EXECUTION_FAILURE: Argument \"refresh\" must be a positive integer value, found 0.",
+  "required_branch_failures": [
+    "fevd_dominance",
+    "stan_bvar_robustness"
+  ],
+  "selected_transition_window": 1,
+  "branch_results": [
+    {
+      "branch_id": "lag_p3",
+      "status": "PASSED",
+      "failure_reason": null,
+      "selected_transition_window": 1,
+      "artifact_path": "reports/robustness/lag_p3.json",
+      "diagnostic_summary": {
+        "lag_order": 3,
+        "ruonia_first_difference": false,
+        "nonlinear_mode": "none",
+        "pre_break_row_count": 85,
+        "post_break_row_count": 45,
+        "selected_transition_window": 1,
+        "pre_break_structural_draw_count": 1790,
+        "post_break_structural_draw_count": 1094,
+        "selected_tightness": 0.49999999999999994
+      }
+    },
+    {
+      "branch_id": "lag_p4",
+      "status": "PASSED",
+      "failure_reason": null,
+      "selected_transition_window": 1,
+      "artifact_path": "reports/robustness/lag_p4.json",
+      "diagnostic_summary": {
+        "lag_order": 4,
+        "ruonia_first_difference": false,
+        "nonlinear_mode": "none",
+        "pre_break_row_count": 85,
+        "post_break_row_count": 45,
+        "selected_transition_window": 1,
+        "pre_break_structural_draw_count": 1504,
+        "post_break_structural_draw_count": 1281,
+        "selected_tightness": 0.5499999999999999
+      }
+    },
+    {
+      "branch_id": "lag_p6",
+      "status": "PASSED",
+      "failure_reason": null,
+      "selected_transition_window": 1,
+      "artifact_path": "reports/robustness/lag_p6.json",
+      "diagnostic_summary": {
+        "lag_order": 6,
+        "ruonia_first_difference": false,
+        "nonlinear_mode": "none",
+        "pre_break_row_count": 85,
+        "post_break_row_count": 45,
+        "selected_transition_window": 1,
+        "pre_break_structural_draw_count": 1388,
+        "post_break_structural_draw_count": 1318,
+        "selected_tightness": 0.5499999999999999
+      }
+    },
+    {
+      "branch_id": "fevd_dominance",
+      "status": "FAILED",
+      "failure_reason": "FEVD_DOMINANCE_THRESHOLD_NOT_MET: posterior median FEVD shares fell below 0.25 for monetary->i.",
+      "selected_transition_window": 1,
+      "artifact_path": "reports/robustness/fevd_dominance.json",
+      "diagnostic_summary": {
+        "accepted_structural_draw_count": 900,
+        "checked_mapping_count": 4,
+        "failing_mapping_count": 1,
+        "minimum_median_share": 0.05937028446246158,
+        "decision_statistic": "median_share",
+        "threshold": 0.25,
+        "horizon": 12
+      }
+    },
+    {
+      "branch_id": "ruonia_first_difference",
+      "status": "PASSED",
+      "failure_reason": null,
+      "selected_transition_window": 1,
+      "artifact_path": "reports/robustness/ruonia_first_difference.json",
+      "diagnostic_summary": {
+        "lag_order": 2,
+        "ruonia_first_difference": true,
+        "nonlinear_mode": "none",
+        "pre_break_row_count": 84,
+        "post_break_row_count": 45,
+        "selected_transition_window": 1,
+        "pre_break_structural_draw_count": 1980,
+        "post_break_structural_draw_count": 2000,
+        "selected_tightness": 0.49999999999999994
+      }
+    },
+    {
+      "branch_id": "nonlinear_exchange_rate_lags",
+      "status": "PASSED",
+      "failure_reason": null,
+      "selected_transition_window": 1,
+      "artifact_path": "reports/robustness/nonlinear_exchange_rate_lags.json",
+      "diagnostic_summary": {
+        "lag_order": 2,
+        "ruonia_first_difference": false,
+        "nonlinear_mode": "exchange_rate_only",
+        "pre_break_row_count": 85,
+        "post_break_row_count": 45,
+        "selected_transition_window": 1,
+        "pre_break_structural_draw_count": 1765,
+        "post_break_structural_draw_count": 528,
+        "selected_tightness": 0.25
+      }
+    },
+    {
+      "branch_id": "nonlinear_all_lags",
+      "status": "PASSED",
+      "failure_reason": null,
+      "selected_transition_window": 1,
+      "artifact_path": "reports/robustness/nonlinear_all_lags.json",
+      "diagnostic_summary": {
+        "lag_order": 2,
+        "ruonia_first_difference": false,
+        "nonlinear_mode": "all_lags",
+        "pre_break_row_count": 85,
+        "post_break_row_count": 45,
+        "selected_transition_window": 1,
+        "pre_break_structural_draw_count": 64,
+        "post_break_structural_draw_count": 425,
+        "selected_tightness": 0.2
+      }
+    },
+    {
+      "branch_id": "brent_exogenous_varx",
+      "status": "PASSED",
+      "failure_reason": null,
+      "selected_transition_window": 1,
+      "artifact_path": "reports/robustness/brent_exogenous_varx.json",
+      "diagnostic_summary": {
+        "lag_order": 2,
+        "ruonia_first_difference": false,
+        "nonlinear_mode": "none",
+        "pre_break_row_count": 85,
+        "post_break_row_count": 45,
+        "selected_transition_window": 1,
+        "pre_break_structural_draw_count": 1928,
+        "post_break_structural_draw_count": 820,
+        "selected_tightness": 0.35
+      }
+    },
+    {
+      "branch_id": "stan_bvar_robustness",
+      "status": "FAILED_RUNTIME_BACKEND",
+      "failure_reason": "STAN_BACKEND_EXECUTION_FAILURE: Argument \"refresh\" must be a positive integer value, found 0.",
+      "selected_transition_window": 1,
+      "artifact_path": "reports/robustness/stan_bvar_robustness.json",
+      "diagnostic_summary": {
+        "backend": "cmdstanpy"
+      }
+    }
+  ]
+}

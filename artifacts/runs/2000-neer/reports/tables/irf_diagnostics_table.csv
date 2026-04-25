@@ -1,0 +1,9 @@
+surface_id,transition_window,artifact_path,reduced_form_draw_count,sign_accepted_draw_count,sign_acceptance_rate,stability_pass_draw_count,stability_pass_rate,conditional_stability_pass_rate_given_sign_acceptance,fully_accepted_structural_draw_count,sign_rejected_draw_count,stability_rejected_draw_count,zero_acceptance_flag,adequacy_status,adequacy_threshold_rule,excluded_from_ranking
+pre_break,,pre_break_structural_irfs.npz,2000,2000,1.0,1965,0.9825,0.9825,1965,0,35,False,,,
+post_break_candidate,0.0,post_break_candidate_irfs/d_0.npz,2000,2000,1.0,783,0.3915,0.3915,783,0,1217,False,OK,effective_rows_after_lags < regressors_per_equation,False
+post_break_candidate,1.0,post_break_candidate_irfs/d_1.npz,2000,2000,1.0,886,0.443,0.443,886,0,1114,False,OK,effective_rows_after_lags < regressors_per_equation,False
+post_break_candidate,2.0,post_break_candidate_irfs/d_2.npz,2000,2000,1.0,794,0.397,0.397,794,0,1206,False,OK,effective_rows_after_lags < regressors_per_equation,False
+post_break_candidate,3.0,post_break_candidate_irfs/d_3.npz,2000,2000,1.0,830,0.415,0.415,830,0,1170,False,OK,effective_rows_after_lags < regressors_per_equation,False
+post_break_candidate,6.0,post_break_candidate_irfs/d_6.npz,2000,2000,1.0,814,0.407,0.407,814,0,1186,False,OK,effective_rows_after_lags < regressors_per_equation,False
+post_break_candidate,9.0,post_break_candidate_irfs/d_9.npz,2000,2000,1.0,822,0.411,0.411,822,0,1178,False,OK,effective_rows_after_lags < regressors_per_equation,False
+post_break_candidate,12.0,post_break_candidate_irfs/d_12.npz,2000,2000,1.0,825,0.4125,0.4125,825,0,1175,False,OK,effective_rows_after_lags < regressors_per_equation,False

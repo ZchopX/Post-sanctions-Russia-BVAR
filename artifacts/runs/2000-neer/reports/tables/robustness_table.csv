@@ -1,0 +1,10 @@
+branch_id,status,failure_reason,selected_transition_window,artifact_path
+lag_p3,PASSED,,1,reports/robustness/lag_p3.json
+lag_p4,PASSED,,1,reports/robustness/lag_p4.json
+lag_p6,PASSED,,1,reports/robustness/lag_p6.json
+fevd_dominance,FAILED,FEVD_DOMINANCE_THRESHOLD_NOT_MET: posterior median FEVD shares fell below 0.25 for monetary->i.,1,reports/robustness/fevd_dominance.json
+ruonia_first_difference,PASSED,,1,reports/robustness/ruonia_first_difference.json
+nonlinear_exchange_rate_lags,PASSED,,1,reports/robustness/nonlinear_exchange_rate_lags.json
+nonlinear_all_lags,PASSED,,1,reports/robustness/nonlinear_all_lags.json
+brent_exogenous_varx,SKIPPED_DISABLED,,1,
+stan_bvar_robustness,FAILED_RUNTIME_BACKEND,"STAN_BACKEND_EXECUTION_FAILURE: Argument ""refresh"" must be a positive integer value, found 0.",1,reports/robustness/stan_bvar_robustness.json

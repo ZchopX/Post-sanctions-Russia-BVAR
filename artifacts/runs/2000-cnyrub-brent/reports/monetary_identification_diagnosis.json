@@ -1,0 +1,160 @@
+{
+  "phase": "phase10_final_reporting_package",
+  "run_id": "2000-cnyrub-brent",
+  "selected_transition_window": 9,
+  "source_artifacts": {
+    "selected_post_break_irfs": "irf/post_break_candidate_irfs/d_9.npz",
+    "phase4_diagnostics": "irf/irf_diagnostics.json",
+    "phase8_robustness_matrix": "reports/robustness_matrix.json"
+  },
+  "decision_context": {
+    "regime": "post_break_selected",
+    "decision_statistic": "median_share",
+    "description": "Descriptive diagnosis for the selected post-break monetary FEVD mapping."
+  },
+  "monetary_target_mapping": {
+    "shock_name": "monetary",
+    "variable_name": "i"
+  },
+  "accepted_structural_draw_count": 966,
+  "threshold_horizon": 12,
+  "threshold_value": 0.25,
+  "monetary_to_i_summary": {
+    "mean_share": 0.11612935251129146,
+    "median_share": 0.08152227606231188,
+    "min_share": 0.0017531367080410138,
+    "max_share": 0.6282463535715548,
+    "pass_draw_count": 127,
+    "pass_draw_share": 0.13146997929606624
+  },
+  "i_owner_distribution": [
+    {
+      "shock_name": "supply",
+      "owner_draw_count": 98,
+      "owner_draw_share": 0.10144927536231885
+    },
+    {
+      "shock_name": "monetary",
+      "owner_draw_count": 36,
+      "owner_draw_share": 0.037267080745341616
+    },
+    {
+      "shock_name": "demand",
+      "owner_draw_count": 547,
+      "owner_draw_share": 0.5662525879917184
+    },
+    {
+      "shock_name": "fx",
+      "owner_draw_count": 285,
+      "owner_draw_share": 0.2950310559006211
+    }
+  ],
+  "monetary_cross_loading_summary": {
+    "pi": {
+      "variable_name": "pi",
+      "mean_share": 0.0828910404973582,
+      "median_share": 0.03883432047405776,
+      "min_share": 0.00044950327330265294,
+      "max_share": 0.778232460228615
+    },
+    "y": {
+      "variable_name": "y",
+      "mean_share": 0.186411542714707,
+      "median_share": 0.10911673737268923,
+      "min_share": 0.0006979289731874694,
+      "max_share": 0.9430129836683151
+    },
+    "ex": {
+      "variable_name": "ex",
+      "mean_share": 0.16754049362044862,
+      "median_share": 0.09445090656204569,
+      "min_share": 0.0005367888406257945,
+      "max_share": 0.9669073081186668
+    }
+  },
+  "monetary_failure_summary": {
+    "below_threshold_draw_count": 839,
+    "below_threshold_draw_share": 0.8685300207039337,
+    "outcompeted_draw_count": 930,
+    "outcompeted_draw_share": 0.9627329192546584,
+    "median_competitor_gap": -0.43608737645459583,
+    "mean_competitor_gap": -0.41545673925633075,
+    "cross_loading_outcomes": {
+      "pi": {
+        "exceeds_target_draw_count": 423,
+        "exceeds_target_draw_share": 0.43788819875776397
+      },
+      "y": {
+        "exceeds_target_draw_count": 520,
+        "exceeds_target_draw_share": 0.5383022774327122
+      },
+      "ex": {
+        "exceeds_target_draw_count": 501,
+        "exceeds_target_draw_share": 0.5186335403726708
+      }
+    }
+  },
+  "interpretation_flags": {
+    "monetary_target_not_dominant": true,
+    "thin_structural_draw_surface": false,
+    "fx_outcompetes_monetary_in_i": true,
+    "demand_outcompetes_monetary_in_i": true
+  },
+  "selected_candidate_quality_summary": {
+    "selection_score": {
+      "mean": 0.3637512656108879,
+      "min": -1.0390296162914212,
+      "max": 2.6067149410031853
+    },
+    "own_target_share_sum": {
+      "mean": 1.127194865003141,
+      "min": 0.07432282628019223,
+      "max": 2.7467005121036108
+    },
+    "primary_cross_loading_penalty": {
+      "mean": 0.5591060771494293,
+      "min": 0.044795403499482266,
+      "max": 1.5475080716343674
+    },
+    "secondary_cross_loading_penalty": {
+      "mean": 0.817350088971295,
+      "min": 0.10657274910857872,
+      "max": 1.7246560736895566
+    },
+    "fx_to_ex_share": {
+      "mean": 0.4539593323023757,
+      "min": 0.003040886021522444,
+      "max": 0.9458390374241568
+    },
+    "demand_to_y_share": {
+      "mean": 0.1695845015769001,
+      "min": 0.00269722708548893,
+      "max": 0.9014428422290868
+    },
+    "fx_to_y_share": {
+      "mean": 0.22007875679028094,
+      "min": 0.0017137802110774802,
+      "max": 0.8353273667637557
+    },
+    "demand_to_ex_share": {
+      "mean": 0.3390273203591483,
+      "min": 0.01054077406819483,
+      "max": 0.8741046839719685
+    },
+    "fx_demand_separation_gap": {
+      "mean": 0.06443775672984652,
+      "min": -1.2939723304979327,
+      "max": 1.5847356044137002
+    }
+  },
+  "rotation_search_summary": {
+    "mean_attempts_used": 476.8175,
+    "admissible_candidate_total": 15793,
+    "stable_candidate_total": 7364,
+    "mean_admissible_candidates_per_draw": 7.8965,
+    "mean_admissible_candidates_per_sign_accepted_draw": 7.8965,
+    "mean_stable_candidates_per_sign_accepted_draw": 3.682,
+    "refinement_attempted_draw_count": 163,
+    "selected_from_refinement_draw_count": 12
+  }
+}

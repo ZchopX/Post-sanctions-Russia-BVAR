@@ -1,0 +1,502 @@
+{
+  "sample_window": {
+    "start": "2015-01-31",
+    "end": "2025-12-31"
+  },
+  "formulas": {
+    "pi": "CPI - 100",
+    "i": "RUONIA",
+    "y": "IND",
+    "ex": "+100 * Delta log(RUBCNY)"
+  },
+  "raw_series_inputs": {
+    "pi": "cpi_raw (seasonally adjusted upstream when policy applies)",
+    "i": "ruonia_raw (never seasonally adjusted by policy)",
+    "y": "activity_raw (seasonally adjusted upstream when policy applies)",
+    "ex": "rubcny_raw (never seasonally adjusted by policy)"
+  },
+  "exchange_rate_variant": "cnyrub",
+  "selected_exchange_rate_source_column": "RUBCNY",
+  "selected_exchange_rate_raw_frame_column": "rubcny_raw",
+  "selected_exchange_rate_formula": "+100 * Delta log(RUBCNY)",
+  "selected_exchange_rate_positive_direction": "Positive ex means RUB depreciation; a higher RUBCNY level is a weaker RUB.",
+  "input_rows": 468,
+  "rows_after_sample_filter": 132,
+  "rows_after_transform": 132,
+  "missing_counts_after_transform": {
+    "pi": 0,
+    "i": 0,
+    "y": 0,
+    "ex": 1
+  },
+  "non_positive_values_set_to_na_before_log": {
+    "rubcny_raw": 0
+  },
+  "strict_missing_policy": "No interpolation, no forward-fill, no backward-fill.",
+  "exogenous_series": {
+    "brent": {
+      "formula": "100 * Delta log(Brent)",
+      "raw_series_input": "brent_raw",
+      "transform_key": "diff_log_100",
+      "rows_after_sample_filter": 132,
+      "rows_after_transform": 132,
+      "missing_count_after_transform": 4,
+      "non_missing_row_count": 128,
+      "non_positive_values_set_to_na_before_log": 0,
+      "sample_start_date": "2015-01-31",
+      "sample_end_date": "2025-12-31",
+      "branch_readiness_status": "READY"
+    }
+  },
+  "seasonality_decisions": [
+    {
+      "series": "cpi_raw",
+      "backend_used": "tramoseats_rjdemetra",
+      "diagnostic_name": "combined_seasonality_test",
+      "statistic": null,
+      "p_value": null,
+      "decision_alpha": 0.05,
+      "decision_status": "seasonality_detected",
+      "adjustment_applied": true,
+      "non_missing_observation_count": 132,
+      "diagnostic_payload": {
+        "combined_seasonality_test": "Present",
+        "stable_tests": [
+          {
+            "Statistic": 97.924,
+            "P.value": 4.4409e-16,
+            "Description": "Chi2 with 11 degrees of freedom ",
+            "_row": "Kruskall-Wallis test"
+          },
+          {
+            "Statistic": 47.1276,
+            "P.value": 2.6042e-38,
+            "Description": "F with 11 degrees of freedom in the nominator and 120 degrees of freedom in the denominator",
+            "_row": "Test for the presence of seasonality assuming stability"
+          },
+          {
+            "Statistic": 1.1054,
+            "P.value": 0.3646,
+            "Description": "F with 10 degrees of freedom in the nominator and 110 degrees of freedom in the denominator",
+            "_row": "Evolutive seasonality test"
+          }
+        ]
+      }
+    },
+    {
+      "series": "activity_raw",
+      "backend_used": "tramoseats_rjdemetra",
+      "diagnostic_name": "combined_seasonality_test",
+      "statistic": null,
+      "p_value": null,
+      "decision_alpha": 0.05,
+      "decision_status": "seasonality_detected",
+      "adjustment_applied": true,
+      "non_missing_observation_count": 132,
+      "diagnostic_payload": {
+        "combined_seasonality_test": "Present",
+        "stable_tests": [
+          {
+            "Statistic": 115.215,
+            "P.value": 0,
+            "Description": "Chi2 with 11 degrees of freedom ",
+            "_row": "Kruskall-Wallis test"
+          },
+          {
+            "Statistic": 183.1906,
+            "P.value": 1.7567e-69,
+            "Description": "F with 11 degrees of freedom in the nominator and 120 degrees of freedom in the denominator",
+            "_row": "Test for the presence of seasonality assuming stability"
+          },
+          {
+            "Statistic": 1.5315,
+            "P.value": 0.1376,
+            "Description": "F with 10 degrees of freedom in the nominator and 110 degrees of freedom in the denominator",
+            "_row": "Evolutive seasonality test"
+          }
+        ]
+      }
+    }
+  ],
+  "seasonality_warnings": [],
+  "raw_seasonality": {
+    "backend_provenance": {
+      "rscript_cmd": "Rscript",
+      "available_backends": {
+        "rjdemetra": true,
+        "seasonal": true,
+        "x13binary": true
+      },
+      "selected_backend": "tramoseats_rjdemetra",
+      "initial_detection_alpha": 0.05,
+      "residual_detection_alpha": 0.05,
+      "eligible_series": [
+        "cpi_raw",
+        "activity_raw"
+      ]
+    },
+    "policy_exclusion_records": [
+      {
+        "series": "ruonia_raw",
+        "decision_status": "policy_excluded",
+        "policy_reason": "Financial/raw-rate input is excluded from seasonal adjustment policy."
+      },
+      {
+        "series": "neer_raw",
+        "decision_status": "policy_excluded",
+        "policy_reason": "Financial/raw-rate input is excluded from seasonal adjustment policy."
+      }
+    ],
+    "initial_detection_records": [
+      {
+        "series": "cpi_raw",
+        "backend_used": "tramoseats_rjdemetra",
+        "diagnostic_name": "combined_seasonality_test",
+        "statistic": null,
+        "p_value": null,
+        "decision_alpha": 0.05,
+        "decision_status": "seasonality_detected",
+        "adjustment_applied": true,
+        "non_missing_observation_count": 132,
+        "diagnostic_payload": {
+          "combined_seasonality_test": "Present",
+          "stable_tests": [
+            {
+              "Statistic": 97.924,
+              "P.value": 4.4409e-16,
+              "Description": "Chi2 with 11 degrees of freedom ",
+              "_row": "Kruskall-Wallis test"
+            },
+            {
+              "Statistic": 47.1276,
+              "P.value": 2.6042e-38,
+              "Description": "F with 11 degrees of freedom in the nominator and 120 degrees of freedom in the denominator",
+              "_row": "Test for the presence of seasonality assuming stability"
+            },
+            {
+              "Statistic": 1.1054,
+              "P.value": 0.3646,
+              "Description": "F with 10 degrees of freedom in the nominator and 110 degrees of freedom in the denominator",
+              "_row": "Evolutive seasonality test"
+            }
+          ]
+        }
+      },
+      {
+        "series": "activity_raw",
+        "backend_used": "tramoseats_rjdemetra",
+        "diagnostic_name": "combined_seasonality_test",
+        "statistic": null,
+        "p_value": null,
+        "decision_alpha": 0.05,
+        "decision_status": "seasonality_detected",
+        "adjustment_applied": true,
+        "non_missing_observation_count": 132,
+        "diagnostic_payload": {
+          "combined_seasonality_test": "Present",
+          "stable_tests": [
+            {
+              "Statistic": 115.215,
+              "P.value": 0,
+              "Description": "Chi2 with 11 degrees of freedom ",
+              "_row": "Kruskall-Wallis test"
+            },
+            {
+              "Statistic": 183.1906,
+              "P.value": 1.7567e-69,
+              "Description": "F with 11 degrees of freedom in the nominator and 120 degrees of freedom in the denominator",
+              "_row": "Test for the presence of seasonality assuming stability"
+            },
+            {
+              "Statistic": 1.5315,
+              "P.value": 0.1376,
+              "Description": "F with 10 degrees of freedom in the nominator and 110 degrees of freedom in the denominator",
+              "_row": "Evolutive seasonality test"
+            }
+          ]
+        }
+      }
+    ],
+    "residual_detection_records": [
+      {
+        "series": "cpi_raw",
+        "backend_used": "tramoseats_rjdemetra",
+        "diagnostic_name": "residual_seasonality_test",
+        "statistic": null,
+        "p_value": 0.3204,
+        "decision_alpha": 0.05,
+        "decision_status": "no_residual_seasonality_detected",
+        "adjustment_applied": true,
+        "non_missing_observation_count": 132,
+        "diagnostic_payload": {
+          "residual_tests": [
+            {
+              "Statistic": 0.0164,
+              "P.value": 1,
+              "Description": "F with 11 degrees of freedom in the nominator and 117 degrees of freedom in the denominator",
+              "_row": "Residual seasonality (entire series)"
+            },
+            {
+              "Statistic": 1.2309,
+              "P.value": 0.3204,
+              "Description": "F with 11 degrees of freedom in the nominator and 24 degrees of freedom in the denominator",
+              "_row": "Residual seasonality (last 3 years)"
+            }
+          ]
+        }
+      },
+      {
+        "series": "activity_raw",
+        "backend_used": "tramoseats_rjdemetra",
+        "diagnostic_name": "residual_seasonality_test",
+        "statistic": null,
+        "p_value": 0.9677,
+        "decision_alpha": 0.05,
+        "decision_status": "no_residual_seasonality_detected",
+        "adjustment_applied": true,
+        "non_missing_observation_count": 132,
+        "diagnostic_payload": {
+          "residual_tests": [
+            {
+              "Statistic": 0.0196,
+              "P.value": 1,
+              "Description": "F with 11 degrees of freedom in the nominator and 117 degrees of freedom in the denominator",
+              "_row": "Residual seasonality (entire series)"
+            },
+            {
+              "Statistic": 0.3381,
+              "P.value": 0.9677,
+              "Description": "F with 11 degrees of freedom in the nominator and 24 degrees of freedom in the denominator",
+              "_row": "Residual seasonality (last 3 years)"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "stationarity_diagnostics": {
+    "summary_records": [
+      {
+        "series": "pi",
+        "combined_status": "stationary_supported",
+        "alpha": 0.05,
+        "finite_observation_count": 131,
+        "adf_p_value": 1.2486916132735051e-13,
+        "adf_reject_null": true,
+        "kpss_p_value": 0.1,
+        "kpss_reject_null": false,
+        "warning": "The test statistic is outside of the range of p-values available in the\nlook-up table. The actual p-value is greater than the p-value returned.\n"
+      },
+      {
+        "series": "i",
+        "combined_status": "nonstationary_supported",
+        "alpha": 0.05,
+        "finite_observation_count": 131,
+        "adf_p_value": 0.4400739978560884,
+        "adf_reject_null": false,
+        "kpss_p_value": 0.015023125194713776,
+        "kpss_reject_null": true,
+        "warning": null
+      },
+      {
+        "series": "y",
+        "combined_status": "stationary_supported",
+        "alpha": 0.05,
+        "finite_observation_count": 131,
+        "adf_p_value": 0.0005535563985340492,
+        "adf_reject_null": true,
+        "kpss_p_value": 0.1,
+        "kpss_reject_null": false,
+        "warning": "The test statistic is outside of the range of p-values available in the\nlook-up table. The actual p-value is greater than the p-value returned.\n"
+      },
+      {
+        "series": "ex",
+        "combined_status": "stationary_supported",
+        "alpha": 0.05,
+        "finite_observation_count": 131,
+        "adf_p_value": 3.762262838507455e-20,
+        "adf_reject_null": true,
+        "kpss_p_value": 0.1,
+        "kpss_reject_null": false,
+        "warning": "The test statistic is outside of the range of p-values available in the\nlook-up table. The actual p-value is greater than the p-value returned.\n"
+      }
+    ],
+    "test_records": [
+      {
+        "series": "pi",
+        "test_name": "ADF",
+        "null_hypothesis": "unit_root_present",
+        "alpha": 0.05,
+        "statistic": -8.49959797755585,
+        "p_value": 1.2486916132735051e-13,
+        "used_lags": 0,
+        "nobs": 130,
+        "critical_values": {
+          "1%": -3.4816817173418295,
+          "5%": -2.8840418343195267,
+          "10%": -2.578770059171598
+        },
+        "reject_null": true,
+        "status": "computed",
+        "warning": null
+      },
+      {
+        "series": "pi",
+        "test_name": "KPSS",
+        "null_hypothesis": "level_stationary",
+        "alpha": 0.05,
+        "statistic": 0.21932779133037575,
+        "p_value": 0.1,
+        "used_lags": 3,
+        "nobs": 131,
+        "critical_values": {
+          "10%": 0.347,
+          "5%": 0.463,
+          "2.5%": 0.574,
+          "1%": 0.739
+        },
+        "reject_null": false,
+        "status": "computed",
+        "warning": "The test statistic is outside of the range of p-values available in the\nlook-up table. The actual p-value is greater than the p-value returned.\n"
+      },
+      {
+        "series": "i",
+        "test_name": "ADF",
+        "null_hypothesis": "unit_root_present",
+        "alpha": 0.05,
+        "statistic": -1.6826483760477786,
+        "p_value": 0.4400739978560884,
+        "used_lags": 1,
+        "nobs": 129,
+        "critical_values": {
+          "1%": -3.482087964046026,
+          "5%": -2.8842185101614626,
+          "10%": -2.578864381347275
+        },
+        "reject_null": false,
+        "status": "computed",
+        "warning": null
+      },
+      {
+        "series": "i",
+        "test_name": "KPSS",
+        "null_hypothesis": "level_stationary",
+        "alpha": 0.05,
+        "statistic": 0.6837456228581484,
+        "p_value": 0.015023125194713776,
+        "used_lags": 6,
+        "nobs": 131,
+        "critical_values": {
+          "10%": 0.347,
+          "5%": 0.463,
+          "2.5%": 0.574,
+          "1%": 0.739
+        },
+        "reject_null": true,
+        "status": "computed",
+        "warning": null
+      },
+      {
+        "series": "y",
+        "test_name": "ADF",
+        "null_hypothesis": "unit_root_present",
+        "alpha": 0.05,
+        "statistic": -4.244466050707529,
+        "p_value": 0.0005535563985340492,
+        "used_lags": 12,
+        "nobs": 118,
+        "critical_values": {
+          "1%": -3.4870216863700767,
+          "5%": -2.8863625166643136,
+          "10%": -2.580009026141913
+        },
+        "reject_null": true,
+        "status": "computed",
+        "warning": null
+      },
+      {
+        "series": "y",
+        "test_name": "KPSS",
+        "null_hypothesis": "level_stationary",
+        "alpha": 0.05,
+        "statistic": 0.06596723163017391,
+        "p_value": 0.1,
+        "used_lags": 3,
+        "nobs": 131,
+        "critical_values": {
+          "10%": 0.347,
+          "5%": 0.463,
+          "2.5%": 0.574,
+          "1%": 0.739
+        },
+        "reject_null": false,
+        "status": "computed",
+        "warning": "The test statistic is outside of the range of p-values available in the\nlook-up table. The actual p-value is greater than the p-value returned.\n"
+      },
+      {
+        "series": "ex",
+        "test_name": "ADF",
+        "null_hypothesis": "unit_root_present",
+        "alpha": 0.05,
+        "statistic": -11.105967497790155,
+        "p_value": 3.762262838507455e-20,
+        "used_lags": 1,
+        "nobs": 129,
+        "critical_values": {
+          "1%": -3.482087964046026,
+          "5%": -2.8842185101614626,
+          "10%": -2.578864381347275
+        },
+        "reject_null": true,
+        "status": "computed",
+        "warning": null
+      },
+      {
+        "series": "ex",
+        "test_name": "KPSS",
+        "null_hypothesis": "level_stationary",
+        "alpha": 0.05,
+        "statistic": 0.11565868737237124,
+        "p_value": 0.1,
+        "used_lags": 11,
+        "nobs": 131,
+        "critical_values": {
+          "10%": 0.347,
+          "5%": 0.463,
+          "2.5%": 0.574,
+          "1%": 0.739
+        },
+        "reject_null": false,
+        "status": "computed",
+        "warning": "The test statistic is outside of the range of p-values available in the\nlook-up table. The actual p-value is greater than the p-value returned.\n"
+      }
+    ]
+  },
+  "qc": {
+    "missingness": [
+      {
+        "variable": "pi",
+        "missing_count": 0,
+        "missing_share": 0.0
+      },
+      {
+        "variable": "i",
+        "missing_count": 0,
+        "missing_share": 0.0
+      },
+      {
+        "variable": "y",
+        "missing_count": 0,
+        "missing_share": 0.0
+      },
+      {
+        "variable": "ex",
+        "missing_count": 1,
+        "missing_share": 0.007575757575757576
+      }
+    ],
+    "outlier_method": "zscore",
+    "outlier_zscore_threshold": 3.0,
+    "outlier_count": 9
+  }
+}

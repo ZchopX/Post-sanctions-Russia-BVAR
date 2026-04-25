@@ -1,0 +1,183 @@
+{
+  "branch_id": "nonlinear_all_lags",
+  "selected_transition_window": 9,
+  "branch_result": {
+    "branch_id": "nonlinear_all_lags",
+    "status": "PASSED",
+    "failure_reason": null,
+    "selected_transition_window": 9,
+    "artifact_path": "reports/robustness/nonlinear_all_lags.json",
+    "diagnostic_summary": {
+      "lag_order": 2,
+      "ruonia_first_difference": false,
+      "nonlinear_mode": "all_lags",
+      "pre_break_row_count": 85,
+      "post_break_row_count": 37,
+      "selected_transition_window": 9,
+      "pre_break_structural_draw_count": 104,
+      "post_break_structural_draw_count": 372,
+      "selected_tightness": 0.15
+    }
+  },
+  "specification": {
+    "lag_order": 2,
+    "ruonia_first_difference": false,
+    "ruonia_own_first_lag_prior_mean": 1.0,
+    "nonlinear_mode": "all_lags",
+    "nonlinear_regressor_labels": [
+      "pi_lag1_sq",
+      "i_lag1_sq",
+      "y_lag1_sq",
+      "ex_lag1_sq",
+      "pi_lag2_sq",
+      "i_lag2_sq",
+      "y_lag2_sq",
+      "ex_lag2_sq"
+    ]
+  },
+  "pre_break": {
+    "sample_start_date": "2015-02-28",
+    "sample_end_date": "2022-02-28",
+    "row_count": 85,
+    "effective_rows_after_lags": 83,
+    "regressor_count": 17,
+    "adequacy_status": "OK",
+    "draw_count": 2000,
+    "regressor_labels": [
+      "const",
+      "pi_lag1",
+      "i_lag1",
+      "y_lag1",
+      "ex_lag1",
+      "pi_lag2",
+      "i_lag2",
+      "y_lag2",
+      "ex_lag2",
+      "pi_lag1_sq",
+      "i_lag1_sq",
+      "y_lag1_sq",
+      "ex_lag1_sq",
+      "pi_lag2_sq",
+      "i_lag2_sq",
+      "y_lag2_sq",
+      "ex_lag2_sq"
+    ],
+    "selected_tightness": 0.15,
+    "selected_log_marginal_likelihood": -637.9542667326557,
+    "innovation_scales": {
+      "pi": 0.1744881928361517,
+      "i": 0.3527137861958018,
+      "y": 0.8659937352495405,
+      "ex": 47.109640378603956
+    },
+    "ruonia_own_first_lag_prior_mean": 1.0,
+    "structural_summary": {
+      "reduced_form_draw_count": 2000,
+      "sign_accepted_draw_count": 1987,
+      "sign_rejected_draw_count": 13,
+      "stability_pass_draw_count": 104,
+      "stability_rejected_draw_count": 1883,
+      "sign_acceptance_rate": 0.9935,
+      "stability_pass_rate": 0.052,
+      "conditional_stability_pass_rate_given_sign_acceptance": 0.05234021137393055,
+      "zero_acceptance_flag": false,
+      "rotation_search_summary": {
+        "mean_attempts_used": 538.0285,
+        "admissible_candidate_total": 15270,
+        "stable_candidate_total": 788,
+        "mean_admissible_candidates_per_sign_accepted_draw": 7.684952189229995,
+        "mean_stable_candidates_per_sign_accepted_draw": 0.3965777554101661,
+        "refinement_attempted_draw_count": 322
+      },
+      "selected_candidate_quality_summary": {
+        "selection_score_mean": 0.4147902877745607,
+        "fx_to_ex_share_mean": 0.4463621896310345,
+        "demand_to_y_share_mean": 0.14051653036840622,
+        "fx_to_y_share_mean": 0.22823152475187716,
+        "demand_to_ex_share_mean": 0.34605258716256704
+      }
+    }
+  },
+  "post_break_selected": {
+    "sample_start_date": "2022-12-31",
+    "sample_end_date": "2025-12-31",
+    "row_count": 37,
+    "effective_rows_after_lags": 35,
+    "regressor_count": 17,
+    "adequacy_status": "OK",
+    "draw_count": 2000,
+    "regressor_labels": [
+      "const",
+      "pi_lag1",
+      "i_lag1",
+      "y_lag1",
+      "ex_lag1",
+      "pi_lag2",
+      "i_lag2",
+      "y_lag2",
+      "ex_lag2",
+      "pi_lag1_sq",
+      "i_lag1_sq",
+      "y_lag1_sq",
+      "ex_lag1_sq",
+      "pi_lag2_sq",
+      "i_lag2_sq",
+      "y_lag2_sq",
+      "ex_lag2_sq"
+    ],
+    "selected_tightness": 0.15,
+    "selected_log_marginal_likelihood": -637.9542667326557,
+    "innovation_scales": {
+      "pi": 0.1744881928361517,
+      "i": 0.3527137861958018,
+      "y": 0.8659937352495405,
+      "ex": 47.109640378603956
+    },
+    "ruonia_own_first_lag_prior_mean": 1.0,
+    "structural_summary": {
+      "reduced_form_draw_count": 2000,
+      "sign_accepted_draw_count": 2000,
+      "sign_rejected_draw_count": 0,
+      "stability_pass_draw_count": 372,
+      "stability_rejected_draw_count": 1628,
+      "sign_acceptance_rate": 1.0,
+      "stability_pass_rate": 0.186,
+      "conditional_stability_pass_rate_given_sign_acceptance": 0.186,
+      "zero_acceptance_flag": false,
+      "rotation_search_summary": {
+        "mean_attempts_used": 452.1845,
+        "admissible_candidate_total": 15833,
+        "stable_candidate_total": 2884,
+        "mean_admissible_candidates_per_sign_accepted_draw": 7.9165,
+        "mean_stable_candidates_per_sign_accepted_draw": 1.442,
+        "refinement_attempted_draw_count": 111
+      },
+      "selected_candidate_quality_summary": {
+        "selection_score_mean": 0.5217716781145649,
+        "fx_to_ex_share_mean": 0.4700859016613841,
+        "demand_to_y_share_mean": 0.1818620817013832,
+        "fx_to_y_share_mean": 0.25264852842573904,
+        "demand_to_ex_share_mean": 0.34428632260537295
+      }
+    }
+  },
+  "variable_order": [
+    "pi",
+    "i",
+    "y",
+    "ex"
+  ],
+  "shock_order": [
+    "supply",
+    "monetary",
+    "demand",
+    "fx"
+  ],
+  "artifact_paths": {
+    "detail_json": "reports/robustness/nonlinear_all_lags.json",
+    "structural_surfaces": {
+      "pre_break": "reports/robustness/nonlinear_all_lags/pre_break_structural_irfs.npz",
+      "post_break_selected": "reports/robustness/nonlinear_all_lags/post_break_selected_structural_irfs.npz"
+    }
+  }
+}

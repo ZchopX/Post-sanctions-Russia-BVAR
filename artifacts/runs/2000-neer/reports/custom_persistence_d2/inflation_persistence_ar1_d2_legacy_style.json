@@ -1,0 +1,21 @@
+{
+  "run_id": "2000-neer",
+  "analysis_transition_window": 2,
+  "analysis_post_break_start": "2022-05-31",
+  "bootstrap_replications": 2000,
+  "pre_break": {
+    "sample_start": "2015-02-28",
+    "sample_end": "2022-02-28",
+    "ar1_point_estimate": 0.5772039096334647,
+    "ar1_interval_lower": 0.5031393402434281,
+    "ar1_interval_upper": 0.6493312614094281
+  },
+  "post_break_d2": {
+    "sample_start": "2022-05-31",
+    "sample_end": "2025-12-31",
+    "ar1_point_estimate": 0.724918641671283,
+    "ar1_interval_lower": 0.5930770760275239,
+    "ar1_interval_upper": 0.8243527508561926
+  },
+  "figure_path": "artifacts/runs/2000-neer/reports/figures/inflation_persistence_ar1_d2_legacy_style.png"
+}

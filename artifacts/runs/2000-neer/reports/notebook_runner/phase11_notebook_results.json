@@ -1,0 +1,76 @@
+{
+  "phase": "phase11_notebook_runner",
+  "run_id": "2000-neer",
+  "phase11_status": "COMPLETED",
+  "helper_phase11_status": "COMPLETED",
+  "failure_reason": null,
+  "notebook_source_path": "main.ipynb",
+  "notebook_execution_mode": "reuse_existing_run",
+  "execute_upstream": false,
+  "config_path": "config/settings.yaml",
+  "run_directory": "artifacts/runs/2000-neer",
+  "upstream_reporting_status": "COMPLETED",
+  "baseline_only_mode": false,
+  "notebook_artifacts": {
+    "phase11_notebook_results": "reports/notebook_runner/phase11_notebook_results.json",
+    "executed_notebook": "reports/notebook_runner/executed_main.ipynb",
+    "execution_log": "reports/notebook_runner/notebook_execution.log"
+  },
+  "surfaced_artifacts": {
+    "final_reporting_results": "reports/final_reporting_results.json",
+    "final_report": "reports/final_report.md",
+    "final_appendix": "reports/final_appendix.md",
+    "erpt_table": "reports/tables/erpt_table.csv",
+    "persistence_table": "reports/tables/persistence_table.csv",
+    "extension_table": "reports/tables/extension_table.csv",
+    "extension_summary_table": "reports/tables/extension_summary_table.csv",
+    "robustness_table": "reports/tables/robustness_table.csv",
+    "irf_diagnostics_table": "reports/tables/irf_diagnostics_table.csv",
+    "irf_profiles": "reports/figures/irf_profiles.png",
+    "irf_supply_profiles": "reports/figures/irf_supply_profiles.png",
+    "irf_monetary_profiles": "reports/figures/irf_monetary_profiles.png",
+    "irf_demand_profiles": "reports/figures/irf_demand_profiles.png",
+    "irf_fx_profiles": "reports/figures/irf_fx_profiles.png",
+    "erpt_horizon_profiles": "reports/figures/erpt_horizon_profiles.png",
+    "persistence_comparison": "reports/figures/persistence_comparison.png",
+    "extension_comparison": "reports/figures/extension_comparison.png"
+  },
+  "table_artifacts": {
+    "erpt_table": "reports/tables/erpt_table.csv",
+    "persistence_table": "reports/tables/persistence_table.csv",
+    "extension_table": "reports/tables/extension_table.csv",
+    "extension_summary_table": "reports/tables/extension_summary_table.csv",
+    "robustness_table": "reports/tables/robustness_table.csv",
+    "irf_diagnostics_table": "reports/tables/irf_diagnostics_table.csv"
+  },
+  "figure_artifacts": {
+    "irf_profiles": "reports/figures/irf_profiles.png",
+    "irf_supply_profiles": "reports/figures/irf_supply_profiles.png",
+    "irf_monetary_profiles": "reports/figures/irf_monetary_profiles.png",
+    "irf_demand_profiles": "reports/figures/irf_demand_profiles.png",
+    "irf_fx_profiles": "reports/figures/irf_fx_profiles.png",
+    "erpt_horizon_profiles": "reports/figures/erpt_horizon_profiles.png",
+    "persistence_comparison": "reports/figures/persistence_comparison.png",
+    "extension_comparison": "reports/figures/extension_comparison.png"
+  },
+  "extension_input_caveats": [
+    "Phase 9 reported partial extension outputs."
+  ],
+  "exchange_rate_variant": "baseline",
+  "exchange_rate_source_column": "NEER_BIS_2000",
+  "exchange_rate_formula": "-100 * Delta log(NEER_BIS_2000)",
+  "exchange_rate_positive_direction": "Positive ex means RUB depreciation; NEER appreciation is inverted by construction.",
+  "notebook_execution": {
+    "succeeded": true,
+    "error_type": null,
+    "error_message": null
+  },
+  "posthoc_artifacts": {
+    "fevd_results": "reports/fevd/fevd_results.json",
+    "fevd_summary_table": "reports/fevd/fevd_summary_table.csv",
+    "fevd_draws": "reports/fevd/fevd_draws.npz",
+    "fevd_figure_h3": "reports/fevd/figures/fevd_h3.png",
+    "fevd_figure_h6": "reports/fevd/figures/fevd_h6.png",
+    "fevd_figure_h12": "reports/fevd/figures/fevd_h12.png"
+  }
+}

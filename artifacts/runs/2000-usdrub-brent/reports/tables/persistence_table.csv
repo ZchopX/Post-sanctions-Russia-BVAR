@@ -1,0 +1,7 @@
+regime,exchange_rate_variant,metric_type,point_estimate,interval_lower,interval_upper,valid_draws_share
+pre_break,usdrub,ar1_coefficient,0.5772039096334647,0.5031393402434281,0.6493312614094281,1.0
+pre_break,usdrub,sum_ar_coefficients,0.577094200886805,0.5031393402434281,0.6495122221353334,1.0
+pre_break,usdrub,half_life,1.2612773887915307,1.0091122340927694,1.6052049707117173,1.0
+post_break_selected,usdrub,ar1_coefficient,0.5276595941987599,0.399270504156735,0.6333187242777926,1.0
+post_break_selected,usdrub,sum_ar_coefficients,0.6831620881745558,0.5663924225361335,0.7748490842883483,1.0
+post_break_selected,usdrub,half_life,1.084221757503033,0.7549668573917205,1.5174590636470162,1.0

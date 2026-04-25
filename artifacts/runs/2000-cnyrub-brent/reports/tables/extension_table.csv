@@ -1,0 +1,819 @@
+surface_type,window_length,anchor_id,anchor_source,anchor_end_date,window_start_date,window_end_date,exchange_rate_variant,horizon,horizon_role,is_primary_horizon,metric_type,point_estimate,observed_sample_value,point_estimate_source,interval_lower,interval_upper,valid_draws_share,status,failure_reason,available_row_count,selected_lag_order
+rolling_persistence,36.0,,,,,2015-02-28,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 1 are available.,1.0,
+rolling_persistence,36.0,,,,,2015-02-28,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 1 are available.,1.0,
+rolling_persistence,36.0,,,,,2015-02-28,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 1 are available.,1.0,
+rolling_persistence,36.0,,,,,2015-03-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 2 are available.,2.0,
+rolling_persistence,36.0,,,,,2015-03-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 2 are available.,2.0,
+rolling_persistence,36.0,,,,,2015-03-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 2 are available.,2.0,
+rolling_persistence,36.0,,,,,2015-04-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 3 are available.,3.0,
+rolling_persistence,36.0,,,,,2015-04-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 3 are available.,3.0,
+rolling_persistence,36.0,,,,,2015-04-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 3 are available.,3.0,
+rolling_persistence,36.0,,,,,2015-05-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 4 are available.,4.0,
+rolling_persistence,36.0,,,,,2015-05-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 4 are available.,4.0,
+rolling_persistence,36.0,,,,,2015-05-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 4 are available.,4.0,
+rolling_persistence,36.0,,,,,2015-06-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 5 are available.,5.0,
+rolling_persistence,36.0,,,,,2015-06-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 5 are available.,5.0,
+rolling_persistence,36.0,,,,,2015-06-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 5 are available.,5.0,
+rolling_persistence,36.0,,,,,2015-07-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 6 are available.,6.0,
+rolling_persistence,36.0,,,,,2015-07-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 6 are available.,6.0,
+rolling_persistence,36.0,,,,,2015-07-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 6 are available.,6.0,
+rolling_persistence,36.0,,,,,2015-08-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 7 are available.,7.0,
+rolling_persistence,36.0,,,,,2015-08-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 7 are available.,7.0,
+rolling_persistence,36.0,,,,,2015-08-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 7 are available.,7.0,
+rolling_persistence,36.0,,,,,2015-09-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 8 are available.,8.0,
+rolling_persistence,36.0,,,,,2015-09-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 8 are available.,8.0,
+rolling_persistence,36.0,,,,,2015-09-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 8 are available.,8.0,
+rolling_persistence,36.0,,,,,2015-10-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 9 are available.,9.0,
+rolling_persistence,36.0,,,,,2015-10-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 9 are available.,9.0,
+rolling_persistence,36.0,,,,,2015-10-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 9 are available.,9.0,
+rolling_persistence,36.0,,,,,2015-11-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 10 are available.,10.0,
+rolling_persistence,36.0,,,,,2015-11-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 10 are available.,10.0,
+rolling_persistence,36.0,,,,,2015-11-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 10 are available.,10.0,
+rolling_persistence,36.0,,,,,2015-12-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 11 are available.,11.0,
+rolling_persistence,36.0,,,,,2015-12-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 11 are available.,11.0,
+rolling_persistence,36.0,,,,,2015-12-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 11 are available.,11.0,
+rolling_persistence,36.0,,,,,2016-01-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 12 are available.,12.0,
+rolling_persistence,36.0,,,,,2016-01-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 12 are available.,12.0,
+rolling_persistence,36.0,,,,,2016-01-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 12 are available.,12.0,
+rolling_persistence,36.0,,,,,2016-02-29,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 13 are available.,13.0,
+rolling_persistence,36.0,,,,,2016-02-29,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 13 are available.,13.0,
+rolling_persistence,36.0,,,,,2016-02-29,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 13 are available.,13.0,
+rolling_persistence,36.0,,,,,2016-03-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 14 are available.,14.0,
+rolling_persistence,36.0,,,,,2016-03-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 14 are available.,14.0,
+rolling_persistence,36.0,,,,,2016-03-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 14 are available.,14.0,
+rolling_persistence,36.0,,,,,2016-04-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 15 are available.,15.0,
+rolling_persistence,36.0,,,,,2016-04-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 15 are available.,15.0,
+rolling_persistence,36.0,,,,,2016-04-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 15 are available.,15.0,
+rolling_persistence,36.0,,,,,2016-05-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 16 are available.,16.0,
+rolling_persistence,36.0,,,,,2016-05-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 16 are available.,16.0,
+rolling_persistence,36.0,,,,,2016-05-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 16 are available.,16.0,
+rolling_persistence,36.0,,,,,2016-06-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 17 are available.,17.0,
+rolling_persistence,36.0,,,,,2016-06-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 17 are available.,17.0,
+rolling_persistence,36.0,,,,,2016-06-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 17 are available.,17.0,
+rolling_persistence,36.0,,,,,2016-07-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 18 are available.,18.0,
+rolling_persistence,36.0,,,,,2016-07-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 18 are available.,18.0,
+rolling_persistence,36.0,,,,,2016-07-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 18 are available.,18.0,
+rolling_persistence,36.0,,,,,2016-08-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 19 are available.,19.0,
+rolling_persistence,36.0,,,,,2016-08-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 19 are available.,19.0,
+rolling_persistence,36.0,,,,,2016-08-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 19 are available.,19.0,
+rolling_persistence,36.0,,,,,2016-09-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 20 are available.,20.0,
+rolling_persistence,36.0,,,,,2016-09-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 20 are available.,20.0,
+rolling_persistence,36.0,,,,,2016-09-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 20 are available.,20.0,
+rolling_persistence,36.0,,,,,2016-10-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 21 are available.,21.0,
+rolling_persistence,36.0,,,,,2016-10-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 21 are available.,21.0,
+rolling_persistence,36.0,,,,,2016-10-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 21 are available.,21.0,
+rolling_persistence,36.0,,,,,2016-11-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 22 are available.,22.0,
+rolling_persistence,36.0,,,,,2016-11-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 22 are available.,22.0,
+rolling_persistence,36.0,,,,,2016-11-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 22 are available.,22.0,
+rolling_persistence,36.0,,,,,2016-12-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 23 are available.,23.0,
+rolling_persistence,36.0,,,,,2016-12-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 23 are available.,23.0,
+rolling_persistence,36.0,,,,,2016-12-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 23 are available.,23.0,
+rolling_persistence,36.0,,,,,2017-01-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 24 are available.,24.0,
+rolling_persistence,36.0,,,,,2017-01-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 24 are available.,24.0,
+rolling_persistence,36.0,,,,,2017-01-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 24 are available.,24.0,
+rolling_persistence,36.0,,,,,2017-02-28,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 25 are available.,25.0,
+rolling_persistence,36.0,,,,,2017-02-28,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 25 are available.,25.0,
+rolling_persistence,36.0,,,,,2017-02-28,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 25 are available.,25.0,
+rolling_persistence,36.0,,,,,2017-03-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 26 are available.,26.0,
+rolling_persistence,36.0,,,,,2017-03-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 26 are available.,26.0,
+rolling_persistence,36.0,,,,,2017-03-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 26 are available.,26.0,
+rolling_persistence,36.0,,,,,2017-04-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 27 are available.,27.0,
+rolling_persistence,36.0,,,,,2017-04-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 27 are available.,27.0,
+rolling_persistence,36.0,,,,,2017-04-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 27 are available.,27.0,
+rolling_persistence,36.0,,,,,2017-05-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 28 are available.,28.0,
+rolling_persistence,36.0,,,,,2017-05-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 28 are available.,28.0,
+rolling_persistence,36.0,,,,,2017-05-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 28 are available.,28.0,
+rolling_persistence,36.0,,,,,2017-06-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 29 are available.,29.0,
+rolling_persistence,36.0,,,,,2017-06-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 29 are available.,29.0,
+rolling_persistence,36.0,,,,,2017-06-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 29 are available.,29.0,
+rolling_persistence,36.0,,,,,2017-07-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 30 are available.,30.0,
+rolling_persistence,36.0,,,,,2017-07-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 30 are available.,30.0,
+rolling_persistence,36.0,,,,,2017-07-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 30 are available.,30.0,
+rolling_persistence,36.0,,,,,2017-08-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 31 are available.,31.0,
+rolling_persistence,36.0,,,,,2017-08-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 31 are available.,31.0,
+rolling_persistence,36.0,,,,,2017-08-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 31 are available.,31.0,
+rolling_persistence,36.0,,,,,2017-09-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 32 are available.,32.0,
+rolling_persistence,36.0,,,,,2017-09-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 32 are available.,32.0,
+rolling_persistence,36.0,,,,,2017-09-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 32 are available.,32.0,
+rolling_persistence,36.0,,,,,2017-10-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 33 are available.,33.0,
+rolling_persistence,36.0,,,,,2017-10-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 33 are available.,33.0,
+rolling_persistence,36.0,,,,,2017-10-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 33 are available.,33.0,
+rolling_persistence,36.0,,,,,2017-11-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 34 are available.,34.0,
+rolling_persistence,36.0,,,,,2017-11-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 34 are available.,34.0,
+rolling_persistence,36.0,,,,,2017-11-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 34 are available.,34.0,
+rolling_persistence,36.0,,,,,2017-12-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 35 are available.,35.0,
+rolling_persistence,36.0,,,,,2017-12-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 35 are available.,35.0,
+rolling_persistence,36.0,,,,,2017-12-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 36 rows but only 35 are available.,35.0,
+rolling_persistence,36.0,,,,2015-02-28,2018-01-31,cnyrub,,,,ar1_coefficient,0.5414717371285209,0.5512277366743472,bootstrap_median,0.46809854482639757,0.6026668926052012,1.0,COMPLETED,,36.0,1.0
+rolling_persistence,36.0,,,,2015-02-28,2018-01-31,cnyrub,,,,sum_ar_coefficients,0.5383622843237752,0.5512277366743472,bootstrap_median,0.46583964504601316,0.6037764365667196,1.0,COMPLETED,,36.0,1.0
+rolling_persistence,36.0,,,,2015-02-28,2018-01-31,cnyrub,,,,half_life,1.129890837864966,1.1637655387372035,bootstrap_median,0.9131475437822218,1.3688018508394173,1.0,COMPLETED,,36.0,1.0
+rolling_persistence,36.0,,,,2015-03-31,2018-02-28,cnyrub,,,,ar1_coefficient,0.5308887046328569,0.5710704737760478,bootstrap_median,0.31525908624195936,0.6774772153506314,1.0,COMPLETED,,37.0,1.0
+rolling_persistence,36.0,,,,2015-03-31,2018-02-28,cnyrub,,,,sum_ar_coefficients,0.5162496425414393,0.5710704737760478,bootstrap_median,0.3123145408826825,0.6795640870087467,1.0,COMPLETED,,37.0,1.0
+rolling_persistence,36.0,,,,2015-03-31,2018-02-28,cnyrub,,,,half_life,1.0946806058103729,1.2372267160358292,bootstrap_median,0.600459994143667,1.7801504098340282,1.0,COMPLETED,,37.0,1.0
+rolling_persistence,36.0,,,,2015-04-30,2018-03-31,cnyrub,,,,ar1_coefficient,0.6350164372510201,0.7225756234725794,bootstrap_median,0.4478008357835213,0.7928279309150746,1.0,COMPLETED,,38.0,1.0
+rolling_persistence,36.0,,,,2015-04-30,2018-03-31,cnyrub,,,,sum_ar_coefficients,0.6350164372510201,0.7225756234725794,bootstrap_median,0.4476919229999411,0.7867630651030366,1.0,COMPLETED,,38.0,1.0
+rolling_persistence,36.0,,,,2015-04-30,2018-03-31,cnyrub,,,,half_life,1.5264057131773023,2.1331990408228747,bootstrap_median,0.8627803437986448,2.985831569247878,1.0,COMPLETED,,38.0,1.0
+rolling_persistence,36.0,,,,2015-05-31,2018-04-30,cnyrub,,,,ar1_coefficient,0.6485211212433176,0.7298018426731326,bootstrap_median,0.43944964759186406,0.8041142988711851,1.0,COMPLETED,,39.0,1.0
+rolling_persistence,36.0,,,,2015-05-31,2018-04-30,cnyrub,,,,sum_ar_coefficients,0.64628165755293,0.7298018426731326,bootstrap_median,0.44367868149996503,0.7912368892133044,1.0,COMPLETED,,39.0,1.0
+rolling_persistence,36.0,,,,2015-05-31,2018-04-30,cnyrub,,,,half_life,1.600577487872116,2.200591380601696,bootstrap_median,0.8430085409141932,3.1794521208311144,1.0,COMPLETED,,39.0,1.0
+rolling_persistence,36.0,,,,2015-06-30,2018-05-31,cnyrub,,,,ar1_coefficient,0.6606256446792877,0.7366424384857758,bootstrap_median,0.49119798192009984,0.8150948231535987,1.0,COMPLETED,,40.0,2.0
+rolling_persistence,36.0,,,,2015-06-30,2018-05-31,cnyrub,,,,sum_ar_coefficients,0.6739247392233416,0.745841499786614,bootstrap_median,0.5187302897004602,0.7803927736060717,1.0,COMPLETED,,40.0,2.0
+rolling_persistence,36.0,,,,2015-06-30,2018-05-31,cnyrub,,,,half_life,1.6720308717736043,2.267760976250326,bootstrap_median,0.975025300070289,3.3902895915101943,1.0,COMPLETED,,40.0,2.0
+rolling_persistence,36.0,,,,2015-07-31,2018-06-30,cnyrub,,,,ar1_coefficient,0.6623694381715133,0.7546621923629092,bootstrap_median,0.43594502330454954,0.7977310599313001,1.0,COMPLETED,,41.0,1.0
+rolling_persistence,36.0,,,,2015-07-31,2018-06-30,cnyrub,,,,sum_ar_coefficients,0.6610379571642289,0.7546621923629092,bootstrap_median,0.43594502330454954,0.7842269318210163,1.0,COMPLETED,,41.0,1.0
+rolling_persistence,36.0,,,,2015-07-31,2018-06-30,cnyrub,,,,half_life,1.6826781647167235,2.462465281366464,bootstrap_median,0.8348765622164493,3.0674487348252995,1.0,COMPLETED,,41.0,1.0
+rolling_persistence,36.0,,,,2015-08-31,2018-07-31,cnyrub,,,,ar1_coefficient,0.6434887605235626,0.7086152989341158,bootstrap_median,0.46159126055768274,0.7859577916090547,1.0,COMPLETED,,42.0,1.0
+rolling_persistence,36.0,,,,2015-08-31,2018-07-31,cnyrub,,,,sum_ar_coefficients,0.6474799610174007,0.7086152989341158,bootstrap_median,0.46159126055768274,0.7855399220089453,1.0,COMPLETED,,42.0,1.0
+rolling_persistence,36.0,,,,2015-08-31,2018-07-31,cnyrub,,,,half_life,1.5723797289539245,2.012374163382234,bootstrap_median,0.8966238568105804,2.877894536644279,1.0,COMPLETED,,42.0,1.0
+rolling_persistence,36.0,,,,2015-09-30,2018-08-31,cnyrub,,,,ar1_coefficient,0.5976601934056139,0.6788956463436571,bootstrap_median,0.44018368189564233,0.7654086486324461,1.0,COMPLETED,,43.0,1.0
+rolling_persistence,36.0,,,,2015-09-30,2018-08-31,cnyrub,,,,sum_ar_coefficients,0.5966585090141974,0.6788956463436571,bootstrap_median,0.44018368189564233,0.7624322991914698,1.0,COMPLETED,,43.0,1.0
+rolling_persistence,36.0,,,,2015-09-30,2018-08-31,cnyrub,,,,half_life,1.3466174516432576,1.7897467727348357,bootstrap_median,0.8447215244723264,2.5927117500911825,1.0,COMPLETED,,43.0,1.0
+rolling_persistence,36.0,,,,2015-10-31,2018-09-30,cnyrub,,,,ar1_coefficient,0.5674834925337822,0.6647897706918993,bootstrap_median,0.3526364562657751,0.7704897803768452,1.0,COMPLETED,,44.0,1.0
+rolling_persistence,36.0,,,,2015-10-31,2018-09-30,cnyrub,,,,sum_ar_coefficients,0.5674834925337822,0.6647897706918993,bootstrap_median,0.3526364562657751,0.76734259890633,1.0,COMPLETED,,44.0,1.0
+rolling_persistence,36.0,,,,2015-10-31,2018-09-30,cnyrub,,,,half_life,1.2369425571339414,1.6977066529679183,bootstrap_median,0.6871638255744277,2.662293349746668,0.992,COMPLETED,,44.0,1.0
+rolling_persistence,36.0,,,,2015-11-30,2018-10-31,cnyrub,,,,ar1_coefficient,0.5612640477512945,0.6554506167956754,bootstrap_median,0.39151072899337,0.7434625670842312,1.0,COMPLETED,,45.0,1.0
+rolling_persistence,36.0,,,,2015-11-30,2018-10-31,cnyrub,,,,sum_ar_coefficients,0.5612640477512945,0.6554506167956754,bootstrap_median,0.39151072899337,0.7407553361221154,1.0,COMPLETED,,45.0,1.0
+rolling_persistence,36.0,,,,2015-11-30,2018-10-31,cnyrub,,,,half_life,1.209259654319478,1.640847907308443,bootstrap_median,0.7513155129558016,2.340522410662281,0.988,COMPLETED,,45.0,1.0
+rolling_persistence,36.0,,,,2015-12-31,2018-11-30,cnyrub,,,,ar1_coefficient,0.5677955812740457,0.6488269340958552,bootstrap_median,0.3846466159509759,0.751472012138618,1.0,COMPLETED,,46.0,1.0
+rolling_persistence,36.0,,,,2015-12-31,2018-11-30,cnyrub,,,,sum_ar_coefficients,0.5643145329392245,0.6488269340958552,bootstrap_median,0.3846466159509759,0.7502058078042595,1.0,COMPLETED,,46.0,1.0
+rolling_persistence,36.0,,,,2015-12-31,2018-11-30,cnyrub,,,,half_life,1.254504520694345,1.6023217386904955,bootstrap_median,0.7602840262328019,2.4285175301126976,0.976,COMPLETED,,46.0,1.0
+rolling_persistence,36.0,,,,2016-01-31,2018-12-31,cnyrub,,,,ar1_coefficient,0.5055632464889381,0.6287488128691852,bootstrap_median,0.32222075432283726,0.7215170966315104,1.0,COMPLETED,,47.0,1.0
+rolling_persistence,36.0,,,,2016-01-31,2018-12-31,cnyrub,,,,sum_ar_coefficients,0.5066487319490282,0.6287488128691852,bootstrap_median,0.3300619659438753,0.7079784860605683,1.0,COMPLETED,,47.0,1.0
+rolling_persistence,36.0,,,,2016-01-31,2018-12-31,cnyrub,,,,half_life,1.0181604891282188,1.4937762025964263,bootstrap_median,0.62925208926648,2.136646034047972,0.992,COMPLETED,,47.0,1.0
+rolling_persistence,36.0,,,,2016-02-29,2019-01-31,cnyrub,,,,ar1_coefficient,0.5700621918004336,0.6492777073499979,bootstrap_median,0.39700029546257504,0.7712245614855937,1.0,COMPLETED,,48.0,1.0
+rolling_persistence,36.0,,,,2016-02-29,2019-01-31,cnyrub,,,,sum_ar_coefficients,0.5695944723800244,0.6492777073499979,bootstrap_median,0.39700029546257504,0.7596524732386698,1.0,COMPLETED,,48.0,1.0
+rolling_persistence,36.0,,,,2016-02-29,2019-01-31,cnyrub,,,,half_life,1.2418506538660865,1.6048983579389302,bootstrap_median,0.7824173473186774,2.669387374291738,0.992,COMPLETED,,48.0,1.0
+rolling_persistence,36.0,,,,2016-03-31,2019-02-28,cnyrub,,,,ar1_coefficient,0.4891837558238259,0.5857411134561303,bootstrap_median,0.2606855637278913,0.6766110784501227,1.0,COMPLETED,,49.0,1.0
+rolling_persistence,36.0,,,,2016-03-31,2019-02-28,cnyrub,,,,sum_ar_coefficients,0.4928796315348135,0.5857411134561303,bootstrap_median,0.2606855637278913,0.6714102875426647,1.0,COMPLETED,,49.0,1.0
+rolling_persistence,36.0,,,,2016-03-31,2019-02-28,cnyrub,,,,half_life,0.9941682184454603,1.2958992390348554,bootstrap_median,0.5422785601994318,1.7746670486594385,0.98,COMPLETED,,49.0,1.0
+rolling_persistence,36.0,,,,2016-04-30,2019-03-31,cnyrub,,,,ar1_coefficient,0.4922913973072439,0.5707317986766132,bootstrap_median,0.28934749470391846,0.6644758716392355,1.0,COMPLETED,,50.0,1.0
+rolling_persistence,36.0,,,,2016-04-30,2019-03-31,cnyrub,,,,sum_ar_coefficients,0.4896566482874192,0.5707317986766132,bootstrap_median,0.28934749470391846,0.6644758716392355,1.0,COMPLETED,,50.0,1.0
+rolling_persistence,36.0,,,,2016-04-30,2019-03-31,cnyrub,,,,half_life,0.9913000426825033,1.2359180287951639,bootstrap_median,0.5770602560221686,1.7055700987969387,0.984,COMPLETED,,50.0,1.0
+rolling_persistence,36.0,,,,2016-05-31,2019-04-30,cnyrub,,,,ar1_coefficient,0.4576831766027861,0.5612834350586555,bootstrap_median,0.25252666820318614,0.6515422997609158,1.0,COMPLETED,,51.0,1.0
+rolling_persistence,36.0,,,,2016-05-31,2019-04-30,cnyrub,,,,sum_ar_coefficients,0.4576831766027861,0.5612834350586555,bootstrap_median,0.25252666820318614,0.6515422997609158,1.0,COMPLETED,,51.0,1.0
+rolling_persistence,36.0,,,,2016-05-31,2019-04-30,cnyrub,,,,half_life,0.8924585290742822,1.2001940291357787,bootstrap_median,0.5103970304761745,1.6288049021976694,0.988,COMPLETED,,51.0,1.0
+rolling_persistence,36.0,,,,2016-06-30,2019-05-31,cnyrub,,,,ar1_coefficient,0.452800124004465,0.5504540469157851,bootstrap_median,0.2470964506623305,0.6627627834548894,1.0,COMPLETED,,52.0,1.0
+rolling_persistence,36.0,,,,2016-06-30,2019-05-31,cnyrub,,,,sum_ar_coefficients,0.452800124004465,0.5504540469157851,bootstrap_median,0.2470964506623305,0.6627627834548894,1.0,COMPLETED,,52.0,1.0
+rolling_persistence,36.0,,,,2016-06-30,2019-05-31,cnyrub,,,,half_life,0.8919706543921262,1.1610276025405148,bootstrap_median,0.5321667626125889,1.7159130515117065,0.968,COMPLETED,,52.0,1.0
+rolling_persistence,36.0,,,,2016-07-31,2019-06-30,cnyrub,,,,ar1_coefficient,0.43189281947022595,0.5260767752026128,bootstrap_median,0.21105843884789457,0.6296257926381075,1.0,COMPLETED,,53.0,1.0
+rolling_persistence,36.0,,,,2016-07-31,2019-06-30,cnyrub,,,,sum_ar_coefficients,0.430283100793997,0.5260767752026128,bootstrap_median,0.21105843884789457,0.6296257926381075,1.0,COMPLETED,,53.0,1.0
+rolling_persistence,36.0,,,,2016-07-31,2019-06-30,cnyrub,,,,half_life,0.8520289723856878,1.0791505864938908,bootstrap_median,0.4844679824111093,1.5205603791521938,0.96,COMPLETED,,53.0,1.0
+rolling_persistence,36.0,,,,2016-08-31,2019-07-31,cnyrub,,,,ar1_coefficient,0.4258891705933515,0.5108915724960669,bootstrap_median,0.2269787265722723,0.614155241600493,1.0,COMPLETED,,54.0,1.0
+rolling_persistence,36.0,,,,2016-08-31,2019-07-31,cnyrub,,,,sum_ar_coefficients,0.4258891705933515,0.5108915724960669,bootstrap_median,0.2269787265722723,0.614155241600493,1.0,COMPLETED,,54.0,1.0
+rolling_persistence,36.0,,,,2016-08-31,2019-07-31,cnyrub,,,,half_life,0.8345311574451717,1.0320865839941327,bootstrap_median,0.4865767058135664,1.4368303900849462,0.976,COMPLETED,,54.0,1.0
+rolling_persistence,36.0,,,,2016-09-30,2019-08-31,cnyrub,,,,ar1_coefficient,0.43450841985697597,0.514236751734169,bootstrap_median,0.2174123813888771,0.6308851100449007,1.0,COMPLETED,,55.0,1.0
+rolling_persistence,36.0,,,,2016-09-30,2019-08-31,cnyrub,,,,sum_ar_coefficients,0.43243869804566537,0.514236751734169,bootstrap_median,0.2174123813888771,0.6152763965926787,1.0,COMPLETED,,55.0,1.0
+rolling_persistence,36.0,,,,2016-09-30,2019-08-31,cnyrub,,,,half_life,0.8507333850497294,1.042214509147697,bootstrap_median,0.4759105916431231,1.5251597078096468,0.972,COMPLETED,,55.0,1.0
+rolling_persistence,36.0,,,,2016-10-31,2019-09-30,cnyrub,,,,ar1_coefficient,0.4516533069375826,0.5197014031977774,bootstrap_median,0.22033417730335053,0.6269612304375404,1.0,COMPLETED,,56.0,1.0
+rolling_persistence,36.0,,,,2016-10-31,2019-09-30,cnyrub,,,,sum_ar_coefficients,0.4516533069375826,0.5197014031977774,bootstrap_median,0.22033417730335053,0.6269612304375404,1.0,COMPLETED,,56.0,1.0
+rolling_persistence,36.0,,,,2016-10-31,2019-09-30,cnyrub,,,,half_life,0.8921304812539599,1.0590470175749482,bootstrap_median,0.49769091576775937,1.5201749632774986,0.968,COMPLETED,,56.0,1.0
+rolling_persistence,36.0,,,,2016-11-30,2019-10-31,cnyrub,,,,ar1_coefficient,0.4232695011965664,0.5368972177723931,bootstrap_median,0.20622588941305622,0.6442584744941305,1.0,COMPLETED,,57.0,1.0
+rolling_persistence,36.0,,,,2016-11-30,2019-10-31,cnyrub,,,,sum_ar_coefficients,0.4232695011965664,0.5368972177723931,bootstrap_median,0.20622588941305622,0.6442584744941305,1.0,COMPLETED,,57.0,1.0
+rolling_persistence,36.0,,,,2016-11-30,2019-10-31,cnyrub,,,,half_life,0.8174876114434089,1.1144766248530091,bootstrap_median,0.4744285214915014,1.608485260926788,0.96,COMPLETED,,57.0,1.0
+rolling_persistence,36.0,,,,2016-12-31,2019-11-30,cnyrub,,,,ar1_coefficient,0.4737277756585222,0.5451436899955447,bootstrap_median,0.24770090885367962,0.6734936248708875,1.0,COMPLETED,,58.0,1.0
+rolling_persistence,36.0,,,,2016-12-31,2019-11-30,cnyrub,,,,sum_ar_coefficients,0.47287676878494334,0.5451436899955447,bootstrap_median,0.24770090885367962,0.6731567915455234,1.0,COMPLETED,,58.0,1.0
+rolling_persistence,36.0,,,,2016-12-31,2019-11-30,cnyrub,,,,half_life,0.9297950336053944,1.1424764741219449,bootstrap_median,0.5347508672585266,1.7639626581217887,0.976,COMPLETED,,58.0,1.0
+rolling_persistence,36.0,,,,2017-01-31,2019-12-31,cnyrub,,,,ar1_coefficient,0.470354477417786,0.5612598140602687,bootstrap_median,0.21006484087372723,0.6607497572909978,1.0,COMPLETED,,59.0,1.0
+rolling_persistence,36.0,,,,2017-01-31,2019-12-31,cnyrub,,,,sum_ar_coefficients,0.4681365379013054,0.5612598140602687,bootstrap_median,0.21006484087372723,0.6590607563587925,1.0,COMPLETED,,59.0,1.0
+rolling_persistence,36.0,,,,2017-01-31,2019-12-31,cnyrub,,,,half_life,0.9656232792081771,1.200106576887338,bootstrap_median,0.4935596948779982,1.6862767878464318,0.96,COMPLETED,,59.0,1.0
+rolling_persistence,36.0,,,,2017-02-28,2020-01-31,cnyrub,,,,ar1_coefficient,0.4678753263317946,0.5714763256787412,bootstrap_median,0.26098925666360767,0.6648967675051135,1.0,COMPLETED,,60.0,1.0
+rolling_persistence,36.0,,,,2017-02-28,2020-01-31,cnyrub,,,,sum_ar_coefficients,0.4678753263317946,0.5714763256787412,bootstrap_median,0.26098925666360767,0.6640787827421231,1.0,COMPLETED,,60.0,1.0
+rolling_persistence,36.0,,,,2017-02-28,2020-01-31,cnyrub,,,,half_life,0.9308462449551907,1.2387976133257925,bootstrap_median,0.5443063904591868,1.7039168774231481,0.98,COMPLETED,,60.0,1.0
+rolling_persistence,36.0,,,,2017-03-31,2020-02-29,cnyrub,,,,ar1_coefficient,0.5053739286180619,0.5589387617800351,bootstrap_median,0.2612298112687615,0.6643239548754472,1.0,COMPLETED,,61.0,1.0
+rolling_persistence,36.0,,,,2017-03-31,2020-02-29,cnyrub,,,,sum_ar_coefficients,0.49926858248624795,0.5589387617800351,bootstrap_median,0.24939889022234363,0.6627604471994749,1.0,COMPLETED,,61.0,1.0
+rolling_persistence,36.0,,,,2017-03-31,2020-02-29,cnyrub,,,,half_life,1.0218724859360762,1.1915572916487538,bootstrap_median,0.5393262074376582,1.7370806810799662,0.968,COMPLETED,,61.0,1.0
+rolling_persistence,36.0,,,,2017-04-30,2020-03-31,cnyrub,,,,ar1_coefficient,0.4787260816470441,0.5644314030254131,bootstrap_median,0.26032683089036396,0.6592300497613827,1.0,COMPLETED,,62.0,1.0
+rolling_persistence,36.0,,,,2017-04-30,2020-03-31,cnyrub,,,,sum_ar_coefficients,0.4743212212018274,0.5644314030254131,bootstrap_median,0.25718506640111577,0.6592300497613827,1.0,COMPLETED,,62.0,1.0
+rolling_persistence,36.0,,,,2017-04-30,2020-03-31,cnyrub,,,,half_life,0.9690764535015842,1.2119304790601628,bootstrap_median,0.5292979459098422,1.715836640976326,0.976,COMPLETED,,62.0,1.0
+rolling_persistence,36.0,,,,2017-05-31,2020-04-30,cnyrub,,,,ar1_coefficient,0.5690363185026706,0.6259642879390038,bootstrap_median,0.31925636583723144,0.7014943004041998,1.0,COMPLETED,,63.0,1.0
+rolling_persistence,36.0,,,,2017-05-31,2020-04-30,cnyrub,,,,sum_ar_coefficients,0.546994155563872,0.6259642879390038,bootstrap_median,0.29946859236674295,0.6960711527164931,1.0,COMPLETED,,63.0,1.0
+rolling_persistence,36.0,,,,2017-05-31,2020-04-30,cnyrub,,,,half_life,1.2419002791890137,1.4796231997459677,bootstrap_median,0.6255796466769598,1.9553952945905788,0.988,COMPLETED,,63.0,1.0
+rolling_persistence,36.0,,,,2017-06-30,2020-05-31,cnyrub,,,,ar1_coefficient,0.4485434677196527,0.4957287092447305,bootstrap_median,0.2334215220174152,0.6295958489909438,1.0,COMPLETED,,64.0,1.0
+rolling_persistence,36.0,,,,2017-06-30,2020-05-31,cnyrub,,,,sum_ar_coefficients,0.4342318229868746,0.4957287092447305,bootstrap_median,0.18379652575865935,0.6423540657770442,1.0,COMPLETED,,64.0,1.0
+rolling_persistence,36.0,,,,2017-06-30,2020-05-31,cnyrub,,,,half_life,0.8806556179310768,0.9877740415941179,bootstrap_median,0.4887472741400901,1.499757482774162,0.98,COMPLETED,,64.0,1.0
+rolling_persistence,36.0,,,,2017-07-31,2020-06-30,cnyrub,,,,ar1_coefficient,0.5525147118509535,0.6099980645356757,bootstrap_median,0.35128148916401786,0.6913640471548763,1.0,COMPLETED,,65.0,1.0
+rolling_persistence,36.0,,,,2017-07-31,2020-06-30,cnyrub,,,,sum_ar_coefficients,0.5525147118509535,0.6099980645356757,bootstrap_median,0.35128148916401786,0.6913640471548763,1.0,COMPLETED,,65.0,1.0
+rolling_persistence,36.0,,,,2017-07-31,2020-06-30,cnyrub,,,,half_life,1.1683400353290558,1.4022817906451512,bootstrap_median,0.6625588315962186,1.8780023448294951,1.0,COMPLETED,,65.0,1.0
+rolling_persistence,36.0,,,,2017-08-31,2020-07-31,cnyrub,,,,ar1_coefficient,0.512131608552294,0.5770830880278431,bootstrap_median,0.378472904846221,0.6768619319493838,1.0,COMPLETED,,66.0,1.0
+rolling_persistence,36.0,,,,2017-08-31,2020-07-31,cnyrub,,,,sum_ar_coefficients,0.5168731798618118,0.5770830880278431,bootstrap_median,0.378472904846221,0.6768619319493838,1.0,COMPLETED,,66.0,1.0
+rolling_persistence,36.0,,,,2017-08-31,2020-07-31,cnyrub,,,,half_life,1.0385341715474707,1.260797083543919,bootstrap_median,0.7242625993657252,1.7773398376651879,0.996,COMPLETED,,66.0,1.0
+rolling_persistence,36.0,,,,2017-09-30,2020-08-31,cnyrub,,,,ar1_coefficient,0.4814085182150105,0.5772500169688398,bootstrap_median,0.31899598036758375,0.6595687368425284,1.0,COMPLETED,,67.0,1.0
+rolling_persistence,36.0,,,,2017-09-30,2020-08-31,cnyrub,,,,sum_ar_coefficients,0.48192576525663766,0.5772500169688398,bootstrap_median,0.31899598036758375,0.6595687368425284,1.0,COMPLETED,,67.0,1.0
+rolling_persistence,36.0,,,,2017-09-30,2020-08-31,cnyrub,,,,half_life,0.9481681644350661,1.2614607103937892,bootstrap_median,0.6066530719129776,1.665543765908424,1.0,COMPLETED,,67.0,1.0
+rolling_persistence,36.0,,,,2017-10-31,2020-09-30,cnyrub,,,,ar1_coefficient,0.47299915393498104,0.5325944999870457,bootstrap_median,0.2863140851300211,0.6190227742608395,1.0,COMPLETED,,68.0,1.0
+rolling_persistence,36.0,,,,2017-10-31,2020-09-30,cnyrub,,,,sum_ar_coefficients,0.471272261925477,0.5325944999870457,bootstrap_median,0.2863140851300211,0.6190227742608395,1.0,COMPLETED,,68.0,1.0
+rolling_persistence,36.0,,,,2017-10-31,2020-09-30,cnyrub,,,,half_life,0.9355465950497167,1.1002424701136753,bootstrap_median,0.5756871710990408,1.4509113507242737,0.98,COMPLETED,,68.0,1.0
+rolling_persistence,36.0,,,,2017-11-30,2020-10-31,cnyrub,,,,ar1_coefficient,0.43382821670825156,0.4878226073492535,bootstrap_median,0.2676734762573644,0.5711249362993751,1.0,COMPLETED,,69.0,1.0
+rolling_persistence,36.0,,,,2017-11-30,2020-10-31,cnyrub,,,,sum_ar_coefficients,0.4350129272322576,0.4878226073492535,bootstrap_median,0.2676734762573644,0.5733605711987214,1.0,COMPLETED,,69.0,1.0
+rolling_persistence,36.0,,,,2017-11-30,2020-10-31,cnyrub,,,,half_life,0.8327298384395359,0.9656503904683337,bootstrap_median,0.5323030649929229,1.2403615854444172,0.992,COMPLETED,,69.0,1.0
+rolling_persistence,36.0,,,,2017-12-31,2020-11-30,cnyrub,,,,ar1_coefficient,0.3996461827179213,0.4941121934825707,bootstrap_median,0.23385389874548765,0.6185807962090932,1.0,COMPLETED,,70.0,1.0
+rolling_persistence,36.0,,,,2017-12-31,2020-11-30,cnyrub,,,,sum_ar_coefficients,0.39677487249892923,0.4941121934825707,bootstrap_median,0.23152034434879806,0.5967269742361357,1.0,COMPLETED,,70.0,1.0
+rolling_persistence,36.0,,,,2017-12-31,2020-11-30,cnyrub,,,,half_life,0.7740267681656137,0.9831977052768993,bootstrap_median,0.5008291042564774,1.4748436768654538,0.972,COMPLETED,,70.0,1.0
+rolling_persistence,36.0,,,,2018-01-31,2020-12-31,cnyrub,,,,ar1_coefficient,0.4222563906252218,0.48847701683987876,bootstrap_median,0.2798559827055957,0.5705428123409343,1.0,COMPLETED,,71.0,1.0
+rolling_persistence,36.0,,,,2018-01-31,2020-12-31,cnyrub,,,,sum_ar_coefficients,0.4222563906252218,0.48847701683987876,bootstrap_median,0.2798559827055957,0.5705428123409343,1.0,COMPLETED,,71.0,1.0
+rolling_persistence,36.0,,,,2018-01-31,2020-12-31,cnyrub,,,,half_life,0.8049064863888585,0.9674572432453626,bootstrap_median,0.5454627245609792,1.2352446764192608,0.996,COMPLETED,,71.0,1.0
+rolling_persistence,36.0,,,,2018-02-28,2021-01-31,cnyrub,,,,ar1_coefficient,0.4068072046904524,0.46254083228390397,bootstrap_median,0.20009118592112995,0.5654467953507386,1.0,COMPLETED,,72.0,1.0
+rolling_persistence,36.0,,,,2018-02-28,2021-01-31,cnyrub,,,,sum_ar_coefficients,0.4068072046904524,0.46254083228390397,bootstrap_median,0.1989232954863761,0.5654467953507386,1.0,COMPLETED,,72.0,1.0
+rolling_persistence,36.0,,,,2018-02-28,2021-01-31,cnyrub,,,,half_life,0.7855454656245542,0.8989997471963321,bootstrap_median,0.4793066875694611,1.2359952476329288,0.96,COMPLETED,,72.0,1.0
+rolling_persistence,36.0,,,,2018-03-31,2021-02-28,cnyrub,,,,ar1_coefficient,0.4339252685577029,0.4849595851789194,bootstrap_median,0.24494186101051146,0.6000546279876491,1.0,COMPLETED,,73.0,1.0
+rolling_persistence,36.0,,,,2018-03-31,2021-02-28,cnyrub,,,,sum_ar_coefficients,0.4324664325749576,0.4849595851789194,bootstrap_median,0.24406777923118994,0.6000546279876491,1.0,COMPLETED,,73.0,1.0
+rolling_persistence,36.0,,,,2018-03-31,2021-02-28,cnyrub,,,,half_life,0.8302339091896067,0.957796083602355,bootstrap_median,0.49273510592951525,1.3571717287449647,1.0,COMPLETED,,73.0,1.0
+rolling_persistence,36.0,,,,2018-04-30,2021-03-31,cnyrub,,,,ar1_coefficient,0.4687170949518695,0.5163127034733273,bootstrap_median,0.3103382039363384,0.599388245570447,1.0,COMPLETED,,74.0,1.0
+rolling_persistence,36.0,,,,2018-04-30,2021-03-31,cnyrub,,,,sum_ar_coefficients,0.4687170949518695,0.5163127034733273,bootstrap_median,0.3103382039363384,0.599388245570447,1.0,COMPLETED,,74.0,1.0
+rolling_persistence,36.0,,,,2018-04-30,2021-03-31,cnyrub,,,,half_life,0.914741298491266,1.0485664524189626,bootstrap_median,0.5954857101718787,1.3549745575296297,0.996,COMPLETED,,74.0,1.0
+rolling_persistence,36.0,,,,2018-05-31,2021-04-30,cnyrub,,,,ar1_coefficient,0.458713477997878,0.5140112245931551,bootstrap_median,0.26828830221981,0.5940056813499671,1.0,COMPLETED,,75.0,1.0
+rolling_persistence,36.0,,,,2018-05-31,2021-04-30,cnyrub,,,,sum_ar_coefficients,0.458713477997878,0.5140112245931551,bootstrap_median,0.26828830221981,0.5940056813499671,1.0,COMPLETED,,75.0,1.0
+rolling_persistence,36.0,,,,2018-05-31,2021-04-30,cnyrub,,,,half_life,0.8905882575394319,1.0415275461136322,bootstrap_median,0.5347405455018666,1.3310777719456368,0.996,COMPLETED,,75.0,1.0
+rolling_persistence,36.0,,,,2018-06-30,2021-05-31,cnyrub,,,,ar1_coefficient,0.4813364102202383,0.5397093725532726,bootstrap_median,0.2743573122736073,0.6426631958057696,1.0,COMPLETED,,76.0,1.0
+rolling_persistence,36.0,,,,2018-06-30,2021-05-31,cnyrub,,,,sum_ar_coefficients,0.4813364102202383,0.5397093725532726,bootstrap_median,0.2743573122736073,0.6422588838346801,1.0,COMPLETED,,76.0,1.0
+rolling_persistence,36.0,,,,2018-06-30,2021-05-31,cnyrub,,,,half_life,0.9479734373752169,1.1239170802384377,bootstrap_median,0.5359458753755632,1.5677293913521424,1.0,COMPLETED,,76.0,1.0
+rolling_persistence,36.0,,,,2018-07-31,2021-06-30,cnyrub,,,,ar1_coefficient,0.5613197151140343,0.6300376159942223,bootstrap_median,0.4105949586522547,0.7112978380677862,1.0,COMPLETED,,77.0,1.0
+rolling_persistence,36.0,,,,2018-07-31,2021-06-30,cnyrub,,,,sum_ar_coefficients,0.5613197151140343,0.6300376159942223,bootstrap_median,0.4105949586522547,0.7112978380677862,1.0,COMPLETED,,77.0,1.0
+rolling_persistence,36.0,,,,2018-07-31,2021-06-30,cnyrub,,,,half_life,1.2003571609157393,1.5003973160519144,bootstrap_median,0.778721324746507,2.0348300365851153,1.0,COMPLETED,,77.0,1.0
+rolling_persistence,36.0,,,,2018-08-31,2021-07-31,cnyrub,,,,ar1_coefficient,0.5149670332482985,0.5603332596246142,bootstrap_median,0.3315315245677817,0.6361592195488297,1.0,COMPLETED,,78.0,1.0
+rolling_persistence,36.0,,,,2018-08-31,2021-07-31,cnyrub,,,,sum_ar_coefficients,0.5149670332482985,0.5603332596246142,bootstrap_median,0.32684554719543246,0.6361592195488297,1.0,COMPLETED,,78.0,1.0
+rolling_persistence,36.0,,,,2018-08-31,2021-07-31,cnyrub,,,,half_life,1.0478113422724151,1.1966833214378798,bootstrap_median,0.6300877012925415,1.5353480847174863,0.996,COMPLETED,,78.0,1.0
+rolling_persistence,36.0,,,,2018-09-30,2021-08-31,cnyrub,,,,ar1_coefficient,0.47953253153294595,0.5669482113374736,bootstrap_median,0.3176407559575093,0.6472740910886688,1.0,COMPLETED,,79.0,1.0
+rolling_persistence,36.0,,,,2018-09-30,2021-08-31,cnyrub,,,,sum_ar_coefficients,0.47878661327682026,0.5669482113374736,bootstrap_median,0.31313393226851005,0.6508987679740139,1.0,COMPLETED,,79.0,1.0
+rolling_persistence,36.0,,,,2018-09-30,2021-08-31,cnyrub,,,,half_life,0.9431300001876791,1.2214320201345872,bootstrap_median,0.6044052617216555,1.5935241975279424,1.0,COMPLETED,,79.0,1.0
+rolling_persistence,36.0,,,,2018-10-31,2021-09-30,cnyrub,,,,ar1_coefficient,0.5428630378950934,0.6120198683364348,bootstrap_median,0.39129470276769013,0.6789168790123359,1.0,COMPLETED,,80.0,1.0
+rolling_persistence,36.0,,,,2018-10-31,2021-09-30,cnyrub,,,,sum_ar_coefficients,0.5428630378950934,0.6120198683364348,bootstrap_median,0.39129470276769013,0.6783411292721384,1.0,COMPLETED,,80.0,1.0
+rolling_persistence,36.0,,,,2018-10-31,2021-09-30,cnyrub,,,,half_life,1.1346394833281064,1.4117322734904674,bootstrap_median,0.7387314573493745,1.789899630012212,1.0,COMPLETED,,80.0,1.0
+rolling_persistence,36.0,,,,2018-11-30,2021-10-31,cnyrub,,,,ar1_coefficient,0.6161112571879797,0.7030129523425015,bootstrap_median,0.4479757955358941,0.7549084325174803,1.0,COMPLETED,,81.0,1.0
+rolling_persistence,36.0,,,,2018-11-30,2021-10-31,cnyrub,,,,sum_ar_coefficients,0.6161112571879797,0.7030129523425015,bootstrap_median,0.4476694913185283,0.7549084325174803,1.0,COMPLETED,,81.0,1.0
+rolling_persistence,36.0,,,,2018-11-30,2021-10-31,cnyrub,,,,half_life,1.4311767681821193,1.967044819303969,bootstrap_median,0.863179755662734,2.4653350107605037,1.0,COMPLETED,,81.0,1.0
+rolling_persistence,36.0,,,,2018-12-31,2021-11-30,cnyrub,,,,ar1_coefficient,0.6048432909697844,0.6772215859854791,bootstrap_median,0.42811609647374554,0.7364857720260598,1.0,COMPLETED,,82.0,1.0
+rolling_persistence,36.0,,,,2018-12-31,2021-11-30,cnyrub,,,,sum_ar_coefficients,0.6048432909697844,0.6772215859854791,bootstrap_median,0.42811609647374554,0.7364857720260598,1.0,COMPLETED,,82.0,1.0
+rolling_persistence,36.0,,,,2018-12-31,2021-11-30,cnyrub,,,,half_life,1.3786130722830676,1.7784096712977968,bootstrap_median,0.8170446913886945,2.266185215212084,1.0,COMPLETED,,82.0,1.0
+rolling_persistence,36.0,,,,2019-01-31,2021-12-31,cnyrub,,,,ar1_coefficient,0.6037859079365326,0.6574283573315426,bootstrap_median,0.46164156669258344,0.7154662844996919,1.0,COMPLETED,,83.0,1.0
+rolling_persistence,36.0,,,,2019-01-31,2021-12-31,cnyrub,,,,sum_ar_coefficients,0.6000950557788527,0.6574283573315426,bootstrap_median,0.45622663730208607,0.7154662844996919,1.0,COMPLETED,,83.0,1.0
+rolling_persistence,36.0,,,,2019-01-31,2021-12-31,cnyrub,,,,half_life,1.3738343420441583,1.652634673611417,bootstrap_median,0.8967407880368498,2.07020349084546,1.0,COMPLETED,,83.0,1.0
+rolling_persistence,36.0,,,,2019-02-28,2022-01-31,cnyrub,,,,ar1_coefficient,0.6531530634759051,0.6976500344373922,bootstrap_median,0.4741012173570436,0.7638455745211764,1.0,COMPLETED,,84.0,1.0
+rolling_persistence,36.0,,,,2019-02-28,2022-01-31,cnyrub,,,,sum_ar_coefficients,0.6510962419819599,0.6976500344373922,bootstrap_median,0.4741012173570436,0.7656444800456094,1.0,COMPLETED,,84.0,1.0
+rolling_persistence,36.0,,,,2019-02-28,2022-01-31,cnyrub,,,,half_life,1.627383782231659,1.9252073016111249,bootstrap_median,0.9287363778310377,2.5730589793847676,1.0,COMPLETED,,84.0,1.0
+rolling_persistence,36.0,,,,2019-03-31,2022-02-28,cnyrub,,,,ar1_coefficient,0.6694286140322339,0.7480864121924137,bootstrap_median,0.5137365482767243,0.7951774297076195,1.0,COMPLETED,,85.0,1.0
+rolling_persistence,36.0,,,,2019-03-31,2022-02-28,cnyrub,,,,sum_ar_coefficients,0.6629034908805569,0.7480864121924137,bootstrap_median,0.5132630563820325,0.7951774297076195,1.0,COMPLETED,,85.0,1.0
+rolling_persistence,36.0,,,,2019-03-31,2022-02-28,cnyrub,,,,half_life,1.7271668329609469,2.3882127294091493,bootstrap_median,1.040691854838013,3.0243348994744714,1.0,COMPLETED,,85.0,1.0
+rolling_persistence,36.0,,,,2019-04-30,2022-03-31,cnyrub,,,,ar1_coefficient,2.3051138076995557,2.3051138077091764,bootstrap_median,2.3051138076707196,2.3051138077490654,1.0,COMPLETED,,86.0,1.0
+rolling_persistence,36.0,,,,2019-04-30,2022-03-31,cnyrub,,,,sum_ar_coefficients,2.3051138077091142,2.3051138077091764,bootstrap_median,2.3051138076698248,2.3051138077508675,1.0,COMPLETED,,86.0,1.0
+rolling_persistence,36.0,,,,2019-04-30,2022-03-31,cnyrub,,,,half_life,,,,,,0.0,COMPLETED,,86.0,1.0
+rolling_persistence,36.0,,,,2019-05-31,2022-04-30,cnyrub,,,,ar1_coefficient,0.22746530588227437,0.21928021467140996,bootstrap_median,0.06015802797481688,0.331023615590673,1.0,COMPLETED,,87.0,1.0
+rolling_persistence,36.0,,,,2019-05-31,2022-04-30,cnyrub,,,,sum_ar_coefficients,0.22746530588227437,0.21928021467140996,bootstrap_median,0.06015802797481688,0.331023615590673,1.0,COMPLETED,,87.0,1.0
+rolling_persistence,36.0,,,,2019-05-31,2022-04-30,cnyrub,,,,half_life,0.46810360293558184,0.45679778964147544,bootstrap_median,0.24660269137884852,0.6269616376580421,1.0,COMPLETED,,87.0,1.0
+rolling_persistence,36.0,,,,2019-06-30,2022-05-31,cnyrub,,,,ar1_coefficient,0.16584462291039845,0.20401674691812377,bootstrap_median,0.03859175323494326,0.2747457373534717,1.0,COMPLETED,,88.0,1.0
+rolling_persistence,36.0,,,,2019-06-30,2022-05-31,cnyrub,,,,sum_ar_coefficients,0.16584462291039845,0.20401674691812377,bootstrap_median,0.03859175323494326,0.2747457373534717,1.0,COMPLETED,,88.0,1.0
+rolling_persistence,36.0,,,,2019-06-30,2022-05-31,cnyrub,,,,half_life,0.3887982306704053,0.4360641609251373,bootstrap_median,0.22186439489091028,0.5420710636096042,0.964,COMPLETED,,88.0,1.0
+rolling_persistence,36.0,,,,2019-07-31,2022-06-30,cnyrub,,,,ar1_coefficient,0.1806022674197354,0.20978326847384873,bootstrap_median,0.048539683286935066,0.3005815061447731,1.0,COMPLETED,,89.0,1.0
+rolling_persistence,36.0,,,,2019-07-31,2022-06-30,cnyrub,,,,sum_ar_coefficients,0.17766903691809058,0.20978326847384873,bootstrap_median,0.046805270448728384,0.3005815061447731,1.0,COMPLETED,,89.0,1.0
+rolling_persistence,36.0,,,,2019-07-31,2022-06-30,cnyrub,,,,half_life,0.4113192419598195,0.44384703101081446,bootstrap_median,0.23775249008571053,0.5771616303905511,0.976,COMPLETED,,89.0,1.0
+rolling_persistence,36.0,,,,2019-08-31,2022-07-31,cnyrub,,,,ar1_coefficient,0.17086415136405056,0.22086462696883127,bootstrap_median,0.05118512337607808,0.29947971727836975,1.0,COMPLETED,,90.0,1.0
+rolling_persistence,36.0,,,,2019-08-31,2022-07-31,cnyrub,,,,sum_ar_coefficients,0.17086415136405056,0.22086462696883127,bootstrap_median,0.05118512337607808,0.29947971727836975,1.0,COMPLETED,,90.0,1.0
+rolling_persistence,36.0,,,,2019-08-31,2022-07-31,cnyrub,,,,half_life,0.39294648998595727,0.45897546160428765,bootstrap_median,0.2440966484063813,0.5781997325417392,0.98,COMPLETED,,90.0,1.0
+rolling_persistence,36.0,,,,2019-09-30,2022-08-31,cnyrub,,,,ar1_coefficient,0.18832918375834054,0.2247026716809689,bootstrap_median,0.04976850902149547,0.31497743626936486,1.0,COMPLETED,,91.0,1.0
+rolling_persistence,36.0,,,,2019-09-30,2022-08-31,cnyrub,,,,sum_ar_coefficients,0.18832918375834054,0.2247026716809689,bootstrap_median,0.04976850902149547,0.31497743626936486,1.0,COMPLETED,,91.0,1.0
+rolling_persistence,36.0,,,,2019-09-30,2022-08-31,cnyrub,,,,half_life,0.41783254081327426,0.46427177586992924,bootstrap_median,0.23798467075773266,0.600094890473191,0.992,COMPLETED,,91.0,1.0
+rolling_persistence,36.0,,,,2019-10-31,2022-09-30,cnyrub,,,,ar1_coefficient,0.17234732003581266,0.2232238460726223,bootstrap_median,0.0373216065169353,0.2939440251471546,1.0,COMPLETED,,92.0,1.0
+rolling_persistence,36.0,,,,2019-10-31,2022-09-30,cnyrub,,,,sum_ar_coefficients,0.17234732003581266,0.2232238460726223,bootstrap_median,0.0373216065169353,0.2939440251471546,1.0,COMPLETED,,92.0,1.0
+rolling_persistence,36.0,,,,2019-10-31,2022-09-30,cnyrub,,,,half_life,0.3995038586324954,0.4622274772168861,bootstrap_median,0.21231872173711064,0.567142880892315,0.992,COMPLETED,,92.0,1.0
+rolling_persistence,36.0,,,,2019-11-30,2022-10-31,cnyrub,,,,ar1_coefficient,0.19482981607677682,0.22220848835040982,bootstrap_median,0.053367490972315815,0.30925172615673546,1.0,COMPLETED,,93.0,1.0
+rolling_persistence,36.0,,,,2019-11-30,2022-10-31,cnyrub,,,,sum_ar_coefficients,0.19482981607677682,0.22220848835040982,bootstrap_median,0.053367490972315815,0.30925172615673546,1.0,COMPLETED,,93.0,1.0
+rolling_persistence,36.0,,,,2019-11-30,2022-10-31,cnyrub,,,,half_life,0.42714310790821325,0.4608264847088358,bootstrap_median,0.24349913367370674,0.5932812822755313,0.988,COMPLETED,,93.0,1.0
+rolling_persistence,36.0,,,,2019-12-31,2022-11-30,cnyrub,,,,ar1_coefficient,0.17813873429819171,0.2217822275767002,bootstrap_median,0.034845461142128116,0.3029250380961988,1.0,COMPLETED,,94.0,1.0
+rolling_persistence,36.0,,,,2019-12-31,2022-11-30,cnyrub,,,,sum_ar_coefficients,0.17813873429819171,0.2217822275767002,bootstrap_median,0.034845461142128116,0.3029250380961988,1.0,COMPLETED,,94.0,1.0
+rolling_persistence,36.0,,,,2019-12-31,2022-11-30,cnyrub,,,,half_life,0.40478751219897413,0.46023895888837124,bootstrap_median,0.21767933026260775,0.5833645131772958,0.968,COMPLETED,,94.0,1.0
+rolling_persistence,36.0,,,,2020-01-31,2022-12-31,cnyrub,,,,ar1_coefficient,0.1788833674402256,0.21716726862395855,bootstrap_median,0.04628843552167826,0.31315488138359,1.0,COMPLETED,,95.0,1.0
+rolling_persistence,36.0,,,,2020-01-31,2022-12-31,cnyrub,,,,sum_ar_coefficients,0.1788833674402256,0.21716726862395855,bootstrap_median,0.04628843552167826,0.31315488138359,1.0,COMPLETED,,95.0,1.0
+rolling_persistence,36.0,,,,2020-01-31,2022-12-31,cnyrub,,,,half_life,0.4096917810584723,0.4539014472343632,bootstrap_median,0.23985898016662197,0.5984277904994731,0.98,COMPLETED,,95.0,1.0
+rolling_persistence,36.0,,,,2020-02-29,2023-01-31,cnyrub,,,,ar1_coefficient,0.18093888608068015,0.21396151269807115,bootstrap_median,0.03879970597151253,0.2836950713437123,1.0,COMPLETED,,96.0,1.0
+rolling_persistence,36.0,,,,2020-02-29,2023-01-31,cnyrub,,,,sum_ar_coefficients,0.18093888608068015,0.21396151269807115,bootstrap_median,0.03879970597151253,0.2836950713437123,1.0,COMPLETED,,96.0,1.0
+rolling_persistence,36.0,,,,2020-02-29,2023-01-31,cnyrub,,,,half_life,0.40652064941971033,0.4495237054406717,bootstrap_median,0.22137007245122386,0.5512385407953417,0.984,COMPLETED,,96.0,1.0
+rolling_persistence,36.0,,,,2020-03-31,2023-02-28,cnyrub,,,,ar1_coefficient,0.16417073822288486,0.21407079568185708,bootstrap_median,0.04285420679901919,0.29112260552709895,1.0,COMPLETED,,97.0,1.0
+rolling_persistence,36.0,,,,2020-03-31,2023-02-28,cnyrub,,,,sum_ar_coefficients,0.16417073822288486,0.21407079568185708,bootstrap_median,0.04285420679901919,0.29112260552709895,1.0,COMPLETED,,97.0,1.0
+rolling_persistence,36.0,,,,2020-03-31,2023-02-28,cnyrub,,,,half_life,0.3886920786278765,0.44967261740006625,bootstrap_median,0.22735222635956642,0.5675471619753258,0.972,COMPLETED,,97.0,1.0
+rolling_persistence,36.0,,,,2020-04-30,2023-03-31,cnyrub,,,,ar1_coefficient,0.16189232505377452,0.2159387327859102,bootstrap_median,0.042697562553241176,0.276328040428201,1.0,COMPLETED,,98.0,1.0
+rolling_persistence,36.0,,,,2020-04-30,2023-03-31,cnyrub,,,,sum_ar_coefficients,0.16189232505377452,0.2159387327859102,bootstrap_median,0.042697562553241176,0.276328040428201,1.0,COMPLETED,,98.0,1.0
+rolling_persistence,36.0,,,,2020-04-30,2023-03-31,cnyrub,,,,half_life,0.3863936316246572,0.4522214365625869,bootstrap_median,0.22844860167495806,0.540415944907418,0.972,COMPLETED,,98.0,1.0
+rolling_persistence,36.0,,,,2020-05-31,2023-04-30,cnyrub,,,,ar1_coefficient,0.17684659286460122,0.21814038634711533,bootstrap_median,0.052922055605293714,0.30256386462585927,1.0,COMPLETED,,99.0,1.0
+rolling_persistence,36.0,,,,2020-05-31,2023-04-30,cnyrub,,,,sum_ar_coefficients,0.17684659286460122,0.21814038634711533,bootstrap_median,0.052922055605293714,0.30256386462585927,1.0,COMPLETED,,99.0,1.0
+rolling_persistence,36.0,,,,2020-05-31,2023-04-30,cnyrub,,,,half_life,0.4029151572765485,0.4552342652277549,bootstrap_median,0.2482855769674755,0.5809216187196058,0.984,COMPLETED,,99.0,1.0
+rolling_persistence,36.0,,,,2020-06-30,2023-05-31,cnyrub,,,,ar1_coefficient,0.16949204075590524,0.2180351366408577,bootstrap_median,0.05385070158561864,0.28951992438659735,1.0,COMPLETED,,100.0,1.0
+rolling_persistence,36.0,,,,2020-06-30,2023-05-31,cnyrub,,,,sum_ar_coefficients,0.16949204075590524,0.2180351366408577,bootstrap_median,0.05385070158561864,0.28951992438659735,1.0,COMPLETED,,100.0,1.0
+rolling_persistence,36.0,,,,2020-06-30,2023-05-31,cnyrub,,,,half_life,0.4024808791433582,0.45509002167787255,bootstrap_median,0.24646705066415592,0.5594311454275251,0.976,COMPLETED,,100.0,1.0
+rolling_persistence,36.0,,,,2020-07-31,2023-06-30,cnyrub,,,,ar1_coefficient,0.18276833994996153,0.21738115101901404,bootstrap_median,0.04134828638881627,0.3033383108342657,1.0,COMPLETED,,101.0,1.0
+rolling_persistence,36.0,,,,2020-07-31,2023-06-30,cnyrub,,,,sum_ar_coefficients,0.18276833994996153,0.21738115101901404,bootstrap_median,0.04134828638881627,0.3033383108342657,1.0,COMPLETED,,101.0,1.0
+rolling_persistence,36.0,,,,2020-07-31,2023-06-30,cnyrub,,,,half_life,0.4099409145578278,0.4541942293961739,bootstrap_median,0.22686844801941713,0.5971834691890294,0.98,COMPLETED,,101.0,1.0
+rolling_persistence,36.0,,,,2020-08-31,2023-07-31,cnyrub,,,,ar1_coefficient,0.1862252238377829,0.21655310360990773,bootstrap_median,0.07071379297521053,0.2998728333075519,1.0,COMPLETED,,102.0,1.0
+rolling_persistence,36.0,,,,2020-08-31,2023-07-31,cnyrub,,,,sum_ar_coefficients,0.1862252238377829,0.21655310360990773,bootstrap_median,0.07071379297521053,0.2998728333075519,1.0,COMPLETED,,102.0,1.0
+rolling_persistence,36.0,,,,2020-08-31,2023-07-31,cnyrub,,,,half_life,0.4146569934752001,0.45306121656339876,bootstrap_median,0.2679258328033131,0.5765556446630116,0.984,COMPLETED,,102.0,1.0
+rolling_persistence,36.0,,,,2020-09-30,2023-08-31,cnyrub,,,,ar1_coefficient,0.17051772319755,0.21438145398227576,bootstrap_median,0.03793279857343801,0.29085029382454197,1.0,COMPLETED,,103.0,1.0
+rolling_persistence,36.0,,,,2020-09-30,2023-08-31,cnyrub,,,,sum_ar_coefficients,0.17051772319755,0.21438145398227576,bootstrap_median,0.03793279857343801,0.29085029382454197,1.0,COMPLETED,,103.0,1.0
+rolling_persistence,36.0,,,,2020-09-30,2023-08-31,cnyrub,,,,half_life,0.3998044704069073,0.4500960524376642,bootstrap_median,0.21678629751291484,0.562454635067543,0.976,COMPLETED,,103.0,1.0
+rolling_persistence,36.0,,,,2020-10-31,2023-09-30,cnyrub,,,,ar1_coefficient,0.18816968101278975,0.21271766431837952,bootstrap_median,0.08561340008991628,0.27878183073577906,1.0,COMPLETED,,104.0,1.0
+rolling_persistence,36.0,,,,2020-10-31,2023-09-30,cnyrub,,,,sum_ar_coefficients,0.18816968101278975,0.21271766431837952,bootstrap_median,0.08561340008991628,0.27878183073577906,1.0,COMPLETED,,104.0,1.0
+rolling_persistence,36.0,,,,2020-10-31,2023-09-30,cnyrub,,,,half_life,0.427940723550718,0.4478303897939885,bootstrap_median,0.29454706232910466,0.5432663244727995,0.976,COMPLETED,,104.0,1.0
+rolling_persistence,36.0,,,,2020-11-30,2023-10-31,cnyrub,,,,ar1_coefficient,0.16316277000472676,0.2116745388670109,bootstrap_median,0.04068461579700309,0.29339510547544717,1.0,COMPLETED,,105.0,1.0
+rolling_persistence,36.0,,,,2020-11-30,2023-10-31,cnyrub,,,,sum_ar_coefficients,0.16316277000472676,0.2116745388670109,bootstrap_median,0.04068461579700309,0.29339510547544717,1.0,COMPLETED,,105.0,1.0
+rolling_persistence,36.0,,,,2020-11-30,2023-10-31,cnyrub,,,,half_life,0.39152099059197,0.44641255862360874,bootstrap_median,0.22260776136798174,0.5654931185931952,0.984,COMPLETED,,105.0,1.0
+rolling_persistence,36.0,,,,2020-12-31,2023-11-30,cnyrub,,,,ar1_coefficient,0.1763597015059593,0.211358362287387,bootstrap_median,0.05219485120345263,0.29281933055713233,1.0,COMPLETED,,106.0,1.0
+rolling_persistence,36.0,,,,2020-12-31,2023-11-30,cnyrub,,,,sum_ar_coefficients,0.1763597015059593,0.211358362287387,bootstrap_median,0.05219485120345263,0.29281933055713233,1.0,COMPLETED,,106.0,1.0
+rolling_persistence,36.0,,,,2020-12-31,2023-11-30,cnyrub,,,,half_life,0.4042980320782885,0.44598320505707334,bootstrap_median,0.24489405614931323,0.5649901134335481,0.964,COMPLETED,,106.0,1.0
+rolling_persistence,36.0,,,,2021-01-31,2023-12-31,cnyrub,,,,ar1_coefficient,0.17815885069431153,0.20987038622787196,bootstrap_median,0.06780985728396657,0.28913691646594114,1.0,COMPLETED,,107.0,1.0
+rolling_persistence,36.0,,,,2021-01-31,2023-12-31,cnyrub,,,,sum_ar_coefficients,0.17815885069431153,0.20987038622787196,bootstrap_median,0.06780985728396657,0.28913691646594114,1.0,COMPLETED,,107.0,1.0
+rolling_persistence,36.0,,,,2021-01-31,2023-12-31,cnyrub,,,,half_life,0.40715982348121793,0.44396506370405325,bootstrap_median,0.26680984317538614,0.5601800992889049,0.976,COMPLETED,,107.0,1.0
+rolling_persistence,36.0,,,,2021-02-28,2024-01-31,cnyrub,,,,ar1_coefficient,0.15342692663710078,0.21053162537900724,bootstrap_median,0.04413335151373976,0.29055354668288197,1.0,COMPLETED,,108.0,1.0
+rolling_persistence,36.0,,,,2021-02-28,2024-01-31,cnyrub,,,,sum_ar_coefficients,0.15342692663710078,0.21053162537900724,bootstrap_median,0.04413335151373976,0.29055354668288197,1.0,COMPLETED,,108.0,1.0
+rolling_persistence,36.0,,,,2021-02-28,2024-01-31,cnyrub,,,,half_life,0.37930737457923014,0.4448614024909,bootstrap_median,0.22979600953119367,0.5640099635186862,0.976,COMPLETED,,108.0,1.0
+rolling_persistence,36.0,,,,2021-03-31,2024-02-29,cnyrub,,,,ar1_coefficient,0.1805884598212561,0.21075412675478666,bootstrap_median,0.04218560206514472,0.29336756941367265,1.0,COMPLETED,,109.0,1.0
+rolling_persistence,36.0,,,,2021-03-31,2024-02-29,cnyrub,,,,sum_ar_coefficients,0.1805884598212561,0.21075412675478666,bootstrap_median,0.04218560206514472,0.29336756941367265,1.0,COMPLETED,,109.0,1.0
+rolling_persistence,36.0,,,,2021-03-31,2024-02-29,cnyrub,,,,half_life,0.4141363257849867,0.44516319223642803,bootstrap_median,0.23834000192611715,0.569802406713886,0.968,COMPLETED,,109.0,1.0
+rolling_persistence,36.0,,,,2021-04-30,2024-03-31,cnyrub,,,,ar1_coefficient,0.2118431064850712,0.2110577022172083,bootstrap_median,0.20307463136836001,0.22040656159433852,1.0,COMPLETED,,110.0,12.0
+rolling_persistence,36.0,,,,2021-04-30,2024-03-31,cnyrub,,,,sum_ar_coefficients,-0.37914641637724533,-0.36996469780085056,bootstrap_median,-0.4756266460011265,-0.28634697530042147,1.0,COMPLETED,,110.0,12.0
+rolling_persistence,36.0,,,,2021-04-30,2024-03-31,cnyrub,,,,half_life,0.44664157085886885,0.44557509307371507,bootstrap_median,0.4347980979974058,0.45834536252260066,1.0,COMPLETED,,110.0,12.0
+rolling_persistence,36.0,,,,2021-05-31,2024-04-30,cnyrub,,,,ar1_coefficient,0.21044745803428805,0.2122923302429231,bootstrap_median,0.2057870154417547,0.21677338205995553,1.0,COMPLETED,,111.0,12.0
+rolling_persistence,36.0,,,,2021-05-31,2024-04-30,cnyrub,,,,sum_ar_coefficients,0.1647056369997955,0.4123648178723027,bootstrap_median,-0.2525984936953464,0.4610312381017112,1.0,COMPLETED,,111.0,12.0
+rolling_persistence,36.0,,,,2021-05-31,2024-04-30,cnyrub,,,,half_life,0.4447472670405636,0.4472520253429405,bootstrap_median,0.4384472384847862,0.4533624922688929,1.0,COMPLETED,,111.0,12.0
+rolling_persistence,36.0,,,,2021-06-30,2024-05-31,cnyrub,,,,ar1_coefficient,0.20938623354541835,0.2120824020505023,bootstrap_median,0.20341375165588135,0.21621717317732234,1.0,COMPLETED,,112.0,11.0
+rolling_persistence,36.0,,,,2021-06-30,2024-05-31,cnyrub,,,,sum_ar_coefficients,0.36811619525603956,0.5149346273004801,bootstrap_median,0.035574203540886785,0.6085180079274151,1.0,COMPLETED,,112.0,11.0
+rolling_persistence,36.0,,,,2021-06-30,2024-05-31,cnyrub,,,,half_life,0.44330927979421314,0.4469666914939711,bootstrap_median,0.43525365158882084,0.45260195271487685,1.0,COMPLETED,,112.0,11.0
+rolling_persistence,36.0,,,,2021-07-31,2024-06-30,cnyrub,,,,ar1_coefficient,0.2089422512469856,0.21259446234980425,bootstrap_median,0.20055505476458418,0.22020476730616867,1.0,COMPLETED,,113.0,10.0
+rolling_persistence,36.0,,,,2021-07-31,2024-06-30,cnyrub,,,,sum_ar_coefficients,0.46569490440910055,0.6444634552439215,bootstrap_median,-0.1729171069554892,0.7088908212286187,1.0,COMPLETED,,113.0,10.0
+rolling_persistence,36.0,,,,2021-07-31,2024-06-30,cnyrub,,,,half_life,0.44270827311959693,0.44766282644867067,bootstrap_median,0.4314194590470718,0.45806791533487834,1.0,COMPLETED,,113.0,10.0
+rolling_persistence,36.0,,,,2021-08-31,2024-07-31,cnyrub,,,,ar1_coefficient,0.2021547307256656,0.21312705166258475,bootstrap_median,0.19126642234788316,0.21828508148184866,1.0,COMPLETED,,114.0,9.0
+rolling_persistence,36.0,,,,2021-08-31,2024-07-31,cnyrub,,,,sum_ar_coefficients,0.585403068099986,0.7949448792936318,bootstrap_median,-0.1533596446081072,0.799846615019924,1.0,COMPLETED,,114.0,9.0
+rolling_persistence,36.0,,,,2021-08-31,2024-07-31,cnyrub,,,,half_life,0.4335633289502619,0.4483873892481907,bootstrap_median,0.4190509876350867,0.45543262195355616,1.0,COMPLETED,,114.0,9.0
+rolling_persistence,36.0,,,,2021-09-30,2024-08-31,cnyrub,,,,ar1_coefficient,0.21026031595196737,0.2126862472052063,bootstrap_median,0.20082171912821956,0.21937724716571444,1.0,COMPLETED,,115.0,8.0
+rolling_persistence,36.0,,,,2021-09-30,2024-08-31,cnyrub,,,,sum_ar_coefficients,0.31812188328921476,0.5079605119116453,bootstrap_median,-0.15278225244596494,0.59432508651395,1.0,COMPLETED,,115.0,8.0
+rolling_persistence,36.0,,,,2021-09-30,2024-08-31,cnyrub,,,,half_life,0.4444935346583328,0.4477876576174944,bootstrap_median,0.4317765481128399,0.45693101330923236,1.0,COMPLETED,,115.0,8.0
+rolling_persistence,36.0,,,,2021-10-31,2024-09-30,cnyrub,,,,ar1_coefficient,0.21140432231431455,0.21239654640163877,bootstrap_median,0.20047651667492294,0.22237036896515433,1.0,COMPLETED,,116.0,7.0
+rolling_persistence,36.0,,,,2021-10-31,2024-09-30,cnyrub,,,,sum_ar_coefficients,0.4411473605536742,0.5225730328396022,bootstrap_median,0.21249515958821297,0.612391650079499,1.0,COMPLETED,,116.0,7.0
+rolling_persistence,36.0,,,,2021-10-31,2024-09-30,cnyrub,,,,half_life,0.4460456304204082,0.44739370611173884,bootstrap_median,0.4313143088332249,0.4610497060996293,1.0,COMPLETED,,116.0,7.0
+rolling_persistence,36.0,,,,2021-11-30,2024-10-31,cnyrub,,,,ar1_coefficient,0.20943062810113,0.2127195496212985,bootstrap_median,0.19306752460404614,0.22280499669064643,1.0,COMPLETED,,117.0,6.0
+rolling_persistence,36.0,,,,2021-11-30,2024-10-31,cnyrub,,,,sum_ar_coefficients,0.5208291851814326,0.6284755825269273,bootstrap_median,0.2507888927149259,0.6927987212549729,1.0,COMPLETED,,117.0,6.0
+rolling_persistence,36.0,,,,2021-11-30,2024-10-31,cnyrub,,,,half_life,0.44336939236445055,0.4478329541587978,bootstrap_median,0.4214390105130477,0.46164929485831957,1.0,COMPLETED,,117.0,6.0
+rolling_persistence,36.0,,,,2021-12-31,2024-11-30,cnyrub,,,,ar1_coefficient,0.20102092413879402,0.21231091550544362,bootstrap_median,0.18310035212286518,0.22034674628318024,1.0,COMPLETED,,118.0,5.0
+rolling_persistence,36.0,,,,2021-12-31,2024-11-30,cnyrub,,,,sum_ar_coefficients,0.6506879474952403,0.7273405162666418,bootstrap_median,0.46010803822172963,0.7731260317174362,1.0,COMPLETED,,118.0,5.0
+rolling_persistence,36.0,,,,2021-12-31,2024-11-30,cnyrub,,,,half_life,0.43204340017200793,0.44727729033053587,bootstrap_median,0.4082809953350978,0.4582631183142233,1.0,COMPLETED,,118.0,5.0
+rolling_persistence,36.0,,,,2022-01-31,2024-12-31,cnyrub,,,,ar1_coefficient,0.20690600261259878,0.2140856908496193,bootstrap_median,0.19102654493815732,0.22716878957075937,1.0,COMPLETED,,119.0,4.0
+rolling_persistence,36.0,,,,2022-01-31,2024-12-31,cnyrub,,,,sum_ar_coefficients,0.6066653983442306,0.6617114099728606,bootstrap_median,0.49946610539966724,0.7179108045088927,1.0,COMPLETED,,119.0,4.0
+rolling_persistence,36.0,,,,2022-01-31,2024-12-31,cnyrub,,,,half_life,0.4399563868043946,0.4496929157106792,bootstrap_median,0.41873332101954286,0.4676910962143185,1.0,COMPLETED,,119.0,4.0
+rolling_persistence,36.0,,,,2022-02-28,2025-01-31,cnyrub,,,,ar1_coefficient,0.20662667237627758,0.21499737084820117,bootstrap_median,0.18056428341639885,0.23408356413045026,1.0,COMPLETED,,120.0,3.0
+rolling_persistence,36.0,,,,2022-02-28,2025-01-31,cnyrub,,,,sum_ar_coefficients,0.666363206837131,0.713889049542689,bootstrap_median,0.5527853876098535,0.7603510118328292,1.0,COMPLETED,,120.0,3.0
+rolling_persistence,36.0,,,,2022-02-28,2025-01-31,cnyrub,,,,half_life,0.4395794624056444,0.45093610511351057,bootstrap_median,0.40495424244473877,0.47734874169639047,1.0,COMPLETED,,120.0,3.0
+rolling_persistence,36.0,,,,2022-03-31,2025-02-28,cnyrub,,,,ar1_coefficient,0.16308166821659112,0.17584108732686796,bootstrap_median,0.14757111420828994,0.1885235455853431,1.0,COMPLETED,,121.0,2.0
+rolling_persistence,36.0,,,,2022-03-31,2025-02-28,cnyrub,,,,sum_ar_coefficients,0.6933160889244605,0.7483021055503856,bootstrap_median,0.5983258661735483,0.7875532746954889,1.0,COMPLETED,,121.0,2.0
+rolling_persistence,36.0,,,,2022-03-31,2025-02-28,cnyrub,,,,half_life,0.3822142747703613,0.3987787985587636,bootstrap_median,0.3622508873131366,0.41542328821560554,1.0,COMPLETED,,121.0,2.0
+rolling_persistence,36.0,,,,2022-04-30,2025-03-31,cnyrub,,,,ar1_coefficient,0.5451939287033466,0.5876220422738442,bootstrap_median,0.4171199887233152,0.6387773903425509,1.0,COMPLETED,,122.0,2.0
+rolling_persistence,36.0,,,,2022-04-30,2025-03-31,cnyrub,,,,sum_ar_coefficients,0.6888425802052751,0.7348866121638054,bootstrap_median,0.5786232685774557,0.778733143709727,1.0,COMPLETED,,122.0,2.0
+rolling_persistence,36.0,,,,2022-04-30,2025-03-31,cnyrub,,,,half_life,1.1426546621330391,1.3037136865678047,bootstrap_median,0.7927288134455924,1.5465164247439127,1.0,COMPLETED,,122.0,2.0
+rolling_persistence,36.0,,,,2022-05-31,2025-04-30,cnyrub,,,,ar1_coefficient,0.7254955067817852,0.7965539788266227,bootstrap_median,0.5793253201206577,0.8310953678757198,1.0,COMPLETED,,123.0,1.0
+rolling_persistence,36.0,,,,2022-05-31,2025-04-30,cnyrub,,,,sum_ar_coefficients,0.7229530488365554,0.7965539788266227,bootstrap_median,0.5509055524243766,0.8310953678757198,1.0,COMPLETED,,123.0,1.0
+rolling_persistence,36.0,,,,2022-05-31,2025-04-30,cnyrub,,,,half_life,2.1600325627313635,3.0473314727006366,bootstrap_median,1.269758445633024,3.7465473523489483,1.0,COMPLETED,,123.0,1.0
+rolling_persistence,36.0,,,,2022-06-30,2025-05-31,cnyrub,,,,ar1_coefficient,0.7031046235694937,0.7504698207476114,bootstrap_median,0.5538203244402041,0.7856125881433872,1.0,COMPLETED,,124.0,1.0
+rolling_persistence,36.0,,,,2022-06-30,2025-05-31,cnyrub,,,,sum_ar_coefficients,0.6984289795865173,0.7504698207476114,bootstrap_median,0.5540722203348405,0.7856125881433872,1.0,COMPLETED,,124.0,1.0
+rolling_persistence,36.0,,,,2022-06-30,2025-05-31,cnyrub,,,,half_life,1.9677923448853023,2.414677152561186,bootstrap_median,1.1730068572667645,2.8726549772556385,1.0,COMPLETED,,124.0,1.0
+rolling_persistence,36.0,,,,2022-07-31,2025-06-30,cnyrub,,,,ar1_coefficient,0.6430783954404318,0.6847214465924455,bootstrap_median,0.5629044025826845,0.7115561934865282,1.0,COMPLETED,,125.0,1.0
+rolling_persistence,36.0,,,,2022-07-31,2025-06-30,cnyrub,,,,sum_ar_coefficients,0.6430783954404318,0.6847214465924455,bootstrap_median,0.5629044025826845,0.7115561934865282,1.0,COMPLETED,,125.0,1.0
+rolling_persistence,36.0,,,,2022-07-31,2025-06-30,cnyrub,,,,half_life,1.5700253309731989,1.830124564932156,bootstrap_median,1.206218112876173,2.0368656587716503,1.0,COMPLETED,,125.0,1.0
+rolling_persistence,36.0,,,,2022-08-31,2025-07-31,cnyrub,,,,ar1_coefficient,0.6191693496336995,0.6907602124173541,bootstrap_median,0.5093549820050719,0.7204626420231637,1.0,COMPLETED,,126.0,1.0
+rolling_persistence,36.0,,,,2022-08-31,2025-07-31,cnyrub,,,,sum_ar_coefficients,0.6191693496336995,0.6907602124173541,bootstrap_median,0.5093549820050719,0.7204626420231637,1.0,COMPLETED,,126.0,1.0
+rolling_persistence,36.0,,,,2022-08-31,2025-07-31,cnyrub,,,,half_life,1.4459432621202422,1.873560490433462,bootstrap_median,1.0274788938101178,2.1141507180370263,1.0,COMPLETED,,126.0,1.0
+rolling_persistence,36.0,,,,2022-09-30,2025-08-31,cnyrub,,,,ar1_coefficient,0.6424137060820738,0.7046770277068589,bootstrap_median,0.49328753564565925,0.7432804031290869,1.0,COMPLETED,,127.0,1.0
+rolling_persistence,36.0,,,,2022-09-30,2025-08-31,cnyrub,,,,sum_ar_coefficients,0.6424137060820738,0.7046770277068589,bootstrap_median,0.49328753564565925,0.7432804031290869,1.0,COMPLETED,,127.0,1.0
+rolling_persistence,36.0,,,,2022-09-30,2025-08-31,cnyrub,,,,half_life,1.5663938379990991,1.9803316959423447,bootstrap_median,0.9809181880280963,2.3363807920926103,1.0,COMPLETED,,127.0,1.0
+rolling_persistence,36.0,,,,2022-10-31,2025-09-30,cnyrub,,,,ar1_coefficient,0.5858941275963097,0.6416075738470203,bootstrap_median,0.4560370842990225,0.6793441022003689,1.0,COMPLETED,,128.0,1.0
+rolling_persistence,36.0,,,,2022-10-31,2025-09-30,cnyrub,,,,sum_ar_coefficients,0.5856124047275125,0.6416075738470203,bootstrap_median,0.4560370842990225,0.6793441022003689,1.0,COMPLETED,,128.0,1.0
+rolling_persistence,36.0,,,,2022-10-31,2025-09-30,cnyrub,,,,half_life,1.2965326395007466,1.5619217894346367,bootstrap_median,0.8827935382250374,1.7928413295041314,1.0,COMPLETED,,128.0,1.0
+rolling_persistence,36.0,,,,2022-11-30,2025-10-31,cnyrub,,,,ar1_coefficient,0.5631819748984007,0.6144470477304736,bootstrap_median,0.4516352108618692,0.6716462251419565,1.0,COMPLETED,,129.0,1.0
+rolling_persistence,36.0,,,,2022-11-30,2025-10-31,cnyrub,,,,sum_ar_coefficients,0.5631819748984007,0.6144470477304736,bootstrap_median,0.4516352108618692,0.6716462251419565,1.0,COMPLETED,,129.0,1.0
+rolling_persistence,36.0,,,,2022-11-30,2025-10-31,cnyrub,,,,half_life,1.2072954128576787,1.4232051146120936,bootstrap_median,0.8720211809845977,1.7414730978418689,1.0,COMPLETED,,129.0,1.0
+rolling_persistence,36.0,,,,2022-12-31,2025-11-30,cnyrub,,,,ar1_coefficient,0.6331128295098606,0.697072653598848,bootstrap_median,0.49889847764051,0.7345999900412276,1.0,COMPLETED,,130.0,1.0
+rolling_persistence,36.0,,,,2022-12-31,2025-11-30,cnyrub,,,,sum_ar_coefficients,0.6331128295098606,0.697072653598848,bootstrap_median,0.49729140473484607,0.7345999900412276,1.0,COMPLETED,,130.0,1.0
+rolling_persistence,36.0,,,,2022-12-31,2025-11-30,cnyrub,,,,half_life,1.5163848588969844,1.9207902091105673,bootstrap_median,0.9968283150600104,2.2473753300843433,1.0,COMPLETED,,130.0,1.0
+rolling_persistence,36.0,,,,2023-01-31,2025-12-31,cnyrub,,,,ar1_coefficient,0.6525631860094956,0.7340369491817993,bootstrap_median,0.5459639197142566,0.7524410065564558,1.0,COMPLETED,,131.0,1.0
+rolling_persistence,36.0,,,,2023-01-31,2025-12-31,cnyrub,,,,sum_ar_coefficients,0.6525631860094956,0.7340369491817993,bootstrap_median,0.5442458921934327,0.7524410065564558,1.0,COMPLETED,,131.0,1.0
+rolling_persistence,36.0,,,,2023-01-31,2025-12-31,cnyrub,,,,half_life,1.6239394080020426,2.2417734301220946,bootstrap_median,1.1453152294641022,2.436947347146139,1.0,COMPLETED,,131.0,1.0
+rolling_persistence,48.0,,,,,2015-02-28,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 1 are available.,1.0,
+rolling_persistence,48.0,,,,,2015-02-28,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 1 are available.,1.0,
+rolling_persistence,48.0,,,,,2015-02-28,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 1 are available.,1.0,
+rolling_persistence,48.0,,,,,2015-03-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 2 are available.,2.0,
+rolling_persistence,48.0,,,,,2015-03-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 2 are available.,2.0,
+rolling_persistence,48.0,,,,,2015-03-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 2 are available.,2.0,
+rolling_persistence,48.0,,,,,2015-04-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 3 are available.,3.0,
+rolling_persistence,48.0,,,,,2015-04-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 3 are available.,3.0,
+rolling_persistence,48.0,,,,,2015-04-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 3 are available.,3.0,
+rolling_persistence,48.0,,,,,2015-05-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 4 are available.,4.0,
+rolling_persistence,48.0,,,,,2015-05-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 4 are available.,4.0,
+rolling_persistence,48.0,,,,,2015-05-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 4 are available.,4.0,
+rolling_persistence,48.0,,,,,2015-06-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 5 are available.,5.0,
+rolling_persistence,48.0,,,,,2015-06-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 5 are available.,5.0,
+rolling_persistence,48.0,,,,,2015-06-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 5 are available.,5.0,
+rolling_persistence,48.0,,,,,2015-07-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 6 are available.,6.0,
+rolling_persistence,48.0,,,,,2015-07-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 6 are available.,6.0,
+rolling_persistence,48.0,,,,,2015-07-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 6 are available.,6.0,
+rolling_persistence,48.0,,,,,2015-08-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 7 are available.,7.0,
+rolling_persistence,48.0,,,,,2015-08-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 7 are available.,7.0,
+rolling_persistence,48.0,,,,,2015-08-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 7 are available.,7.0,
+rolling_persistence,48.0,,,,,2015-09-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 8 are available.,8.0,
+rolling_persistence,48.0,,,,,2015-09-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 8 are available.,8.0,
+rolling_persistence,48.0,,,,,2015-09-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 8 are available.,8.0,
+rolling_persistence,48.0,,,,,2015-10-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 9 are available.,9.0,
+rolling_persistence,48.0,,,,,2015-10-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 9 are available.,9.0,
+rolling_persistence,48.0,,,,,2015-10-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 9 are available.,9.0,
+rolling_persistence,48.0,,,,,2015-11-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 10 are available.,10.0,
+rolling_persistence,48.0,,,,,2015-11-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 10 are available.,10.0,
+rolling_persistence,48.0,,,,,2015-11-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 10 are available.,10.0,
+rolling_persistence,48.0,,,,,2015-12-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 11 are available.,11.0,
+rolling_persistence,48.0,,,,,2015-12-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 11 are available.,11.0,
+rolling_persistence,48.0,,,,,2015-12-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 11 are available.,11.0,
+rolling_persistence,48.0,,,,,2016-01-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 12 are available.,12.0,
+rolling_persistence,48.0,,,,,2016-01-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 12 are available.,12.0,
+rolling_persistence,48.0,,,,,2016-01-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 12 are available.,12.0,
+rolling_persistence,48.0,,,,,2016-02-29,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 13 are available.,13.0,
+rolling_persistence,48.0,,,,,2016-02-29,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 13 are available.,13.0,
+rolling_persistence,48.0,,,,,2016-02-29,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 13 are available.,13.0,
+rolling_persistence,48.0,,,,,2016-03-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 14 are available.,14.0,
+rolling_persistence,48.0,,,,,2016-03-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 14 are available.,14.0,
+rolling_persistence,48.0,,,,,2016-03-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 14 are available.,14.0,
+rolling_persistence,48.0,,,,,2016-04-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 15 are available.,15.0,
+rolling_persistence,48.0,,,,,2016-04-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 15 are available.,15.0,
+rolling_persistence,48.0,,,,,2016-04-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 15 are available.,15.0,
+rolling_persistence,48.0,,,,,2016-05-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 16 are available.,16.0,
+rolling_persistence,48.0,,,,,2016-05-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 16 are available.,16.0,
+rolling_persistence,48.0,,,,,2016-05-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 16 are available.,16.0,
+rolling_persistence,48.0,,,,,2016-06-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 17 are available.,17.0,
+rolling_persistence,48.0,,,,,2016-06-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 17 are available.,17.0,
+rolling_persistence,48.0,,,,,2016-06-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 17 are available.,17.0,
+rolling_persistence,48.0,,,,,2016-07-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 18 are available.,18.0,
+rolling_persistence,48.0,,,,,2016-07-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 18 are available.,18.0,
+rolling_persistence,48.0,,,,,2016-07-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 18 are available.,18.0,
+rolling_persistence,48.0,,,,,2016-08-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 19 are available.,19.0,
+rolling_persistence,48.0,,,,,2016-08-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 19 are available.,19.0,
+rolling_persistence,48.0,,,,,2016-08-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 19 are available.,19.0,
+rolling_persistence,48.0,,,,,2016-09-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 20 are available.,20.0,
+rolling_persistence,48.0,,,,,2016-09-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 20 are available.,20.0,
+rolling_persistence,48.0,,,,,2016-09-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 20 are available.,20.0,
+rolling_persistence,48.0,,,,,2016-10-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 21 are available.,21.0,
+rolling_persistence,48.0,,,,,2016-10-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 21 are available.,21.0,
+rolling_persistence,48.0,,,,,2016-10-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 21 are available.,21.0,
+rolling_persistence,48.0,,,,,2016-11-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 22 are available.,22.0,
+rolling_persistence,48.0,,,,,2016-11-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 22 are available.,22.0,
+rolling_persistence,48.0,,,,,2016-11-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 22 are available.,22.0,
+rolling_persistence,48.0,,,,,2016-12-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 23 are available.,23.0,
+rolling_persistence,48.0,,,,,2016-12-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 23 are available.,23.0,
+rolling_persistence,48.0,,,,,2016-12-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 23 are available.,23.0,
+rolling_persistence,48.0,,,,,2017-01-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 24 are available.,24.0,
+rolling_persistence,48.0,,,,,2017-01-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 24 are available.,24.0,
+rolling_persistence,48.0,,,,,2017-01-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 24 are available.,24.0,
+rolling_persistence,48.0,,,,,2017-02-28,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 25 are available.,25.0,
+rolling_persistence,48.0,,,,,2017-02-28,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 25 are available.,25.0,
+rolling_persistence,48.0,,,,,2017-02-28,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 25 are available.,25.0,
+rolling_persistence,48.0,,,,,2017-03-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 26 are available.,26.0,
+rolling_persistence,48.0,,,,,2017-03-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 26 are available.,26.0,
+rolling_persistence,48.0,,,,,2017-03-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 26 are available.,26.0,
+rolling_persistence,48.0,,,,,2017-04-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 27 are available.,27.0,
+rolling_persistence,48.0,,,,,2017-04-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 27 are available.,27.0,
+rolling_persistence,48.0,,,,,2017-04-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 27 are available.,27.0,
+rolling_persistence,48.0,,,,,2017-05-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 28 are available.,28.0,
+rolling_persistence,48.0,,,,,2017-05-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 28 are available.,28.0,
+rolling_persistence,48.0,,,,,2017-05-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 28 are available.,28.0,
+rolling_persistence,48.0,,,,,2017-06-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 29 are available.,29.0,
+rolling_persistence,48.0,,,,,2017-06-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 29 are available.,29.0,
+rolling_persistence,48.0,,,,,2017-06-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 29 are available.,29.0,
+rolling_persistence,48.0,,,,,2017-07-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 30 are available.,30.0,
+rolling_persistence,48.0,,,,,2017-07-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 30 are available.,30.0,
+rolling_persistence,48.0,,,,,2017-07-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 30 are available.,30.0,
+rolling_persistence,48.0,,,,,2017-08-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 31 are available.,31.0,
+rolling_persistence,48.0,,,,,2017-08-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 31 are available.,31.0,
+rolling_persistence,48.0,,,,,2017-08-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 31 are available.,31.0,
+rolling_persistence,48.0,,,,,2017-09-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 32 are available.,32.0,
+rolling_persistence,48.0,,,,,2017-09-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 32 are available.,32.0,
+rolling_persistence,48.0,,,,,2017-09-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 32 are available.,32.0,
+rolling_persistence,48.0,,,,,2017-10-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 33 are available.,33.0,
+rolling_persistence,48.0,,,,,2017-10-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 33 are available.,33.0,
+rolling_persistence,48.0,,,,,2017-10-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 33 are available.,33.0,
+rolling_persistence,48.0,,,,,2017-11-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 34 are available.,34.0,
+rolling_persistence,48.0,,,,,2017-11-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 34 are available.,34.0,
+rolling_persistence,48.0,,,,,2017-11-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 34 are available.,34.0,
+rolling_persistence,48.0,,,,,2017-12-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 35 are available.,35.0,
+rolling_persistence,48.0,,,,,2017-12-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 35 are available.,35.0,
+rolling_persistence,48.0,,,,,2017-12-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 35 are available.,35.0,
+rolling_persistence,48.0,,,,,2018-01-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 36 are available.,36.0,
+rolling_persistence,48.0,,,,,2018-01-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 36 are available.,36.0,
+rolling_persistence,48.0,,,,,2018-01-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 36 are available.,36.0,
+rolling_persistence,48.0,,,,,2018-02-28,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 37 are available.,37.0,
+rolling_persistence,48.0,,,,,2018-02-28,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 37 are available.,37.0,
+rolling_persistence,48.0,,,,,2018-02-28,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 37 are available.,37.0,
+rolling_persistence,48.0,,,,,2018-03-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 38 are available.,38.0,
+rolling_persistence,48.0,,,,,2018-03-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 38 are available.,38.0,
+rolling_persistence,48.0,,,,,2018-03-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 38 are available.,38.0,
+rolling_persistence,48.0,,,,,2018-04-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 39 are available.,39.0,
+rolling_persistence,48.0,,,,,2018-04-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 39 are available.,39.0,
+rolling_persistence,48.0,,,,,2018-04-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 39 are available.,39.0,
+rolling_persistence,48.0,,,,,2018-05-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 40 are available.,40.0,
+rolling_persistence,48.0,,,,,2018-05-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 40 are available.,40.0,
+rolling_persistence,48.0,,,,,2018-05-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 40 are available.,40.0,
+rolling_persistence,48.0,,,,,2018-06-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 41 are available.,41.0,
+rolling_persistence,48.0,,,,,2018-06-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 41 are available.,41.0,
+rolling_persistence,48.0,,,,,2018-06-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 41 are available.,41.0,
+rolling_persistence,48.0,,,,,2018-07-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 42 are available.,42.0,
+rolling_persistence,48.0,,,,,2018-07-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 42 are available.,42.0,
+rolling_persistence,48.0,,,,,2018-07-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 42 are available.,42.0,
+rolling_persistence,48.0,,,,,2018-08-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 43 are available.,43.0,
+rolling_persistence,48.0,,,,,2018-08-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 43 are available.,43.0,
+rolling_persistence,48.0,,,,,2018-08-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 43 are available.,43.0,
+rolling_persistence,48.0,,,,,2018-09-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 44 are available.,44.0,
+rolling_persistence,48.0,,,,,2018-09-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 44 are available.,44.0,
+rolling_persistence,48.0,,,,,2018-09-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 44 are available.,44.0,
+rolling_persistence,48.0,,,,,2018-10-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 45 are available.,45.0,
+rolling_persistence,48.0,,,,,2018-10-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 45 are available.,45.0,
+rolling_persistence,48.0,,,,,2018-10-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 45 are available.,45.0,
+rolling_persistence,48.0,,,,,2018-11-30,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 46 are available.,46.0,
+rolling_persistence,48.0,,,,,2018-11-30,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 46 are available.,46.0,
+rolling_persistence,48.0,,,,,2018-11-30,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 46 are available.,46.0,
+rolling_persistence,48.0,,,,,2018-12-31,cnyrub,,,,ar1_coefficient,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 47 are available.,47.0,
+rolling_persistence,48.0,,,,,2018-12-31,cnyrub,,,,sum_ar_coefficients,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 47 are available.,47.0,
+rolling_persistence,48.0,,,,,2018-12-31,cnyrub,,,,half_life,,,,,,0.0,SKIPPED_INSUFFICIENT_TRAILING_ROWS,INSUFFICIENT_TRAILING_ROWS: rolling window requires 48 rows but only 47 are available.,47.0,
+rolling_persistence,48.0,,,,2015-02-28,2019-01-31,cnyrub,,,,ar1_coefficient,0.5285310674469644,0.5369064630519296,bootstrap_median,0.4603152281003322,0.5823694996062885,1.0,COMPLETED,,48.0,1.0
+rolling_persistence,48.0,,,,2015-02-28,2019-01-31,cnyrub,,,,sum_ar_coefficients,0.5274981446754354,0.5369064630519296,bootstrap_median,0.4558541182265822,0.5838444305129904,1.0,COMPLETED,,48.0,1.0
+rolling_persistence,48.0,,,,2015-02-28,2019-01-31,cnyrub,,,,half_life,1.0870278960767314,1.114507481849096,bootstrap_median,0.8934108443859078,1.2820659322725698,1.0,COMPLETED,,48.0,1.0
+rolling_persistence,48.0,,,,2015-03-31,2019-02-28,cnyrub,,,,ar1_coefficient,0.5195380039858192,0.5371906017030184,bootstrap_median,0.34248490088570155,0.6427254210405423,1.0,COMPLETED,,49.0,1.0
+rolling_persistence,48.0,,,,2015-03-31,2019-02-28,cnyrub,,,,sum_ar_coefficients,0.5100284200306164,0.5371906017030184,bootstrap_median,0.33802171055774916,0.6519488473743136,1.0,COMPLETED,,49.0,1.0
+rolling_persistence,48.0,,,,2015-03-31,2019-02-28,cnyrub,,,,half_life,1.0585384394173043,1.1154563959836634,bootstrap_median,0.6468777693333293,1.568079417794341,1.0,COMPLETED,,49.0,1.0
+rolling_persistence,48.0,,,,2015-04-30,2019-03-31,cnyrub,,,,ar1_coefficient,0.6075960283215986,0.6722920982826173,bootstrap_median,0.4178889357663389,0.7329954038663208,1.0,COMPLETED,,50.0,1.0
+rolling_persistence,48.0,,,,2015-04-30,2019-03-31,cnyrub,,,,sum_ar_coefficients,0.6075960283215986,0.6722920982826173,bootstrap_median,0.4178889357663389,0.7329954038663208,1.0,COMPLETED,,50.0,1.0
+rolling_persistence,48.0,,,,2015-04-30,2019-03-31,cnyrub,,,,half_life,1.3911983091054116,1.745688449559957,bootstrap_median,0.7944034157249478,2.2315255690054423,1.0,COMPLETED,,50.0,1.0
+rolling_persistence,48.0,,,,2015-05-31,2019-04-30,cnyrub,,,,ar1_coefficient,0.6201832197810506,0.6818483103993633,bootstrap_median,0.4744184259497336,0.7402066426074739,1.0,COMPLETED,,51.0,1.0
+rolling_persistence,48.0,,,,2015-05-31,2019-04-30,cnyrub,,,,sum_ar_coefficients,0.6195796812387921,0.6818483103993633,bootstrap_median,0.47512847500234706,0.7308870807052631,1.0,COMPLETED,,51.0,1.0
+rolling_persistence,48.0,,,,2015-05-31,2019-04-30,cnyrub,,,,half_life,1.4514473354493722,1.8100292038282046,bootstrap_median,0.9313054845125921,2.304393850243088,0.996,COMPLETED,,51.0,1.0
+rolling_persistence,48.0,,,,2015-06-30,2019-05-31,cnyrub,,,,ar1_coefficient,0.6271964981289481,0.6832004968609048,bootstrap_median,0.4648891289135841,0.7539122610857396,1.0,COMPLETED,,52.0,2.0
+rolling_persistence,48.0,,,,2015-06-30,2019-05-31,cnyrub,,,,sum_ar_coefficients,0.6204373277421833,0.6942182404923676,bootstrap_median,0.4972185961992891,0.7327211715545165,1.0,COMPLETED,,52.0,2.0
+rolling_persistence,48.0,,,,2015-06-30,2019-05-31,cnyrub,,,,half_life,1.4858660798085372,1.819441961297274,bootstrap_median,0.9049440261848173,2.453819088857706,1.0,COMPLETED,,52.0,2.0
+rolling_persistence,48.0,,,,2015-07-31,2019-06-30,cnyrub,,,,ar1_coefficient,0.656725624589434,0.7039168000909222,bootstrap_median,0.4966129232369133,0.7676624612712363,1.0,COMPLETED,,53.0,1.0
+rolling_persistence,48.0,,,,2015-07-31,2019-06-30,cnyrub,,,,sum_ar_coefficients,0.656725624589434,0.7039168000909222,bootstrap_median,0.4983943701580848,0.7651784030659781,1.0,COMPLETED,,53.0,1.0
+rolling_persistence,48.0,,,,2015-07-31,2019-06-30,cnyrub,,,,half_life,1.648441726556456,1.97424332570238,bootstrap_median,0.9902968013371194,2.621535209630172,1.0,COMPLETED,,53.0,1.0
+rolling_persistence,48.0,,,,2015-08-31,2019-07-31,cnyrub,,,,ar1_coefficient,0.6013677711501405,0.6702912813489627,bootstrap_median,0.46391362346887965,0.7321008495071748,1.0,COMPLETED,,54.0,1.0
+rolling_persistence,48.0,,,,2015-08-31,2019-07-31,cnyrub,,,,sum_ar_coefficients,0.6013677711501405,0.6702912813489627,bootstrap_median,0.46906206814731094,0.7275061864191831,1.0,COMPLETED,,54.0,1.0
+rolling_persistence,48.0,,,,2015-08-31,2019-07-31,cnyrub,,,,half_life,1.3629916065412435,1.7326820658425663,bootstrap_median,0.9025022358817819,2.222794025322849,1.0,COMPLETED,,54.0,1.0
+rolling_persistence,48.0,,,,2015-09-30,2019-08-31,cnyrub,,,,ar1_coefficient,0.6047732767364979,0.6487260802354565,bootstrap_median,0.44717465582864313,0.7375889170072262,1.0,COMPLETED,,55.0,1.0
+rolling_persistence,48.0,,,,2015-09-30,2019-08-31,cnyrub,,,,sum_ar_coefficients,0.6047732767364979,0.6487260802354565,bootstrap_median,0.4486184632616758,0.7366981508451869,1.0,COMPLETED,,55.0,1.0
+rolling_persistence,48.0,,,,2015-09-30,2019-08-31,cnyrub,,,,half_life,1.3785038062800858,1.6017461458763371,bootstrap_median,0.8612612481499297,2.277328380990409,1.0,COMPLETED,,55.0,1.0
+rolling_persistence,48.0,,,,2015-10-31,2019-09-30,cnyrub,,,,ar1_coefficient,0.5763655685193654,0.6511574264824045,bootstrap_median,0.41288694508733526,0.7390841754965711,1.0,COMPLETED,,56.0,1.0
+rolling_persistence,48.0,,,,2015-10-31,2019-09-30,cnyrub,,,,sum_ar_coefficients,0.5763655685193654,0.6511574264824045,bootstrap_median,0.41288694508733526,0.7323156113286694,1.0,COMPLETED,,56.0,1.0
+rolling_persistence,48.0,,,,2015-10-31,2019-09-30,cnyrub,,,,half_life,1.2579731901896896,1.615713218275081,bootstrap_median,0.7835878009085144,2.292586234410673,1.0,COMPLETED,,56.0,1.0
+rolling_persistence,48.0,,,,2015-11-30,2019-10-31,cnyrub,,,,ar1_coefficient,0.57493679168407,0.6551333586849433,bootstrap_median,0.42375824236519943,0.7222908592671693,1.0,COMPLETED,,57.0,1.0
+rolling_persistence,48.0,,,,2015-11-30,2019-10-31,cnyrub,,,,sum_ar_coefficients,0.57493679168407,0.6551333586849433,bootstrap_median,0.42375824236519943,0.7222908592671693,1.0,COMPLETED,,57.0,1.0
+rolling_persistence,48.0,,,,2015-11-30,2019-10-31,cnyrub,,,,half_life,1.2523108406040198,1.6389694919937148,bootstrap_median,0.8073074025568405,2.130614438505753,1.0,COMPLETED,,57.0,1.0
+rolling_persistence,48.0,,,,2015-12-31,2019-11-30,cnyrub,,,,ar1_coefficient,0.5858986926904155,0.6571499258897255,bootstrap_median,0.40627238085993367,0.7353598132295365,1.0,COMPLETED,,58.0,1.0
+rolling_persistence,48.0,,,,2015-12-31,2019-11-30,cnyrub,,,,sum_ar_coefficients,0.5899859651060086,0.6571499258897255,bootstrap_median,0.40627238085993367,0.7273845584837095,1.0,COMPLETED,,58.0,1.0
+rolling_persistence,48.0,,,,2015-12-31,2019-11-30,cnyrub,,,,half_life,1.2966883097432549,1.6509672280007255,bootstrap_median,0.769538147541145,2.2549461559898347,1.0,COMPLETED,,58.0,1.0
+rolling_persistence,48.0,,,,2016-01-31,2019-12-31,cnyrub,,,,ar1_coefficient,0.5905887307547981,0.6455155575102216,bootstrap_median,0.4009090139010011,0.7230739763190458,1.0,COMPLETED,,59.0,1.0
+rolling_persistence,48.0,,,,2016-01-31,2019-12-31,cnyrub,,,,sum_ar_coefficients,0.5905887307547981,0.6455155575102216,bootstrap_median,0.4009090139010011,0.7210942239011106,1.0,COMPLETED,,59.0,1.0
+rolling_persistence,48.0,,,,2016-01-31,2019-12-31,cnyrub,,,,half_life,1.3161826006277164,1.5835908852730365,bootstrap_median,0.7583585354839039,2.1377378036409747,1.0,COMPLETED,,59.0,1.0
+rolling_persistence,48.0,,,,2016-02-29,2020-01-31,cnyrub,,,,ar1_coefficient,0.5736788979025653,0.633364561219928,bootstrap_median,0.42834131832153277,0.7155849403757264,1.0,COMPLETED,,60.0,1.0
+rolling_persistence,48.0,,,,2016-02-29,2020-01-31,cnyrub,,,,sum_ar_coefficients,0.5736788979025653,0.633364561219928,bootstrap_median,0.42964453306208333,0.714494876282984,1.0,COMPLETED,,60.0,1.0
+rolling_persistence,48.0,,,,2016-02-29,2020-01-31,cnyrub,,,,half_life,1.247400694095381,1.5176995287342296,bootstrap_median,0.8175539399623146,2.0712405624140535,1.0,COMPLETED,,60.0,1.0
+rolling_persistence,48.0,,,,2016-03-31,2020-02-29,cnyrub,,,,ar1_coefficient,0.5297065912012815,0.6099766955435707,bootstrap_median,0.38503977976418063,0.6917667550201237,1.0,COMPLETED,,61.0,1.0
+rolling_persistence,48.0,,,,2016-03-31,2020-02-29,cnyrub,,,,sum_ar_coefficients,0.5315333873244206,0.6099766955435707,bootstrap_median,0.38773559627922355,0.6898171014671484,1.0,COMPLETED,,61.0,1.0
+rolling_persistence,48.0,,,,2016-03-31,2020-02-29,cnyrub,,,,half_life,1.090834951351238,1.4021824155543403,bootstrap_median,0.7263104658628516,1.8809648277170483,1.0,COMPLETED,,61.0,1.0
+rolling_persistence,48.0,,,,2016-04-30,2020-03-31,cnyrub,,,,ar1_coefficient,0.5328607008397477,0.5888653628774563,bootstrap_median,0.36704603782178985,0.6845529161587598,1.0,COMPLETED,,62.0,1.0
+rolling_persistence,48.0,,,,2016-04-30,2020-03-31,cnyrub,,,,sum_ar_coefficients,0.5328607008397477,0.5888653628774563,bootstrap_median,0.3690156445946131,0.6854665584344105,1.0,COMPLETED,,62.0,1.0
+rolling_persistence,48.0,,,,2016-04-30,2020-03-31,cnyrub,,,,half_life,1.1018410054461014,1.3089171791193577,bootstrap_median,0.6947626959252461,1.8301060862639242,0.996,COMPLETED,,62.0,1.0
+rolling_persistence,48.0,,,,2016-05-31,2020-04-30,cnyrub,,,,ar1_coefficient,0.5570581415943827,0.6322735507817272,bootstrap_median,0.36720986818447876,0.7138139749664599,1.0,COMPLETED,,63.0,1.0
+rolling_persistence,48.0,,,,2016-05-31,2020-04-30,cnyrub,,,,sum_ar_coefficients,0.5570581415943827,0.6322735507817272,bootstrap_median,0.36720986818447876,0.7091172861320548,1.0,COMPLETED,,63.0,1.0
+rolling_persistence,48.0,,,,2016-05-31,2020-04-30,cnyrub,,,,half_life,1.188891577913626,1.5119918534957177,bootstrap_median,0.7022759692357041,2.0584034009192242,0.996,COMPLETED,,63.0,1.0
+rolling_persistence,48.0,,,,2016-06-30,2020-05-31,cnyrub,,,,ar1_coefficient,0.4837098754712348,0.535874586961435,bootstrap_median,0.28373763101379207,0.6406948596286834,1.0,COMPLETED,,64.0,1.0
+rolling_persistence,48.0,,,,2016-06-30,2020-05-31,cnyrub,,,,sum_ar_coefficients,0.4837098754712348,0.535874586961435,bootstrap_median,0.28499708358894166,0.6405154274990943,1.0,COMPLETED,,64.0,1.0
+rolling_persistence,48.0,,,,2016-06-30,2020-05-31,cnyrub,,,,half_life,0.9557610612058087,1.1110707485804725,bootstrap_median,0.5519448588378677,1.5575771361732795,0.996,COMPLETED,,64.0,1.0
+rolling_persistence,48.0,,,,2016-07-31,2020-06-30,cnyrub,,,,ar1_coefficient,0.4552780227964357,0.5193451023868685,bootstrap_median,0.25569713445754383,0.6143474137295806,1.0,COMPLETED,,65.0,1.0
+rolling_persistence,48.0,,,,2016-07-31,2020-06-30,cnyrub,,,,sum_ar_coefficients,0.4552780227964357,0.5193451023868685,bootstrap_median,0.25569713445754383,0.6143474137295806,1.0,COMPLETED,,65.0,1.0
+rolling_persistence,48.0,,,,2016-07-31,2020-06-30,cnyrub,,,,half_life,0.8820238537376649,1.0579384503880873,bootstrap_median,0.5106000665675214,1.4247089751260764,0.996,COMPLETED,,65.0,1.0
+rolling_persistence,48.0,,,,2016-08-31,2020-07-31,cnyrub,,,,ar1_coefficient,0.4691965702530939,0.5171186922724378,bootstrap_median,0.2708182980042637,0.6120799271595504,1.0,COMPLETED,,66.0,1.0
+rolling_persistence,48.0,,,,2016-08-31,2020-07-31,cnyrub,,,,sum_ar_coefficients,0.4691965702530939,0.5171186922724378,bootstrap_median,0.2708182980042637,0.6120799271595504,1.0,COMPLETED,,66.0,1.0
+rolling_persistence,48.0,,,,2016-08-31,2020-07-31,cnyrub,,,,half_life,0.9366728374605694,1.0510465564048237,bootstrap_median,0.5606158111820584,1.4145023643032657,0.98,COMPLETED,,66.0,1.0
+rolling_persistence,48.0,,,,2016-09-30,2020-08-31,cnyrub,,,,ar1_coefficient,0.4790643196848558,0.5293907314470472,bootstrap_median,0.3188262524989803,0.6383755798654825,1.0,COMPLETED,,67.0,1.0
+rolling_persistence,48.0,,,,2016-09-30,2020-08-31,cnyrub,,,,sum_ar_coefficients,0.4790643196848558,0.5293907314470472,bootstrap_median,0.3188262524989803,0.6383755798654825,1.0,COMPLETED,,67.0,1.0
+rolling_persistence,48.0,,,,2016-09-30,2020-08-31,cnyrub,,,,half_life,0.941880873203081,1.0898052270163725,bootstrap_median,0.6063707547604094,1.5445106043450363,1.0,COMPLETED,,67.0,1.0
+rolling_persistence,48.0,,,,2016-10-31,2020-09-30,cnyrub,,,,ar1_coefficient,0.4341092732748817,0.5022316228143812,bootstrap_median,0.2066308602037417,0.6103021114868373,1.0,COMPLETED,,68.0,1.0
+rolling_persistence,48.0,,,,2016-10-31,2020-09-30,cnyrub,,,,sum_ar_coefficients,0.4341092732748817,0.5022316228143812,bootstrap_median,0.2066308602037417,0.6103021114868373,1.0,COMPLETED,,68.0,1.0
+rolling_persistence,48.0,,,,2016-10-31,2020-09-30,cnyrub,,,,half_life,0.8334604044817787,1.006466319954171,bootstrap_median,0.4534392738429737,1.4200890152493744,0.988,COMPLETED,,68.0,1.0
+rolling_persistence,48.0,,,,2016-11-30,2020-10-31,cnyrub,,,,ar1_coefficient,0.4538926126348858,0.4906656727579112,bootstrap_median,0.23972188617985943,0.5916215446111618,1.0,COMPLETED,,69.0,1.0
+rolling_persistence,48.0,,,,2016-11-30,2020-10-31,cnyrub,,,,sum_ar_coefficients,0.4538926126348858,0.4906656727579112,bootstrap_median,0.23972188617985943,0.5912988744878548,1.0,COMPLETED,,69.0,1.0
+rolling_persistence,48.0,,,,2016-11-30,2020-10-31,cnyrub,,,,half_life,0.8843774055773906,0.9735318575892046,bootstrap_median,0.4945884792620162,1.3220230266229616,0.988,COMPLETED,,69.0,1.0
+rolling_persistence,48.0,,,,2016-12-31,2020-11-30,cnyrub,,,,ar1_coefficient,0.42622979784863946,0.5005355155987066,bootstrap_median,0.2692430395385127,0.5815364265045114,1.0,COMPLETED,,70.0,1.0
+rolling_persistence,48.0,,,,2016-12-31,2020-11-30,cnyrub,,,,sum_ar_coefficients,0.42622979784863946,0.5005355155987066,bootstrap_median,0.2692430395385127,0.5815364265045114,1.0,COMPLETED,,70.0,1.0
+rolling_persistence,48.0,,,,2016-12-31,2020-11-30,cnyrub,,,,half_life,0.8192198338731947,1.0015467332130792,bootstrap_median,0.5771990616913899,1.283548634672227,0.98,COMPLETED,,70.0,1.0
+rolling_persistence,48.0,,,,2017-01-31,2020-12-31,cnyrub,,,,ar1_coefficient,0.48242771048714866,0.5315460087544259,bootstrap_median,0.32066457507809243,0.6456553963161742,1.0,COMPLETED,,71.0,1.0
+rolling_persistence,48.0,,,,2017-01-31,2020-12-31,cnyrub,,,,sum_ar_coefficients,0.48242771048714866,0.5315460087544259,bootstrap_median,0.32066457507809243,0.6446147546525686,1.0,COMPLETED,,71.0,1.0
+rolling_persistence,48.0,,,,2017-01-31,2020-12-31,cnyrub,,,,half_life,0.9535468228337316,1.096811705008592,bootstrap_median,0.6106735324561199,1.5874444141029844,0.996,COMPLETED,,71.0,1.0
+rolling_persistence,48.0,,,,2017-02-28,2021-01-31,cnyrub,,,,ar1_coefficient,0.4491101502655549,0.5168808271986665,bootstrap_median,0.2878557489165004,0.6072833160903678,1.0,COMPLETED,,72.0,1.0
+rolling_persistence,48.0,,,,2017-02-28,2021-01-31,cnyrub,,,,sum_ar_coefficients,0.4491101502655549,0.5168808271986665,bootstrap_median,0.2878557489165004,0.6072833160903678,1.0,COMPLETED,,72.0,1.0
+rolling_persistence,48.0,,,,2017-02-28,2021-01-31,cnyrub,,,,half_life,0.8659973819603038,1.050313806262228,bootstrap_median,0.5586244333548223,1.3903611946774097,0.996,COMPLETED,,72.0,1.0
+rolling_persistence,48.0,,,,2017-03-31,2021-02-28,cnyrub,,,,ar1_coefficient,0.5025541766715187,0.529075985173288,bootstrap_median,0.3006175210777932,0.6429260810228475,1.0,COMPLETED,,73.0,1.0
+rolling_persistence,48.0,,,,2017-03-31,2021-02-28,cnyrub,,,,sum_ar_coefficients,0.5025541766715187,0.529075985173288,bootstrap_median,0.3006175210777932,0.6409175444916795,1.0,COMPLETED,,73.0,1.0
+rolling_persistence,48.0,,,,2017-03-31,2021-02-28,cnyrub,,,,half_life,1.0074074900720795,1.0887871519239152,bootstrap_median,0.5767027206183697,1.569180907063246,1.0,COMPLETED,,73.0,1.0
+rolling_persistence,48.0,,,,2017-04-30,2021-03-31,cnyrub,,,,ar1_coefficient,0.5143866312761127,0.5582373670275067,bootstrap_median,0.34954032137835706,0.638644217935168,1.0,COMPLETED,,74.0,1.0
+rolling_persistence,48.0,,,,2017-04-30,2021-03-31,cnyrub,,,,sum_ar_coefficients,0.5143866312761127,0.5582373670275067,bootstrap_median,0.34954032137835706,0.638644217935168,1.0,COMPLETED,,74.0,1.0
+rolling_persistence,48.0,,,,2017-04-30,2021-03-31,cnyrub,,,,half_life,1.0434959294562849,1.1889908057545513,bootstrap_median,0.6631352121420455,1.5485310142505886,0.996,COMPLETED,,74.0,1.0
+rolling_persistence,48.0,,,,2017-05-31,2021-04-30,cnyrub,,,,ar1_coefficient,0.5162688138006895,0.5569451747794435,bootstrap_median,0.3661537268058576,0.6387702337259538,1.0,COMPLETED,,75.0,1.0
+rolling_persistence,48.0,,,,2017-05-31,2021-04-30,cnyrub,,,,sum_ar_coefficients,0.5122966637525712,0.5569451747794435,bootstrap_median,0.3661537268058576,0.6373872425428776,1.0,COMPLETED,,75.0,1.0
+rolling_persistence,48.0,,,,2017-05-31,2021-04-30,cnyrub,,,,half_life,1.0484422576048984,1.1842829853754306,bootstrap_median,0.6899032544883977,1.5464925285326416,1.0,COMPLETED,,75.0,1.0
+rolling_persistence,48.0,,,,2017-06-30,2021-05-31,cnyrub,,,,ar1_coefficient,0.5276068978456441,0.570170961545818,bootstrap_median,0.3674808968109246,0.6629903342689905,1.0,COMPLETED,,76.0,1.0
+rolling_persistence,48.0,,,,2017-06-30,2021-05-31,cnyrub,,,,sum_ar_coefficients,0.5115213395052911,0.570170961545818,bootstrap_median,0.29341348265355577,0.672359587803643,1.0,COMPLETED,,76.0,1.0
+rolling_persistence,48.0,,,,2017-06-30,2021-05-31,cnyrub,,,,half_life,1.0840568280542793,1.2337552535996452,bootstrap_median,0.6924035573601308,1.686541267877858,1.0,COMPLETED,,76.0,1.0
+rolling_persistence,48.0,,,,2017-07-31,2021-06-30,cnyrub,,,,ar1_coefficient,0.638843862349445,0.697048933543733,bootstrap_median,0.5117966777009232,0.7463379096274745,1.0,COMPLETED,,77.0,1.0
+rolling_persistence,48.0,,,,2017-07-31,2021-06-30,cnyrub,,,,sum_ar_coefficients,0.638843862349445,0.697048933543733,bootstrap_median,0.510683775068879,0.7439378177369077,1.0,COMPLETED,,77.0,1.0
+rolling_persistence,48.0,,,,2017-07-31,2021-06-30,cnyrub,,,,half_life,1.5468748753883075,1.9206091007529609,bootstrap_median,1.0348152139413829,2.3691175372653124,1.0,COMPLETED,,77.0,1.0
+rolling_persistence,48.0,,,,2017-08-31,2021-07-31,cnyrub,,,,ar1_coefficient,0.5452886687023522,0.605474716714757,bootstrap_median,0.4025361514517212,0.6675812057288751,1.0,COMPLETED,,78.0,1.0
+rolling_persistence,48.0,,,,2017-08-31,2021-07-31,cnyrub,,,,sum_ar_coefficients,0.5452886687023522,0.605474716714757,bootstrap_median,0.4025361514517212,0.6675812057288751,1.0,COMPLETED,,78.0,1.0
+rolling_persistence,48.0,,,,2017-08-31,2021-07-31,cnyrub,,,,half_life,1.1429831202449325,1.3814799782558846,bootstrap_median,0.7617258817104292,1.7153108181745256,1.0,COMPLETED,,78.0,1.0
+rolling_persistence,48.0,,,,2017-09-30,2021-08-31,cnyrub,,,,ar1_coefficient,0.5458662468058468,0.6035560061898634,bootstrap_median,0.4338208926865998,0.6641467297267475,1.0,COMPLETED,,79.0,1.0
+rolling_persistence,48.0,,,,2017-09-30,2021-08-31,cnyrub,,,,sum_ar_coefficients,0.5446406751802688,0.6035560061898634,bootstrap_median,0.4338208926865998,0.6641467297267475,1.0,COMPLETED,,79.0,1.0
+rolling_persistence,48.0,,,,2017-09-30,2021-08-31,cnyrub,,,,half_life,1.144982539522382,1.3727958232965003,bootstrap_median,0.8299968009866145,1.6936934677814264,1.0,COMPLETED,,79.0,1.0
+rolling_persistence,48.0,,,,2017-10-31,2021-09-30,cnyrub,,,,ar1_coefficient,0.6015280816505965,0.6337893697531803,bootstrap_median,0.4655982294659437,0.7077885271352213,1.0,COMPLETED,,80.0,1.0
+rolling_persistence,48.0,,,,2017-10-31,2021-09-30,cnyrub,,,,sum_ar_coefficients,0.6015280816505965,0.6337893697531803,bootstrap_median,0.4655982294659437,0.7077885271352213,1.0,COMPLETED,,80.0,1.0
+rolling_persistence,48.0,,,,2017-10-31,2021-09-30,cnyrub,,,,half_life,1.363742645546279,1.5199309319792111,bootstrap_median,0.9067479904195134,2.005588514051192,1.0,COMPLETED,,80.0,1.0
+rolling_persistence,48.0,,,,2017-11-30,2021-10-31,cnyrub,,,,ar1_coefficient,0.641731806181616,0.6926629581443727,bootstrap_median,0.500409627589579,0.7577843097066964,1.0,COMPLETED,,81.0,1.0
+rolling_persistence,48.0,,,,2017-11-30,2021-10-31,cnyrub,,,,sum_ar_coefficients,0.641731806181616,0.6926629581443727,bootstrap_median,0.500409627589579,0.7577843097066964,1.0,COMPLETED,,81.0,1.0
+rolling_persistence,48.0,,,,2017-11-30,2021-10-31,cnyrub,,,,half_life,1.562641955839142,1.8875953195689512,bootstrap_median,1.0011836021416407,2.499125105007979,1.0,COMPLETED,,81.0,1.0
+rolling_persistence,48.0,,,,2017-12-31,2021-11-30,cnyrub,,,,ar1_coefficient,0.606081070330199,0.664879226792339,bootstrap_median,0.4770420724380791,0.7156442510788812,1.0,COMPLETED,,82.0,1.0
+rolling_persistence,48.0,,,,2017-12-31,2021-11-30,cnyrub,,,,sum_ar_coefficients,0.6049071959335208,0.664879226792339,bootstrap_median,0.4732222848473547,0.7158227151636584,1.0,COMPLETED,,82.0,1.0
+rolling_persistence,48.0,,,,2017-12-31,2021-11-30,cnyrub,,,,half_life,1.3842555296285408,1.698266332475188,bootstrap_median,0.9364949542113478,2.0717424886021822,1.0,COMPLETED,,82.0,1.0
+rolling_persistence,48.0,,,,2018-01-31,2021-12-31,cnyrub,,,,ar1_coefficient,0.5778965172970373,0.6310323864864741,bootstrap_median,0.4701604499631975,0.6853919584913103,1.0,COMPLETED,,83.0,1.0
+rolling_persistence,48.0,,,,2018-01-31,2021-12-31,cnyrub,,,,sum_ar_coefficients,0.5778965172970373,0.6310323864864741,bootstrap_median,0.4701604499631975,0.6853919584913103,1.0,COMPLETED,,83.0,1.0
+rolling_persistence,48.0,,,,2018-01-31,2021-12-31,cnyrub,,,,half_life,1.264040711885698,1.5055387770817388,bootstrap_median,0.91846661184196,1.8348732630914415,1.0,COMPLETED,,83.0,1.0
+rolling_persistence,48.0,,,,2018-02-28,2022-01-31,cnyrub,,,,ar1_coefficient,0.5971098185282425,0.6449668284326345,bootstrap_median,0.45723624932613066,0.6946049564850072,1.0,COMPLETED,,84.0,1.0
+rolling_persistence,48.0,,,,2018-02-28,2022-01-31,cnyrub,,,,sum_ar_coefficients,0.5971098185282425,0.6449668284326345,bootstrap_median,0.45723624932613066,0.6946049564850072,1.0,COMPLETED,,84.0,1.0
+rolling_persistence,48.0,,,,2018-02-28,2022-01-31,cnyrub,,,,half_life,1.344209437061669,1.5805200716192693,bootstrap_median,0.885782130840486,1.9020978144500342,1.0,COMPLETED,,84.0,1.0
+rolling_persistence,48.0,,,,2018-03-31,2022-02-28,cnyrub,,,,ar1_coefficient,0.645801901187348,0.7020040652967603,bootstrap_median,0.495554890971563,0.7505074437502801,1.0,COMPLETED,,85.0,1.0
+rolling_persistence,48.0,,,,2018-03-31,2022-02-28,cnyrub,,,,sum_ar_coefficients,0.6451611676326106,0.7020040652967603,bootstrap_median,0.4926406165407802,0.7509640259450832,1.0,COMPLETED,,85.0,1.0
+rolling_persistence,48.0,,,,2018-03-31,2022-02-28,cnyrub,,,,half_life,1.585197138294534,1.9590606871728518,bootstrap_median,0.9872831796820607,2.4150995075760613,1.0,COMPLETED,,85.0,1.0
+rolling_persistence,48.0,,,,2018-04-30,2022-03-31,cnyrub,,,,ar1_coefficient,2.1914717547984064,2.1914717547984135,bootstrap_median,2.191471754798381,2.1914717547984375,1.0,COMPLETED,,86.0,1.0
+rolling_persistence,48.0,,,,2018-04-30,2022-03-31,cnyrub,,,,sum_ar_coefficients,2.1914717547984064,2.1914717547984135,bootstrap_median,2.191471754798382,2.191471754798441,1.0,COMPLETED,,86.0,1.0
+rolling_persistence,48.0,,,,2018-04-30,2022-03-31,cnyrub,,,,half_life,,,,,,0.0,COMPLETED,,86.0,1.0
+rolling_persistence,48.0,,,,2018-05-31,2022-04-30,cnyrub,,,,ar1_coefficient,0.23869247207983968,0.2297369492005603,bootstrap_median,0.05081922580330214,0.36143308008691116,1.0,COMPLETED,,87.0,1.0
+rolling_persistence,48.0,,,,2018-05-31,2022-04-30,cnyrub,,,,sum_ar_coefficients,0.23869247207983968,0.2297369492005603,bootstrap_median,0.05081922580330214,0.36143308008691116,1.0,COMPLETED,,87.0,1.0
+rolling_persistence,48.0,,,,2018-05-31,2022-04-30,cnyrub,,,,half_life,0.4838462897918729,0.4712657075689589,bootstrap_median,0.2326401863414844,0.68110634926956,1.0,COMPLETED,,87.0,1.0
+rolling_persistence,48.0,,,,2018-06-30,2022-05-31,cnyrub,,,,ar1_coefficient,0.17493953148443742,0.21780704077892024,bootstrap_median,0.048634842863554226,0.2979955344889447,1.0,COMPLETED,,88.0,1.0
+rolling_persistence,48.0,,,,2018-06-30,2022-05-31,cnyrub,,,,sum_ar_coefficients,0.17493953148443742,0.21780704077892024,bootstrap_median,0.048634842863554226,0.2979955344889447,1.0,COMPLETED,,88.0,1.0
+rolling_persistence,48.0,,,,2018-06-30,2022-05-31,cnyrub,,,,half_life,0.39760298595836474,0.4547774936278296,bootstrap_median,0.2292593791988285,0.5725287253376614,1.0,COMPLETED,,88.0,1.0
+rolling_persistence,48.0,,,,2018-07-31,2022-06-30,cnyrub,,,,ar1_coefficient,0.19270875786031505,0.22462778276671774,bootstrap_median,0.06285335888993995,0.3319291699110374,1.0,COMPLETED,,89.0,1.0
+rolling_persistence,48.0,,,,2018-07-31,2022-06-30,cnyrub,,,,sum_ar_coefficients,0.19270875786031505,0.22462778276671774,bootstrap_median,0.06285335888993995,0.3319291699110374,1.0,COMPLETED,,89.0,1.0
+rolling_persistence,48.0,,,,2018-07-31,2022-06-30,cnyrub,,,,half_life,0.4222208978064702,0.46416814149563446,bootstrap_median,0.2523388786773736,0.6285754136175498,0.996,COMPLETED,,89.0,1.0
+rolling_persistence,48.0,,,,2018-08-31,2022-07-31,cnyrub,,,,ar1_coefficient,0.18676537099927118,0.23555646722779505,bootstrap_median,0.05159369336629776,0.343133349766359,1.0,COMPLETED,,90.0,1.0
+rolling_persistence,48.0,,,,2018-08-31,2022-07-31,cnyrub,,,,sum_ar_coefficients,0.18676537099927118,0.23555646722779505,bootstrap_median,0.05159369336629776,0.343133349766359,1.0,COMPLETED,,90.0,1.0
+rolling_persistence,48.0,,,,2018-08-31,2022-07-31,cnyrub,,,,half_life,0.41456957293692415,0.47941967521828527,bootstrap_median,0.23461507695051564,0.6489722329615126,0.996,COMPLETED,,90.0,1.0
+rolling_persistence,48.0,,,,2018-09-30,2022-08-31,cnyrub,,,,ar1_coefficient,0.19175782123144325,0.24093824560037555,bootstrap_median,0.04591793040752387,0.3290279180515429,1.0,COMPLETED,,91.0,1.0
+rolling_persistence,48.0,,,,2018-09-30,2022-08-31,cnyrub,,,,sum_ar_coefficients,0.19175782123144325,0.24093824560037555,bootstrap_median,0.04591793040752387,0.3290279180515429,1.0,COMPLETED,,91.0,1.0
+rolling_persistence,48.0,,,,2018-09-30,2022-08-31,cnyrub,,,,half_life,0.4197663614472877,0.48702927197567875,bootstrap_median,0.22614037148368774,0.6238243748582988,0.992,COMPLETED,,91.0,1.0
+rolling_persistence,48.0,,,,2018-10-31,2022-09-30,cnyrub,,,,ar1_coefficient,0.1922224286942846,0.242267611300369,bootstrap_median,0.05301636508005132,0.3477519536451338,1.0,COMPLETED,,92.0,1.0
+rolling_persistence,48.0,,,,2018-10-31,2022-09-30,cnyrub,,,,sum_ar_coefficients,0.1922224286942846,0.242267611300369,bootstrap_median,0.05301636508005132,0.3477519536451338,1.0,COMPLETED,,92.0,1.0
+rolling_persistence,48.0,,,,2018-10-31,2022-09-30,cnyrub,,,,half_life,0.4203179348564949,0.4889194831142397,bootstrap_median,0.23599046967610282,0.656224544597208,1.0,COMPLETED,,92.0,1.0
+rolling_persistence,48.0,,,,2018-11-30,2022-10-31,cnyrub,,,,ar1_coefficient,0.20388191309233328,0.24371340794292012,bootstrap_median,0.06268896471729533,0.339355441589555,1.0,COMPLETED,,93.0,1.0
+rolling_persistence,48.0,,,,2018-11-30,2022-10-31,cnyrub,,,,sum_ar_coefficients,0.20388191309233328,0.24371340794292012,bootstrap_median,0.06268896471729533,0.339355441589555,1.0,COMPLETED,,93.0,1.0
+rolling_persistence,48.0,,,,2018-11-30,2022-10-31,cnyrub,,,,half_life,0.43588457639672007,0.4909800890404977,bootstrap_median,0.25026864843314417,0.6413838120484047,1.0,COMPLETED,,93.0,1.0
+rolling_persistence,48.0,,,,2018-12-31,2022-11-30,cnyrub,,,,ar1_coefficient,0.20554183978072743,0.24654533881527205,bootstrap_median,0.05352575675125936,0.3377337647532124,1.0,COMPLETED,,94.0,1.0
+rolling_persistence,48.0,,,,2018-12-31,2022-11-30,cnyrub,,,,sum_ar_coefficients,0.20554183978072743,0.24654533881527205,bootstrap_median,0.05352575675125936,0.3377337647532124,1.0,COMPLETED,,94.0,1.0
+rolling_persistence,48.0,,,,2018-12-31,2022-11-30,cnyrub,,,,half_life,0.4391724345107776,0.49503109631869496,bootstrap_median,0.24013419657949128,0.639491625841612,0.992,COMPLETED,,94.0,1.0
+rolling_persistence,48.0,,,,2019-01-31,2022-12-31,cnyrub,,,,ar1_coefficient,0.21293014553710204,0.24581692277114506,bootstrap_median,0.0537377641538862,0.34724411195660637,1.0,COMPLETED,,95.0,1.0
+rolling_persistence,48.0,,,,2019-01-31,2022-12-31,cnyrub,,,,sum_ar_coefficients,0.21293014553710204,0.24581692277114506,bootstrap_median,0.0537377641538862,0.34724411195660637,1.0,COMPLETED,,95.0,1.0
+rolling_persistence,48.0,,,,2019-01-31,2022-12-31,cnyrub,,,,half_life,0.44995249728791886,0.4939872230089852,bootstrap_median,0.23779227515230686,0.6559863698368411,0.996,COMPLETED,,95.0,1.0
+rolling_persistence,48.0,,,,2019-02-28,2023-01-31,cnyrub,,,,ar1_coefficient,0.2278621744017142,0.24630696718789932,bootstrap_median,0.0594106738481531,0.3703586653749475,1.0,COMPLETED,,96.0,1.0
+rolling_persistence,48.0,,,,2019-02-28,2023-01-31,cnyrub,,,,sum_ar_coefficients,0.2278621744017142,0.24630696718789932,bootstrap_median,0.0594106738481531,0.3703586653749475,1.0,COMPLETED,,96.0,1.0
+rolling_persistence,48.0,,,,2019-02-28,2023-01-31,cnyrub,,,,half_life,0.46865745558696426,0.4946893472214084,bootstrap_median,0.24550824761317114,0.6978393311272199,1.0,COMPLETED,,96.0,1.0
+rolling_persistence,48.0,,,,2019-03-31,2023-02-28,cnyrub,,,,ar1_coefficient,0.1882766025950169,0.24564568901919187,bootstrap_median,0.0511163323453726,0.34946088698156175,1.0,COMPLETED,,97.0,1.0
+rolling_persistence,48.0,,,,2019-03-31,2023-02-28,cnyrub,,,,sum_ar_coefficients,0.1882766025950169,0.24564568901919187,bootstrap_median,0.0511163323453726,0.34946088698156175,1.0,COMPLETED,,97.0,1.0
+rolling_persistence,48.0,,,,2019-03-31,2023-02-28,cnyrub,,,,half_life,0.4197104109783979,0.4937420236957771,bootstrap_median,0.24003831099600753,0.6621528061139732,0.992,COMPLETED,,97.0,1.0
+rolling_persistence,48.0,,,,2019-04-30,2023-03-31,cnyrub,,,,ar1_coefficient,0.19880310832912373,0.24499265762908948,bootstrap_median,0.0544796036432468,0.34331767801450447,1.0,COMPLETED,,98.0,1.0
+rolling_persistence,48.0,,,,2019-04-30,2023-03-31,cnyrub,,,,sum_ar_coefficients,0.19880310832912373,0.24499265762908948,bootstrap_median,0.0544796036432468,0.34331767801450447,1.0,COMPLETED,,98.0,1.0
+rolling_persistence,48.0,,,,2019-04-30,2023-03-31,cnyrub,,,,half_life,0.43017476732465276,0.49280757636203776,bootstrap_median,0.24291259948775742,0.6485125204017481,0.992,COMPLETED,,98.0,1.0
+rolling_persistence,48.0,,,,2019-05-31,2023-04-30,cnyrub,,,,ar1_coefficient,0.2106526431845824,0.2447696429037235,bootstrap_median,0.06419045042440505,0.3588826521388462,1.0,COMPLETED,,99.0,1.0
+rolling_persistence,48.0,,,,2019-05-31,2023-04-30,cnyrub,,,,sum_ar_coefficients,0.2106526431845824,0.2447696429037235,bootstrap_median,0.06419045042440505,0.3588826521388462,1.0,COMPLETED,,99.0,1.0
+rolling_persistence,48.0,,,,2019-05-31,2023-04-30,cnyrub,,,,half_life,0.445026066030625,0.4924886970122327,bootstrap_median,0.25242937052127085,0.6763999057523923,1.0,COMPLETED,,99.0,1.0
+rolling_persistence,48.0,,,,2019-06-30,2023-05-31,cnyrub,,,,ar1_coefficient,0.19469172480321398,0.2440628842098367,bootstrap_median,0.05507129615960347,0.34554371451620663,1.0,COMPLETED,,100.0,1.0
+rolling_persistence,48.0,,,,2019-06-30,2023-05-31,cnyrub,,,,sum_ar_coefficients,0.19469172480321398,0.2440628842098367,bootstrap_median,0.05507129615960347,0.34554371451620663,1.0,COMPLETED,,100.0,1.0
+rolling_persistence,48.0,,,,2019-06-30,2023-05-31,cnyrub,,,,half_life,0.4240726645130293,0.4914789395287915,bootstrap_median,0.23969157726863882,0.6526637675509643,0.996,COMPLETED,,100.0,1.0
+rolling_persistence,48.0,,,,2019-07-31,2023-06-30,cnyrub,,,,ar1_coefficient,0.21382218593638622,0.24228459026146013,bootstrap_median,0.06008522047430256,0.34480678418694394,1.0,COMPLETED,,101.0,1.0
+rolling_persistence,48.0,,,,2019-07-31,2023-06-30,cnyrub,,,,sum_ar_coefficients,0.21382218593638622,0.24228459026146013,bootstrap_median,0.06008522047430256,0.34480678418694394,1.0,COMPLETED,,101.0,1.0
+rolling_persistence,48.0,,,,2019-07-31,2023-06-30,cnyrub,,,,half_life,0.4500303848453791,0.48894365281276997,bootstrap_median,0.24970737716968333,0.6513462315832211,0.996,COMPLETED,,101.0,1.0
+rolling_persistence,48.0,,,,2019-08-31,2023-07-31,cnyrub,,,,ar1_coefficient,0.18964247477208307,0.24066615874700395,bootstrap_median,0.048704881142040614,0.3404363304514439,1.0,COMPLETED,,102.0,1.0
+rolling_persistence,48.0,,,,2019-08-31,2023-07-31,cnyrub,,,,sum_ar_coefficients,0.18964247477208307,0.24066615874700395,bootstrap_median,0.048704881142040614,0.3404363304514439,1.0,COMPLETED,,102.0,1.0
+rolling_persistence,48.0,,,,2019-08-31,2023-07-31,cnyrub,,,,half_life,0.4177091413197848,0.4866429164218013,bootstrap_median,0.23273898236696627,0.6440374911996247,0.996,COMPLETED,,102.0,1.0
+rolling_persistence,48.0,,,,2019-09-30,2023-08-31,cnyrub,,,,ar1_coefficient,0.21878338038331335,0.2381920266880545,bootstrap_median,0.06564859600016698,0.34991319930890374,1.0,COMPLETED,,103.0,1.0
+rolling_persistence,48.0,,,,2019-09-30,2023-08-31,cnyrub,,,,sum_ar_coefficients,0.21878338038331335,0.2381920266880545,bootstrap_median,0.06564859600016698,0.34991319930890374,1.0,COMPLETED,,103.0,1.0
+rolling_persistence,48.0,,,,2019-09-30,2023-08-31,cnyrub,,,,half_life,0.45779781467891045,0.4831377732660749,bootstrap_median,0.25785420680297894,0.6612219915370261,0.988,COMPLETED,,103.0,1.0
+rolling_persistence,48.0,,,,2019-10-31,2023-09-30,cnyrub,,,,ar1_coefficient,0.21137474755998664,0.23574541925452913,bootstrap_median,0.058896466210652705,0.3313086718776204,1.0,COMPLETED,,104.0,1.0
+rolling_persistence,48.0,,,,2019-10-31,2023-09-30,cnyrub,,,,sum_ar_coefficients,0.21137474755998664,0.23574541925452913,bootstrap_median,0.058896466210652705,0.3313086718776204,1.0,COMPLETED,,104.0,1.0
+rolling_persistence,48.0,,,,2019-10-31,2023-09-30,cnyrub,,,,half_life,0.447476094624687,0.4796857045746409,bootstrap_median,0.24625205787388812,0.6274598389749961,0.996,COMPLETED,,104.0,1.0
+rolling_persistence,48.0,,,,2019-11-30,2023-10-31,cnyrub,,,,ar1_coefficient,0.21040852649711128,0.232177799890793,bootstrap_median,0.056874110678379164,0.3337235911373855,1.0,COMPLETED,,105.0,1.0
+rolling_persistence,48.0,,,,2019-11-30,2023-10-31,cnyrub,,,,sum_ar_coefficients,0.21040852649711128,0.232177799890793,bootstrap_median,0.056874110678379164,0.3337235911373855,1.0,COMPLETED,,105.0,1.0
+rolling_persistence,48.0,,,,2019-11-30,2023-10-31,cnyrub,,,,half_life,0.445628743227895,0.4746764702633263,bootstrap_median,0.24273452924200073,0.6316651649016116,0.996,COMPLETED,,105.0,1.0
+rolling_persistence,48.0,,,,2019-12-31,2023-11-30,cnyrub,,,,ar1_coefficient,0.19879494939027337,0.2287445753490914,bootstrap_median,0.05196636388519686,0.3238203755680296,1.0,COMPLETED,,106.0,1.0
+rolling_persistence,48.0,,,,2019-12-31,2023-11-30,cnyrub,,,,sum_ar_coefficients,0.19879494939027337,0.2287445753490914,bootstrap_median,0.05196636388519686,0.3238203755680296,1.0,COMPLETED,,106.0,1.0
+rolling_persistence,48.0,,,,2019-12-31,2023-11-30,cnyrub,,,,half_life,0.4290722102091702,0.46988273358314325,bootstrap_median,0.2343962446307409,0.6147333652345535,1.0,COMPLETED,,106.0,1.0
+rolling_persistence,48.0,,,,2020-01-31,2023-12-31,cnyrub,,,,ar1_coefficient,0.1892059678087355,0.2237144743253617,bootstrap_median,0.048892586926775235,0.3057789615580947,1.0,COMPLETED,,107.0,1.0
+rolling_persistence,48.0,,,,2020-01-31,2023-12-31,cnyrub,,,,sum_ar_coefficients,0.1892059678087355,0.2237144743253617,bootstrap_median,0.048892586926775235,0.3057789615580947,1.0,COMPLETED,,107.0,1.0
+rolling_persistence,48.0,,,,2020-01-31,2023-12-31,cnyrub,,,,half_life,0.4171906891515739,0.46290520844275185,bootstrap_median,0.23247878629526564,0.58671631746777,0.98,COMPLETED,,107.0,1.0
+rolling_persistence,48.0,,,,2020-02-29,2024-01-31,cnyrub,,,,ar1_coefficient,0.18328730632194473,0.2208562876511361,bootstrap_median,0.07107899320134299,0.31587916359001883,1.0,COMPLETED,,108.0,1.0
+rolling_persistence,48.0,,,,2020-02-29,2024-01-31,cnyrub,,,,sum_ar_coefficients,0.18328730632194473,0.2208562876511361,bootstrap_median,0.07107899320134299,0.31587916359001883,1.0,COMPLETED,,108.0,1.0
+rolling_persistence,48.0,,,,2020-02-29,2024-01-31,cnyrub,,,,half_life,0.41087618657233904,0.45896398653893944,bootstrap_median,0.2628922667247191,0.6015970588730507,0.996,COMPLETED,,108.0,1.0
+rolling_persistence,48.0,,,,2020-03-31,2024-02-29,cnyrub,,,,ar1_coefficient,0.19318550820095304,0.22049214878504675,bootstrap_median,0.06482286098532222,0.30952640710770657,1.0,COMPLETED,,109.0,1.0
+rolling_persistence,48.0,,,,2020-03-31,2024-02-29,cnyrub,,,,sum_ar_coefficients,0.19318550820095304,0.22049214878504675,bootstrap_median,0.06482286098532222,0.30952640710770657,1.0,COMPLETED,,109.0,1.0
+rolling_persistence,48.0,,,,2020-03-31,2024-02-29,cnyrub,,,,half_life,0.4222207492752851,0.4584630611600701,bootstrap_median,0.25796974801624845,0.5913177118051741,0.992,COMPLETED,,109.0,1.0
+rolling_persistence,48.0,,,,2020-04-30,2024-03-31,cnyrub,,,,ar1_coefficient,0.18252540553334837,0.22112405017393402,bootstrap_median,0.06021412890544922,0.3175290555484824,1.0,COMPLETED,,110.0,1.0
+rolling_persistence,48.0,,,,2020-04-30,2024-03-31,cnyrub,,,,sum_ar_coefficients,0.18252540553334837,0.22112405017393402,bootstrap_median,0.06021412890544922,0.3175290555484824,1.0,COMPLETED,,110.0,1.0
+rolling_persistence,48.0,,,,2020-04-30,2024-03-31,cnyrub,,,,half_life,0.40781678528056975,0.4593325032755419,bootstrap_median,0.24761637363328118,0.6045709890351163,0.996,COMPLETED,,110.0,1.0
+rolling_persistence,48.0,,,,2020-05-31,2024-04-30,cnyrub,,,,ar1_coefficient,0.20028295010125383,0.22234253902965448,bootstrap_median,0.050639847617132756,0.31369461023767936,1.0,COMPLETED,,111.0,1.0
+rolling_persistence,48.0,,,,2020-05-31,2024-04-30,cnyrub,,,,sum_ar_coefficients,0.20028295010125383,0.22234253902965448,bootstrap_median,0.050639847617132756,0.31369461023767936,1.0,COMPLETED,,111.0,1.0
+rolling_persistence,48.0,,,,2020-05-31,2024-04-30,cnyrub,,,,half_life,0.43166244927183106,0.46101132684350893,bootstrap_median,0.23494751602325284,0.5987918783815777,0.996,COMPLETED,,111.0,1.0
+rolling_persistence,48.0,,,,2020-06-30,2024-05-31,cnyrub,,,,ar1_coefficient,0.19077731000299047,0.2200030506857719,bootstrap_median,0.06416208118932067,0.31952553901211317,1.0,COMPLETED,,112.0,1.0
+rolling_persistence,48.0,,,,2020-06-30,2024-05-31,cnyrub,,,,sum_ar_coefficients,0.19077731000299047,0.2200030506857719,bootstrap_median,0.06416208118932067,0.31952553901211317,1.0,COMPLETED,,112.0,1.0
+rolling_persistence,48.0,,,,2020-06-30,2024-05-31,cnyrub,,,,half_life,0.41916351048331546,0.4577906563947787,bootstrap_median,0.26422599364120586,0.6098906933801598,0.992,COMPLETED,,112.0,1.0
+rolling_persistence,48.0,,,,2020-07-31,2024-06-30,cnyrub,,,,ar1_coefficient,0.19268340351269797,0.2188929157355744,bootstrap_median,0.05166248812901393,0.316400550517659,1.0,COMPLETED,,113.0,1.0
+rolling_persistence,48.0,,,,2020-07-31,2024-06-30,cnyrub,,,,sum_ar_coefficients,0.19268340351269797,0.2188929157355744,bootstrap_median,0.05166248812901393,0.316400550517659,1.0,COMPLETED,,113.0,1.0
+rolling_persistence,48.0,,,,2020-07-31,2024-06-30,cnyrub,,,,half_life,0.42384430219993213,0.4562662354656415,bootstrap_median,0.2342530880401765,0.602600665405788,0.996,COMPLETED,,113.0,1.0
+rolling_persistence,48.0,,,,2020-08-31,2024-07-31,cnyrub,,,,ar1_coefficient,0.18133475010218908,0.2188992976392419,bootstrap_median,0.05564084344748924,0.3133298159124223,1.0,COMPLETED,,114.0,1.0
+rolling_persistence,48.0,,,,2020-08-31,2024-07-31,cnyrub,,,,sum_ar_coefficients,0.18133475010218908,0.2188992976392419,bootstrap_median,0.05564084344748924,0.3133298159124223,1.0,COMPLETED,,114.0,1.0
+rolling_persistence,48.0,,,,2020-08-31,2024-07-31,cnyrub,,,,half_life,0.40861984666750883,0.45627499198966864,bootstrap_median,0.24058282423193533,0.5975037431330126,0.996,COMPLETED,,114.0,1.0
+rolling_persistence,48.0,,,,2020-09-30,2024-08-31,cnyrub,,,,ar1_coefficient,0.1863955416420064,0.21649582367111853,bootstrap_median,0.06657323717221142,0.29664363702765245,1.0,COMPLETED,,115.0,1.0
+rolling_persistence,48.0,,,,2020-09-30,2024-08-31,cnyrub,,,,sum_ar_coefficients,0.1863955416420064,0.21649582367111853,bootstrap_median,0.06657323717221142,0.29664363702765245,1.0,COMPLETED,,115.0,1.0
+rolling_persistence,48.0,,,,2020-09-30,2024-08-31,cnyrub,,,,half_life,0.41455341412357993,0.45298289004902936,bootstrap_median,0.2717809051364259,0.5713977858973383,0.984,COMPLETED,,115.0,1.0
+rolling_persistence,48.0,,,,2020-10-31,2024-09-30,cnyrub,,,,ar1_coefficient,0.18046388612464903,0.21413111067886015,bootstrap_median,0.05883538020959308,0.30011132118570943,1.0,COMPLETED,,116.0,1.0
+rolling_persistence,48.0,,,,2020-10-31,2024-09-30,cnyrub,,,,sum_ar_coefficients,0.18046388612464903,0.21413111067886015,bootstrap_median,0.05883538020959308,0.30011132118570943,1.0,COMPLETED,,116.0,1.0
+rolling_persistence,48.0,,,,2020-10-31,2024-09-30,cnyrub,,,,half_life,0.40591203663428554,0.44975481393584676,bootstrap_median,0.24797479645755213,0.5760504704519136,0.996,COMPLETED,,116.0,1.0
+rolling_persistence,48.0,,,,2020-11-30,2024-10-31,cnyrub,,,,ar1_coefficient,0.16703564496001505,0.21339082051223746,bootstrap_median,0.04321463918342958,0.2926483532591591,1.0,COMPLETED,,117.0,1.0
+rolling_persistence,48.0,,,,2020-11-30,2024-10-31,cnyrub,,,,sum_ar_coefficients,0.16703564496001505,0.21339082051223746,bootstrap_median,0.04321463918342958,0.2926483532591591,1.0,COMPLETED,,117.0,1.0
+rolling_persistence,48.0,,,,2020-11-30,2024-10-31,cnyrub,,,,half_life,0.387336954491665,0.4487464312518449,bootstrap_median,0.22063577875126958,0.5640923502475512,1.0,COMPLETED,,117.0,1.0
+rolling_persistence,48.0,,,,2020-12-31,2024-11-30,cnyrub,,,,ar1_coefficient,0.19707637052193128,0.21275856155417025,bootstrap_median,0.06919104629294036,0.29677875795620684,1.0,COMPLETED,,118.0,1.0
+rolling_persistence,48.0,,,,2020-12-31,2024-11-30,cnyrub,,,,sum_ar_coefficients,0.19707637052193128,0.21275856155417025,bootstrap_median,0.06919104629294036,0.29677875795620684,1.0,COMPLETED,,118.0,1.0
+rolling_persistence,48.0,,,,2020-12-31,2024-11-30,cnyrub,,,,half_life,0.4285028571251357,0.4478860191792451,bootstrap_median,0.2611546671697303,0.5715774561160519,0.988,COMPLETED,,118.0,1.0
+rolling_persistence,48.0,,,,2021-01-31,2024-12-31,cnyrub,,,,ar1_coefficient,0.16198778706221806,0.21400066423389932,bootstrap_median,0.04543057619628098,0.29696930316413384,1.0,COMPLETED,,119.0,1.0
+rolling_persistence,48.0,,,,2021-01-31,2024-12-31,cnyrub,,,,sum_ar_coefficients,0.16198778706221806,0.21400066423389932,bootstrap_median,0.04543057619628098,0.29696930316413384,1.0,COMPLETED,,119.0,1.0
+rolling_persistence,48.0,,,,2021-01-31,2024-12-31,cnyrub,,,,half_life,0.38840177514296226,0.44957705178759844,bootstrap_median,0.23269844140321497,0.5714923250656592,0.98,COMPLETED,,119.0,1.0
+rolling_persistence,48.0,,,,2021-02-28,2025-01-31,cnyrub,,,,ar1_coefficient,0.17572986248117514,0.21475481829798235,bootstrap_median,0.05925516474653673,0.30312941629016005,1.0,COMPLETED,,120.0,1.0
+rolling_persistence,48.0,,,,2021-02-28,2025-01-31,cnyrub,,,,sum_ar_coefficients,0.17572986248117514,0.21475481829798235,bootstrap_median,0.05925516474653673,0.30312941629016005,1.0,COMPLETED,,120.0,1.0
+rolling_persistence,48.0,,,,2021-02-28,2025-01-31,cnyrub,,,,half_life,0.39864210396544064,0.4506051999555132,bootstrap_median,0.24528179831110558,0.5807220438287052,1.0,COMPLETED,,120.0,1.0
+rolling_persistence,48.0,,,,2021-03-31,2025-02-28,cnyrub,,,,ar1_coefficient,0.1723168283965003,0.21438745677254986,bootstrap_median,0.05921856780645853,0.2974871776083117,1.0,COMPLETED,,121.0,1.0
+rolling_persistence,48.0,,,,2021-03-31,2025-02-28,cnyrub,,,,sum_ar_coefficients,0.1723168283965003,0.21438745677254986,bootstrap_median,0.05921856780645853,0.2974871776083117,1.0,COMPLETED,,121.0,1.0
+rolling_persistence,48.0,,,,2021-03-31,2025-02-28,cnyrub,,,,half_life,0.3941878236860338,0.4501042361945861,bootstrap_median,0.24522896913647932,0.5717224359287586,1.0,COMPLETED,,121.0,1.0
+rolling_persistence,48.0,,,,2021-04-30,2025-03-31,cnyrub,,,,ar1_coefficient,0.21635776630560227,0.21383810765959022,bootstrap_median,0.1874561221046658,0.24260050389900606,1.0,COMPLETED,,122.0,12.0
+rolling_persistence,48.0,,,,2021-04-30,2025-03-31,cnyrub,,,,sum_ar_coefficients,-0.4454566508888548,-0.41494950370443795,bootstrap_median,-0.5607766743468928,-0.3305256540860386,1.0,COMPLETED,,122.0,12.0
+rolling_persistence,48.0,,,,2021-04-30,2025-03-31,cnyrub,,,,half_life,0.45280429783762244,0.44935557754422095,bootstrap_median,0.4140143609984352,0.4893934856297763,1.0,COMPLETED,,122.0,12.0
+rolling_persistence,48.0,,,,2021-05-31,2025-04-30,cnyrub,,,,ar1_coefficient,0.21564989574456478,0.21444398222164612,bootstrap_median,0.20734856420686992,0.2245806966895911,1.0,COMPLETED,,123.0,12.0
+rolling_persistence,48.0,,,,2021-05-31,2025-04-30,cnyrub,,,,sum_ar_coefficients,0.3620412922871151,0.4939818747485756,bootstrap_median,0.13454601147342574,0.5635922459470597,1.0,COMPLETED,,123.0,12.0
+rolling_persistence,48.0,,,,2021-05-31,2025-04-30,cnyrub,,,,half_life,0.4518268787127619,0.4501813021371853,bootstrap_median,0.440553861756569,0.46410302368351486,1.0,COMPLETED,,123.0,12.0
+rolling_persistence,48.0,,,,2021-06-30,2025-05-31,cnyrub,,,,ar1_coefficient,0.21493975035476043,0.21611246848783405,bootstrap_median,0.20574480806073125,0.22588644256369791,1.0,COMPLETED,,124.0,11.0
+rolling_persistence,48.0,,,,2021-06-30,2025-05-31,cnyrub,,,,sum_ar_coefficients,0.43657736627755883,0.5327168680178603,bootstrap_median,0.21726372168093705,0.5901895501446929,1.0,COMPLETED,,124.0,11.0
+rolling_persistence,48.0,,,,2021-06-30,2025-05-31,cnyrub,,,,half_life,0.45085748565860484,0.45245884089389193,bootstrap_median,0.43839035774798824,0.4659115030313297,1.0,COMPLETED,,124.0,11.0
+rolling_persistence,48.0,,,,2021-07-31,2025-06-30,cnyrub,,,,ar1_coefficient,0.21722771960424353,0.21841309350814486,bootstrap_median,0.2063160303609104,0.22853735490837584,1.0,COMPLETED,,125.0,10.0
+rolling_persistence,48.0,,,,2021-07-31,2025-06-30,cnyrub,,,,sum_ar_coefficients,0.4917648490432907,0.6138643776463802,bootstrap_median,0.32377519869142185,0.6533216333065361,1.0,COMPLETED,,125.0,10.0
+rolling_persistence,48.0,,,,2021-07-31,2025-06-30,cnyrub,,,,half_life,0.4539841891683969,0.4556081089289557,bootstrap_median,0.43916043205537586,0.4695942207238264,1.0,COMPLETED,,125.0,10.0
+rolling_persistence,48.0,,,,2021-08-31,2025-07-31,cnyrub,,,,ar1_coefficient,0.21544494077623202,0.21950183988967753,bootstrap_median,0.2043512228443158,0.23006722854188086,1.0,COMPLETED,,126.0,9.0
+rolling_persistence,48.0,,,,2021-08-31,2025-07-31,cnyrub,,,,sum_ar_coefficients,0.537289930148653,0.6392489993950373,bootstrap_median,0.3118382857419318,0.6725674832818739,1.0,COMPLETED,,126.0,9.0
+rolling_persistence,48.0,,,,2021-08-31,2025-07-31,cnyrub,,,,half_life,0.4515470041884073,0.4571020967501709,bootstrap_median,0.43651402170516806,0.47172647731744055,1.0,COMPLETED,,126.0,9.0
+rolling_persistence,48.0,,,,2021-09-30,2025-08-31,cnyrub,,,,ar1_coefficient,0.22138473239622075,0.22150387924175208,bootstrap_median,0.20864282097196965,0.23485205556677582,1.0,COMPLETED,,127.0,8.0
+rolling_persistence,48.0,,,,2021-09-30,2025-08-31,cnyrub,,,,sum_ar_coefficients,0.4883504171616049,0.5648028830884676,bootstrap_median,0.2739730714333438,0.6388572197063959,1.0,COMPLETED,,127.0,8.0
+rolling_persistence,48.0,,,,2021-09-30,2025-08-31,cnyrub,,,,half_life,0.45969141520078427,0.4598555043633054,bootstrap_median,0.4423031445352431,0.47842869835802676,1.0,COMPLETED,,127.0,8.0
+rolling_persistence,48.0,,,,2021-10-31,2025-09-30,cnyrub,,,,ar1_coefficient,0.2191249317762352,0.22237455123197658,bootstrap_median,0.20824702050742655,0.23100679612852767,1.0,COMPLETED,,128.0,7.0
+rolling_persistence,48.0,,,,2021-10-31,2025-09-30,cnyrub,,,,sum_ar_coefficients,0.48134771838800405,0.5364696374580666,bootstrap_median,0.3238201808392163,0.5986119320297346,1.0,COMPLETED,,128.0,7.0
+rolling_persistence,48.0,,,,2021-10-31,2025-09-30,cnyrub,,,,half_life,0.45658464692227363,0.4610554738283454,bootstrap_median,0.4417678735416392,0.4730385088946611,1.0,COMPLETED,,128.0,7.0
+rolling_persistence,48.0,,,,2021-11-30,2025-10-31,cnyrub,,,,ar1_coefficient,0.2186715524700541,0.22356394257202072,bootstrap_median,0.20543979300640766,0.23313996299144074,1.0,COMPLETED,,129.0,6.0
+rolling_persistence,48.0,,,,2021-11-30,2025-10-31,cnyrub,,,,sum_ar_coefficients,0.538035920682779,0.6230204788118935,bootstrap_median,0.39540139878435,0.677402327319949,1.0,COMPLETED,,129.0,6.0
+rolling_persistence,48.0,,,,2021-11-30,2025-10-31,cnyrub,,,,half_life,0.45596256404226776,0.4626972178538579,bootstrap_median,0.43797943433817194,0.47602464050377763,1.0,COMPLETED,,129.0,6.0
+rolling_persistence,48.0,,,,2021-12-31,2025-11-30,cnyrub,,,,ar1_coefficient,0.22576648827000675,0.226221823208487,bootstrap_median,0.20898690982892282,0.24161779036262587,1.0,COMPLETED,,130.0,5.0
+rolling_persistence,48.0,,,,2021-12-31,2025-11-30,cnyrub,,,,sum_ar_coefficients,0.606899936111108,0.6693518955495166,bootstrap_median,0.46866121857420673,0.7178877234084664,1.0,COMPLETED,,130.0,5.0
+rolling_persistence,48.0,,,,2021-12-31,2025-11-30,cnyrub,,,,half_life,0.4657452010495279,0.4663765837668326,bootstrap_median,0.4427687096240217,0.48799497942408193,1.0,COMPLETED,,130.0,5.0
+rolling_persistence,48.0,,,,2022-01-31,2025-12-31,cnyrub,,,,ar1_coefficient,0.23178571039625334,0.2310038582416474,bootstrap_median,0.2146248364600652,0.24821014470762684,1.0,COMPLETED,,131.0,4.0
+rolling_persistence,48.0,,,,2022-01-31,2025-12-31,cnyrub,,,,sum_ar_coefficients,0.6065261244549254,0.6509329787652016,bootstrap_median,0.4977870110274684,0.7006293866064094,1.0,COMPLETED,,131.0,4.0
+rolling_persistence,48.0,,,,2022-01-31,2025-12-31,cnyrub,,,,half_life,0.4741277594929175,0.4730344025820392,bootstrap_median,0.450427916888267,0.49742185924643617,1.0,COMPLETED,,131.0,4.0
+anchor_window_erpt,,anchor_2021_12,fixed,2021-12-31,2017-01-31,2021-12-31,cnyrub,3.0,primary,True,merpt,0.00430818267854478,,,0.0021645069475371244,0.007350379824211312,1.0,COMPLETED,,,
+anchor_window_erpt,,anchor_2021_12,fixed,2021-12-31,2017-01-31,2021-12-31,cnyrub,3.0,primary,True,cumulative_erpt,0.0069227687399839935,,,0.0033321524173753124,0.011897662358560435,0.8998121477770821,COMPLETED,,,
+anchor_window_erpt,,anchor_2021_12,fixed,2021-12-31,2017-01-31,2021-12-31,cnyrub,6.0,primary,True,merpt,0.003643419343309195,,,0.0008053842993970499,0.007474405537895671,1.0,COMPLETED,,,
+anchor_window_erpt,,anchor_2021_12,fixed,2021-12-31,2017-01-31,2021-12-31,cnyrub,6.0,primary,True,cumulative_erpt,0.0043653565171048415,,,0.0011241199433725273,0.00831151678847287,0.8998121477770821,COMPLETED,,,
+anchor_window_erpt,,anchor_2021_12,fixed,2021-12-31,2017-01-31,2021-12-31,cnyrub,12.0,primary,True,merpt,0.0002325900779734689,,,-0.0037145443814782576,0.004571254858318916,1.0,COMPLETED,,,
+anchor_window_erpt,,anchor_2021_12,fixed,2021-12-31,2017-01-31,2021-12-31,cnyrub,12.0,primary,True,cumulative_erpt,0.0005115681926609236,,,-0.0036538600182389747,0.004939174254901249,0.8998121477770821,COMPLETED,,,
+anchor_window_erpt,,anchor_2021_12,fixed,2021-12-31,2017-01-31,2021-12-31,cnyrub,24.0,secondary,False,merpt,-0.003814056507864278,,,-0.009282145708296332,0.0002918055076285328,1.0,COMPLETED,,,
+anchor_window_erpt,,anchor_2021_12,fixed,2021-12-31,2017-01-31,2021-12-31,cnyrub,24.0,secondary,False,cumulative_erpt,-0.004119739735769317,,,-0.009787263484025602,0.0005679636585482719,0.8998121477770821,COMPLETED,,,
+anchor_window_erpt,,anchor_2022_12,fixed,2022-12-31,2018-01-31,2022-12-31,cnyrub,3.0,primary,True,merpt,0.006620463017001948,,,0.00020239136915046636,0.01555125166832723,1.0,COMPLETED,,,
+anchor_window_erpt,,anchor_2022_12,fixed,2022-12-31,2018-01-31,2022-12-31,cnyrub,3.0,primary,True,cumulative_erpt,0.008646292412740893,,,0.0005074203688216299,0.01782399454078115,0.89973474801061,COMPLETED,,,
+anchor_window_erpt,,anchor_2022_12,fixed,2022-12-31,2018-01-31,2022-12-31,cnyrub,6.0,primary,True,merpt,0.006195989692855761,,,-0.0002704006983938972,0.01368283896483904,1.0,COMPLETED,,,
+anchor_window_erpt,,anchor_2022_12,fixed,2022-12-31,2018-01-31,2022-12-31,cnyrub,6.0,primary,True,cumulative_erpt,0.0071480559303207306,,,0.00038566475744804604,0.014590767170074733,0.89973474801061,COMPLETED,,,
+anchor_window_erpt,,anchor_2022_12,fixed,2022-12-31,2018-01-31,2022-12-31,cnyrub,12.0,primary,True,merpt,0.004515625223055873,,,-0.0018813218359615739,0.011958361335260313,1.0,COMPLETED,,,
+anchor_window_erpt,,anchor_2022_12,fixed,2022-12-31,2018-01-31,2022-12-31,cnyrub,12.0,primary,True,cumulative_erpt,0.005312506843604174,,,-0.0009267019919502572,0.012467763698349513,0.89973474801061,COMPLETED,,,
+anchor_window_erpt,,anchor_2022_12,fixed,2022-12-31,2018-01-31,2022-12-31,cnyrub,24.0,secondary,False,merpt,0.004039716023717375,,,-0.0022097550176228176,0.011352063579662636,1.0,COMPLETED,,,
+anchor_window_erpt,,anchor_2022_12,fixed,2022-12-31,2018-01-31,2022-12-31,cnyrub,24.0,secondary,False,cumulative_erpt,0.004854663993085994,,,-0.0013041867302601353,0.011817308096490817,0.89973474801061,COMPLETED,,,
+anchor_window_erpt,,anchor_2024_12,fixed,2024-12-31,2020-01-31,2024-12-31,cnyrub,3.0,primary,True,merpt,0.0035852757351599674,,,-0.000671408709638183,0.01048806980882668,1.0,COMPLETED,,,
+anchor_window_erpt,,anchor_2024_12,fixed,2024-12-31,2020-01-31,2024-12-31,cnyrub,3.0,primary,True,cumulative_erpt,0.0038326407358010572,,,-0.0007899774953090253,0.010476466520778717,0.8994708994708994,COMPLETED,,,
+anchor_window_erpt,,anchor_2024_12,fixed,2024-12-31,2020-01-31,2024-12-31,cnyrub,6.0,primary,True,merpt,0.002837738873645623,,,-0.001216066226065796,0.008761686444804108,1.0,COMPLETED,,,
+anchor_window_erpt,,anchor_2024_12,fixed,2024-12-31,2020-01-31,2024-12-31,cnyrub,6.0,primary,True,cumulative_erpt,0.0029684131362493964,,,-0.0012573372174068706,0.008523120593482937,0.8994708994708994,COMPLETED,,,
+anchor_window_erpt,,anchor_2024_12,fixed,2024-12-31,2020-01-31,2024-12-31,cnyrub,12.0,primary,True,merpt,0.00133911992954557,,,-0.0029739237761512403,0.006564310340175565,1.0,COMPLETED,,,
+anchor_window_erpt,,anchor_2024_12,fixed,2024-12-31,2020-01-31,2024-12-31,cnyrub,12.0,primary,True,cumulative_erpt,0.0016498142792914293,,,-0.0024396346848945026,0.006556052624501382,0.8994708994708994,COMPLETED,,,
+anchor_window_erpt,,anchor_2024_12,fixed,2024-12-31,2020-01-31,2024-12-31,cnyrub,24.0,secondary,False,merpt,0.00010861947924351014,,,-0.005081013423071155,0.0048845777456941,1.0,COMPLETED,,,
+anchor_window_erpt,,anchor_2024_12,fixed,2024-12-31,2020-01-31,2024-12-31,cnyrub,24.0,secondary,False,cumulative_erpt,0.0004042528519755017,,,-0.004142017711394644,0.004945925524538635,0.8994708994708994,COMPLETED,,,
+anchor_window_erpt,,latest_available,latest_available,2025-12-31,2021-01-31,2025-12-31,cnyrub,3.0,primary,True,merpt,0.003922441677662544,,,-0.001136322431601864,0.012084589806818534,1.0,COMPLETED,,,
+anchor_window_erpt,,latest_available,latest_available,2025-12-31,2021-01-31,2025-12-31,cnyrub,3.0,primary,True,cumulative_erpt,0.003970734628258256,,,-0.0013205527808250945,0.011062113713456244,0.8998167379352474,COMPLETED,,,
+anchor_window_erpt,,latest_available,latest_available,2025-12-31,2021-01-31,2025-12-31,cnyrub,6.0,primary,True,merpt,0.003333475763778116,,,-0.0017976451333015964,0.01029364205328945,1.0,COMPLETED,,,
+anchor_window_erpt,,latest_available,latest_available,2025-12-31,2021-01-31,2025-12-31,cnyrub,6.0,primary,True,cumulative_erpt,0.003336946925611793,,,-0.0017714474548165202,0.009411322666945516,0.8998167379352474,COMPLETED,,,
+anchor_window_erpt,,latest_available,latest_available,2025-12-31,2021-01-31,2025-12-31,cnyrub,12.0,primary,True,merpt,0.0024109421846727945,,,-0.0028376040992428974,0.008161833843084696,1.0,COMPLETED,,,
+anchor_window_erpt,,latest_available,latest_available,2025-12-31,2021-01-31,2025-12-31,cnyrub,12.0,primary,True,cumulative_erpt,0.0025448610421239144,,,-0.00244492310589664,0.008088318228221548,0.8998167379352474,COMPLETED,,,
+anchor_window_erpt,,latest_available,latest_available,2025-12-31,2021-01-31,2025-12-31,cnyrub,24.0,secondary,False,merpt,0.0014994519437953316,,,-0.0038858005773438633,0.006970397692993918,1.0,COMPLETED,,,
+anchor_window_erpt,,latest_available,latest_available,2025-12-31,2021-01-31,2025-12-31,cnyrub,24.0,secondary,False,cumulative_erpt,0.0018388791319187696,,,-0.0033361110923657207,0.007017390072666546,0.8998167379352474,COMPLETED,,,

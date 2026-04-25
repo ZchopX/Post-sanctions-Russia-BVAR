@@ -1,0 +1,24 @@
+{
+  "run_id": "2000-neer",
+  "generated_at": "2026-04-22T20:16:30.836397+00:00",
+  "official_selected_transition_window": 1,
+  "analysis_selected_transition_window": 2,
+  "official_phase7_post_break_ar1_median": 0.5276595941987599,
+  "official_post_break_start": "2022-04-30",
+  "analysis_post_break_start": "2022-05-31",
+  "pre_break_ar1": 0.5888444282330909,
+  "official_d1_ar1": 0.5909487471617941,
+  "analysis_d2_ar1": 0.7935351452956648,
+  "delta_d2_minus_pre_break": 0.2046907170625739,
+  "delta_d2_minus_official_d1": 0.2025863981338707,
+  "bvar_pi_lag1_pre_break_median": 0.5741084168116981,
+  "bvar_pi_lag1_d2_median": 0.5996902010098906,
+  "bvar_pi_lag_sum_pre_break_median": 0.5961874610868267,
+  "bvar_pi_lag_sum_d2_median": 0.6103582267468071,
+  "sources": {
+    "extended_persistence_summary_csv": "Dissertation/Extended persistance/per_run_persistence_summary.csv",
+    "official_phase7_results": "artifacts/runs/2000-neer/persistence/persistence_results.json",
+    "official_phase5_selection": "artifacts/runs/2000-neer/models/transition_window_selection.json",
+    "figure": "artifacts/runs/2000-neer/reports/figures/inflation_persistence_d2_analysis.png"
+  }
+}

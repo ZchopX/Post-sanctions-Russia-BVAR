@@ -1,0 +1,652 @@
+{
+  "exchange_rate_variant": "cnyrub",
+  "exchange_rate_source_column": "RUBCNY",
+  "exchange_rate_formula": "+100 * Delta log(RUBCNY)",
+  "exchange_rate_positive_direction": "Positive ex means RUB depreciation; a higher RUBCNY level is a weaker RUB.",
+  "phase": "phase4_identification_irfs",
+  "break_date": "2022-03",
+  "lag_order": 2,
+  "variable_order": [
+    "pi",
+    "i",
+    "y",
+    "ex"
+  ],
+  "shock_order": [
+    "supply",
+    "monetary",
+    "demand",
+    "fx"
+  ],
+  "irf_horizon": 48,
+  "max_rotation_attempts_per_draw": 1000,
+  "sign_search_assumption_reference": {
+    "path": ".agent/references/Phase4_Search_Refinement_Assumption_2026-04-14.md",
+    "attempt_budget_per_draw": 1000,
+    "candidate_cap_per_draw": 8,
+    "refinement_budget_per_draw": 6
+  },
+  "adequacy_reference": {
+    "path": ".agent/references/Transition_Window_Hard_Ranking_Filter_2026-03-14.md"
+  },
+  "phase2_warnings": [],
+  "phase3_notes": [],
+  "surfaces": [
+    {
+      "surface_id": "pre_break",
+      "transition_window": null,
+      "reduced_form_draw_count": 2000,
+      "sign_accepted_draw_count": 1988,
+      "sign_acceptance_rate": 0.994,
+      "stability_pass_draw_count": 1968,
+      "stability_pass_rate": 0.984,
+      "conditional_stability_pass_rate_given_sign_acceptance": 0.9899396378269618,
+      "fully_accepted_structural_draw_count": 1968,
+      "sign_rejected_draw_count": 12,
+      "stability_rejected_draw_count": 20,
+      "zero_acceptance_flag": false,
+      "adequacy_status": null,
+      "adequacy_threshold_rule": null,
+      "excluded_from_ranking": null,
+      "rotation_search_summary": {
+        "mean_attempts_used": 595.6865,
+        "admissible_candidate_total": 15011,
+        "stable_candidate_total": 14856,
+        "mean_admissible_candidates_per_draw": 7.5055,
+        "mean_admissible_candidates_per_sign_accepted_draw": 7.550804828973843,
+        "mean_stable_candidates_per_sign_accepted_draw": 7.472837022132797,
+        "refinement_attempted_draw_count": 415,
+        "selected_from_refinement_draw_count": 55
+      },
+      "selected_candidate_quality_summary": {
+        "selection_score": {
+          "mean": 0.40359708497360003,
+          "min": -0.9921618913132897,
+          "max": 2.3674214171494103
+        },
+        "own_target_share_sum": {
+          "mean": 1.1928060404323753,
+          "min": 0.19859906793619983,
+          "max": 2.798776886033616
+        },
+        "primary_cross_loading_penalty": {
+          "mean": 0.5831660062766358,
+          "min": 0.014406555287134408,
+          "max": 1.6842084509864117
+        },
+        "secondary_cross_loading_penalty": {
+          "mean": 0.8241717967285582,
+          "min": 0.11273417394578952,
+          "max": 1.6895765209812972
+        },
+        "fx_to_ex_share": {
+          "mean": 0.4720399502123323,
+          "min": 0.0007832035842313804,
+          "max": 0.9622254948449878
+        },
+        "demand_to_y_share": {
+          "mean": 0.12062224678247371,
+          "min": 0.0006036054451415458,
+          "max": 0.7208424635599119
+        },
+        "fx_to_y_share": {
+          "mean": 0.24811472201803303,
+          "min": 0.000893103271133383,
+          "max": 0.8384746859705081
+        },
+        "demand_to_ex_share": {
+          "mean": 0.33505128425860276,
+          "min": 0.0067811830176967335,
+          "max": 0.8999551632055914
+        },
+        "fx_demand_separation_gap": {
+          "mean": 0.009496190718170266,
+          "min": -1.5511039489015812,
+          "max": 1.218434986419044
+        }
+      },
+      "rotation_selection_rule": "Best admissible-and-stable candidate by FEVD own-share rewards minus cross-loading penalties.",
+      "rotation_selection_tie_break_rule": "Higher selection score wins; exact ties break by smaller admissible search_rank and then earlier attempt_index.",
+      "artifact_path": "pre_break_structural_irfs.npz"
+    },
+    {
+      "surface_id": "post_break_candidate",
+      "transition_window": 0,
+      "reduced_form_draw_count": 2000,
+      "sign_accepted_draw_count": 1999,
+      "sign_acceptance_rate": 0.9995,
+      "stability_pass_draw_count": 975,
+      "stability_pass_rate": 0.4875,
+      "conditional_stability_pass_rate_given_sign_acceptance": 0.48774387193596797,
+      "fully_accepted_structural_draw_count": 975,
+      "sign_rejected_draw_count": 1,
+      "stability_rejected_draw_count": 1024,
+      "zero_acceptance_flag": false,
+      "adequacy_status": "OK",
+      "adequacy_threshold_rule": "effective_rows_after_lags < regressors_per_equation",
+      "excluded_from_ranking": false,
+      "rotation_search_summary": {
+        "mean_attempts_used": 526.3595,
+        "admissible_candidate_total": 15679,
+        "stable_candidate_total": 7476,
+        "mean_admissible_candidates_per_draw": 7.8395,
+        "mean_admissible_candidates_per_sign_accepted_draw": 7.843421710855428,
+        "mean_stable_candidates_per_sign_accepted_draw": 3.7398699349674835,
+        "refinement_attempted_draw_count": 249,
+        "selected_from_refinement_draw_count": 19
+      },
+      "selected_candidate_quality_summary": {
+        "selection_score": {
+          "mean": 0.37480629985416947,
+          "min": -0.9277250926103427,
+          "max": 1.9550977028607464
+        },
+        "own_target_share_sum": {
+          "mean": 1.1351131327724702,
+          "min": 0.2117836834339216,
+          "max": 2.3154439481738875
+        },
+        "primary_cross_loading_penalty": {
+          "mean": 0.5535066893136783,
+          "min": 0.06418541698027438,
+          "max": 1.7609954230255604
+        },
+        "secondary_cross_loading_penalty": {
+          "mean": 0.8272005744184897,
+          "min": 0.15230114621519442,
+          "max": 1.6878279980990376
+        },
+        "fx_to_ex_share": {
+          "mean": 0.4560302272272849,
+          "min": 0.0009238128685562754,
+          "max": 0.930645034842839
+        },
+        "demand_to_y_share": {
+          "mean": 0.1632625090405469,
+          "min": 0.002922123403860289,
+          "max": 0.7370763259648653
+        },
+        "fx_to_y_share": {
+          "mean": 0.22188480296241284,
+          "min": 0.0022722121403429066,
+          "max": 0.8744153690387515
+        },
+        "demand_to_ex_share": {
+          "mean": 0.33162188635126544,
+          "min": 0.0358818685559388,
+          "max": 0.9208508966825387
+        },
+        "fx_demand_separation_gap": {
+          "mean": 0.0657860469541536,
+          "min": -1.6766231305410773,
+          "max": 1.4625801593425252
+        }
+      },
+      "rotation_selection_rule": "Best admissible-and-stable candidate by FEVD own-share rewards minus cross-loading penalties.",
+      "rotation_selection_tie_break_rule": "Higher selection score wins; exact ties break by smaller admissible search_rank and then earlier attempt_index.",
+      "artifact_path": "post_break_candidate_irfs/d_0.npz"
+    },
+    {
+      "surface_id": "post_break_candidate",
+      "transition_window": 1,
+      "reduced_form_draw_count": 2000,
+      "sign_accepted_draw_count": 2000,
+      "sign_acceptance_rate": 1.0,
+      "stability_pass_draw_count": 1136,
+      "stability_pass_rate": 0.568,
+      "conditional_stability_pass_rate_given_sign_acceptance": 0.568,
+      "fully_accepted_structural_draw_count": 1136,
+      "sign_rejected_draw_count": 0,
+      "stability_rejected_draw_count": 864,
+      "zero_acceptance_flag": false,
+      "adequacy_status": "OK",
+      "adequacy_threshold_rule": "effective_rows_after_lags < regressors_per_equation",
+      "excluded_from_ranking": false,
+      "rotation_search_summary": {
+        "mean_attempts_used": 518.044,
+        "admissible_candidate_total": 15729,
+        "stable_candidate_total": 8725,
+        "mean_admissible_candidates_per_draw": 7.8645,
+        "mean_admissible_candidates_per_sign_accepted_draw": 7.8645,
+        "mean_stable_candidates_per_sign_accepted_draw": 4.3625,
+        "refinement_attempted_draw_count": 217,
+        "selected_from_refinement_draw_count": 16
+      },
+      "selected_candidate_quality_summary": {
+        "selection_score": {
+          "mean": 0.3556363141180015,
+          "min": -0.8391350142711893,
+          "max": 2.445516449005085
+        },
+        "own_target_share_sum": {
+          "mean": 1.1108852298928134,
+          "min": 0.09859706759634514,
+          "max": 2.6032643887678097
+        },
+        "primary_cross_loading_penalty": {
+          "mean": 0.5457412529988277,
+          "min": 0.03185873581822844,
+          "max": 1.6713067176302003
+        },
+        "secondary_cross_loading_penalty": {
+          "mean": 0.8380306511039366,
+          "min": 0.041782128667283286,
+          "max": 1.7762014324466087
+        },
+        "fx_to_ex_share": {
+          "mean": 0.45386307685093313,
+          "min": 0.0018783791252016695,
+          "max": 0.9521774872409123
+        },
+        "demand_to_y_share": {
+          "mean": 0.16236501904630268,
+          "min": 0.002386570446794749,
+          "max": 0.8723385408217533
+        },
+        "fx_to_y_share": {
+          "mean": 0.21704937890861623,
+          "min": 0.0002884301351386531,
+          "max": 0.7868161202303067
+        },
+        "demand_to_ex_share": {
+          "mean": 0.32869187409021144,
+          "min": 0.004364361554808225,
+          "max": 0.9067075462963999
+        },
+        "fx_demand_separation_gap": {
+          "mean": 0.0704868428984081,
+          "min": -1.643689109764999,
+          "max": 1.6636130561409093
+        }
+      },
+      "rotation_selection_rule": "Best admissible-and-stable candidate by FEVD own-share rewards minus cross-loading penalties.",
+      "rotation_selection_tie_break_rule": "Higher selection score wins; exact ties break by smaller admissible search_rank and then earlier attempt_index.",
+      "artifact_path": "post_break_candidate_irfs/d_1.npz"
+    },
+    {
+      "surface_id": "post_break_candidate",
+      "transition_window": 2,
+      "reduced_form_draw_count": 2000,
+      "sign_accepted_draw_count": 2000,
+      "sign_acceptance_rate": 1.0,
+      "stability_pass_draw_count": 927,
+      "stability_pass_rate": 0.4635,
+      "conditional_stability_pass_rate_given_sign_acceptance": 0.4635,
+      "fully_accepted_structural_draw_count": 927,
+      "sign_rejected_draw_count": 0,
+      "stability_rejected_draw_count": 1073,
+      "zero_acceptance_flag": false,
+      "adequacy_status": "OK",
+      "adequacy_threshold_rule": "effective_rows_after_lags < regressors_per_equation",
+      "excluded_from_ranking": false,
+      "rotation_search_summary": {
+        "mean_attempts_used": 524.6575,
+        "admissible_candidate_total": 15697,
+        "stable_candidate_total": 7042,
+        "mean_admissible_candidates_per_draw": 7.8485,
+        "mean_admissible_candidates_per_sign_accepted_draw": 7.8485,
+        "mean_stable_candidates_per_sign_accepted_draw": 3.521,
+        "refinement_attempted_draw_count": 223,
+        "selected_from_refinement_draw_count": 17
+      },
+      "selected_candidate_quality_summary": {
+        "selection_score": {
+          "mean": 0.35926674235628026,
+          "min": -1.0117782604561214,
+          "max": 2.153507627608113
+        },
+        "own_target_share_sum": {
+          "mean": 1.1150609667707547,
+          "min": 0.1389608625371157,
+          "max": 2.4456206070514175
+        },
+        "primary_cross_loading_penalty": {
+          "mean": 0.5484359864654408,
+          "min": 0.036310903596913705,
+          "max": 1.446598393835632
+        },
+        "secondary_cross_loading_penalty": {
+          "mean": 0.8294329517961351,
+          "min": 0.051031245609860026,
+          "max": 1.7281273368642398
+        },
+        "fx_to_ex_share": {
+          "mean": 0.4633726224669906,
+          "min": 0.0017518837274465694,
+          "max": 0.9656813511013075
+        },
+        "demand_to_y_share": {
+          "mean": 0.15875843927143346,
+          "min": 0.0030501750022278173,
+          "max": 0.7549505286255592
+        },
+        "fx_to_y_share": {
+          "mean": 0.22116310011623158,
+          "min": 0.0036181886319812456,
+          "max": 0.8287357703450646
+        },
+        "demand_to_ex_share": {
+          "mean": 0.3272728863492092,
+          "min": 0.006359305543241877,
+          "max": 0.8948828241696438
+        },
+        "fx_demand_separation_gap": {
+          "mean": 0.07369507527298325,
+          "min": -1.2512525594128088,
+          "max": 1.4405414386995683
+        }
+      },
+      "rotation_selection_rule": "Best admissible-and-stable candidate by FEVD own-share rewards minus cross-loading penalties.",
+      "rotation_selection_tie_break_rule": "Higher selection score wins; exact ties break by smaller admissible search_rank and then earlier attempt_index.",
+      "artifact_path": "post_break_candidate_irfs/d_2.npz"
+    },
+    {
+      "surface_id": "post_break_candidate",
+      "transition_window": 3,
+      "reduced_form_draw_count": 2000,
+      "sign_accepted_draw_count": 1999,
+      "sign_acceptance_rate": 0.9995,
+      "stability_pass_draw_count": 958,
+      "stability_pass_rate": 0.479,
+      "conditional_stability_pass_rate_given_sign_acceptance": 0.4792396198099049,
+      "fully_accepted_structural_draw_count": 958,
+      "sign_rejected_draw_count": 1,
+      "stability_rejected_draw_count": 1041,
+      "zero_acceptance_flag": false,
+      "adequacy_status": "OK",
+      "adequacy_threshold_rule": "effective_rows_after_lags < regressors_per_equation",
+      "excluded_from_ranking": false,
+      "rotation_search_summary": {
+        "mean_attempts_used": 487.158,
+        "admissible_candidate_total": 15795,
+        "stable_candidate_total": 7358,
+        "mean_admissible_candidates_per_draw": 7.8975,
+        "mean_admissible_candidates_per_sign_accepted_draw": 7.901450725362682,
+        "mean_stable_candidates_per_sign_accepted_draw": 3.6808404202101053,
+        "refinement_attempted_draw_count": 153,
+        "selected_from_refinement_draw_count": 14
+      },
+      "selected_candidate_quality_summary": {
+        "selection_score": {
+          "mean": 0.3813573361431273,
+          "min": -0.8317144064446178,
+          "max": 2.8961615795131794
+        },
+        "own_target_share_sum": {
+          "mean": 1.1294700160796705,
+          "min": 0.05616413839898587,
+          "max": 2.967002529633976
+        },
+        "primary_cross_loading_penalty": {
+          "mean": 0.5427868746697884,
+          "min": 0.030858358974136038,
+          "max": 1.6128511195211472
+        },
+        "secondary_cross_loading_penalty": {
+          "mean": 0.8213032210670191,
+          "min": 0.09552385765026017,
+          "max": 1.771075530603472
+        },
+        "fx_to_ex_share": {
+          "mean": 0.46567171712937194,
+          "min": 0.0033976533715093372,
+          "max": 0.9791922965888677
+        },
+        "demand_to_y_share": {
+          "mean": 0.17023818713382058,
+          "min": 0.0012745541977698283,
+          "max": 0.8977785363029384
+        },
+        "fx_to_y_share": {
+          "mean": 0.21799853662247243,
+          "min": 0.003253472113174618,
+          "max": 0.9153978729227212
+        },
+        "demand_to_ex_share": {
+          "mean": 0.3247883380473159,
+          "min": 0.01154482068851781,
+          "max": 0.8909539763381606
+        },
+        "fx_demand_separation_gap": {
+          "mean": 0.09312302959340427,
+          "min": -1.5809403388790808,
+          "max": 1.7783529174650856
+        }
+      },
+      "rotation_selection_rule": "Best admissible-and-stable candidate by FEVD own-share rewards minus cross-loading penalties.",
+      "rotation_selection_tie_break_rule": "Higher selection score wins; exact ties break by smaller admissible search_rank and then earlier attempt_index.",
+      "artifact_path": "post_break_candidate_irfs/d_3.npz"
+    },
+    {
+      "surface_id": "post_break_candidate",
+      "transition_window": 6,
+      "reduced_form_draw_count": 2000,
+      "sign_accepted_draw_count": 2000,
+      "sign_acceptance_rate": 1.0,
+      "stability_pass_draw_count": 960,
+      "stability_pass_rate": 0.48,
+      "conditional_stability_pass_rate_given_sign_acceptance": 0.48,
+      "fully_accepted_structural_draw_count": 960,
+      "sign_rejected_draw_count": 0,
+      "stability_rejected_draw_count": 1040,
+      "zero_acceptance_flag": false,
+      "adequacy_status": "OK",
+      "adequacy_threshold_rule": "effective_rows_after_lags < regressors_per_equation",
+      "excluded_from_ranking": false,
+      "rotation_search_summary": {
+        "mean_attempts_used": 479.8915,
+        "admissible_candidate_total": 15788,
+        "stable_candidate_total": 7277,
+        "mean_admissible_candidates_per_draw": 7.894,
+        "mean_admissible_candidates_per_sign_accepted_draw": 7.894,
+        "mean_stable_candidates_per_sign_accepted_draw": 3.6385,
+        "refinement_attempted_draw_count": 162,
+        "selected_from_refinement_draw_count": 12
+      },
+      "selected_candidate_quality_summary": {
+        "selection_score": {
+          "mean": 0.36667600391215427,
+          "min": -1.3725626255383272,
+          "max": 2.5682475704965073
+        },
+        "own_target_share_sum": {
+          "mean": 1.1119058462815008,
+          "min": 0.09616507313346531,
+          "max": 2.833916131994909
+        },
+        "primary_cross_loading_penalty": {
+          "mean": 0.5368431957690663,
+          "min": 0.05258862059085756,
+          "max": 1.6896582379727967
+        },
+        "secondary_cross_loading_penalty": {
+          "mean": 0.8335465864011212,
+          "min": 0.17519143119566277,
+          "max": 1.7634246426096793
+        },
+        "fx_to_ex_share": {
+          "mean": 0.4660538016906532,
+          "min": 0.0010501604189877983,
+          "max": 0.964447511220013
+        },
+        "demand_to_y_share": {
+          "mean": 0.16355641613915944,
+          "min": 0.0025461446858436043,
+          "max": 0.7594759312423985
+        },
+        "fx_to_y_share": {
+          "mean": 0.2166383634780838,
+          "min": 0.0031744985499895678,
+          "max": 0.8781306062386511
+        },
+        "demand_to_ex_share": {
+          "mean": 0.32020483229098246,
+          "min": 0.00802685297864777,
+          "max": 0.8124636468047689
+        },
+        "fx_demand_separation_gap": {
+          "mean": 0.09276702206074641,
+          "min": -1.5727088485984964,
+          "max": 1.4285531069559643
+        }
+      },
+      "rotation_selection_rule": "Best admissible-and-stable candidate by FEVD own-share rewards minus cross-loading penalties.",
+      "rotation_selection_tie_break_rule": "Higher selection score wins; exact ties break by smaller admissible search_rank and then earlier attempt_index.",
+      "artifact_path": "post_break_candidate_irfs/d_6.npz"
+    },
+    {
+      "surface_id": "post_break_candidate",
+      "transition_window": 9,
+      "reduced_form_draw_count": 2000,
+      "sign_accepted_draw_count": 2000,
+      "sign_acceptance_rate": 1.0,
+      "stability_pass_draw_count": 966,
+      "stability_pass_rate": 0.483,
+      "conditional_stability_pass_rate_given_sign_acceptance": 0.483,
+      "fully_accepted_structural_draw_count": 966,
+      "sign_rejected_draw_count": 0,
+      "stability_rejected_draw_count": 1034,
+      "zero_acceptance_flag": false,
+      "adequacy_status": "OK",
+      "adequacy_threshold_rule": "effective_rows_after_lags < regressors_per_equation",
+      "excluded_from_ranking": false,
+      "rotation_search_summary": {
+        "mean_attempts_used": 476.8175,
+        "admissible_candidate_total": 15793,
+        "stable_candidate_total": 7364,
+        "mean_admissible_candidates_per_draw": 7.8965,
+        "mean_admissible_candidates_per_sign_accepted_draw": 7.8965,
+        "mean_stable_candidates_per_sign_accepted_draw": 3.682,
+        "refinement_attempted_draw_count": 163,
+        "selected_from_refinement_draw_count": 12
+      },
+      "selected_candidate_quality_summary": {
+        "selection_score": {
+          "mean": 0.3637512656108879,
+          "min": -1.0390296162914212,
+          "max": 2.6067149410031853
+        },
+        "own_target_share_sum": {
+          "mean": 1.127194865003141,
+          "min": 0.07432282628019223,
+          "max": 2.7467005121036108
+        },
+        "primary_cross_loading_penalty": {
+          "mean": 0.5591060771494293,
+          "min": 0.044795403499482266,
+          "max": 1.5475080716343674
+        },
+        "secondary_cross_loading_penalty": {
+          "mean": 0.817350088971295,
+          "min": 0.10657274910857872,
+          "max": 1.7246560736895566
+        },
+        "fx_to_ex_share": {
+          "mean": 0.4539593323023757,
+          "min": 0.003040886021522444,
+          "max": 0.9458390374241568
+        },
+        "demand_to_y_share": {
+          "mean": 0.1695845015769001,
+          "min": 0.00269722708548893,
+          "max": 0.9014428422290868
+        },
+        "fx_to_y_share": {
+          "mean": 0.22007875679028094,
+          "min": 0.0017137802110774802,
+          "max": 0.8353273667637557
+        },
+        "demand_to_ex_share": {
+          "mean": 0.3390273203591483,
+          "min": 0.01054077406819483,
+          "max": 0.8741046839719685
+        },
+        "fx_demand_separation_gap": {
+          "mean": 0.06443775672984652,
+          "min": -1.2939723304979327,
+          "max": 1.5847356044137002
+        }
+      },
+      "rotation_selection_rule": "Best admissible-and-stable candidate by FEVD own-share rewards minus cross-loading penalties.",
+      "rotation_selection_tie_break_rule": "Higher selection score wins; exact ties break by smaller admissible search_rank and then earlier attempt_index.",
+      "artifact_path": "post_break_candidate_irfs/d_9.npz"
+    },
+    {
+      "surface_id": "post_break_candidate",
+      "transition_window": 12,
+      "reduced_form_draw_count": 2000,
+      "sign_accepted_draw_count": 1999,
+      "sign_acceptance_rate": 0.9995,
+      "stability_pass_draw_count": 974,
+      "stability_pass_rate": 0.487,
+      "conditional_stability_pass_rate_given_sign_acceptance": 0.48724362181090547,
+      "fully_accepted_structural_draw_count": 974,
+      "sign_rejected_draw_count": 1,
+      "stability_rejected_draw_count": 1025,
+      "zero_acceptance_flag": false,
+      "adequacy_status": "OK",
+      "adequacy_threshold_rule": "effective_rows_after_lags < regressors_per_equation",
+      "excluded_from_ranking": false,
+      "rotation_search_summary": {
+        "mean_attempts_used": 479.6245,
+        "admissible_candidate_total": 15796,
+        "stable_candidate_total": 7431,
+        "mean_admissible_candidates_per_draw": 7.898,
+        "mean_admissible_candidates_per_sign_accepted_draw": 7.901950975487744,
+        "mean_stable_candidates_per_sign_accepted_draw": 3.71735867933967,
+        "refinement_attempted_draw_count": 167,
+        "selected_from_refinement_draw_count": 15
+      },
+      "selected_candidate_quality_summary": {
+        "selection_score": {
+          "mean": 0.35311571268210235,
+          "min": -0.7938999285946626,
+          "max": 2.37194516439167
+        },
+        "own_target_share_sum": {
+          "mean": 1.1239531475953202,
+          "min": 0.21382473082379397,
+          "max": 2.6630010787693026
+        },
+        "primary_cross_loading_penalty": {
+          "mean": 0.5696379564064593,
+          "min": 0.019436183615286047,
+          "max": 1.5857739471356707
+        },
+        "secondary_cross_loading_penalty": {
+          "mean": 0.8047979140270342,
+          "min": 0.07923681042865889,
+          "max": 1.8213883485695945
+        },
+        "fx_to_ex_share": {
+          "mean": 0.4575418341757255,
+          "min": 0.003762063184293406,
+          "max": 0.9798046900523592
+        },
+        "demand_to_y_share": {
+          "mean": 0.16802229539078095,
+          "min": 0.0015292723158240192,
+          "max": 0.8562689521513007
+        },
+        "fx_to_y_share": {
+          "mean": 0.23698868944663232,
+          "min": 0.00569221354794911,
+          "max": 0.8315688672186532
+        },
+        "demand_to_ex_share": {
+          "mean": 0.332649266959827,
+          "min": 0.002431709172508588,
+          "max": 0.8957479270792289
+        },
+        "fx_demand_separation_gap": {
+          "mean": 0.05592617316004709,
+          "min": -1.4410733860559009,
+          "max": 1.7790825361751337
+        }
+      },
+      "rotation_selection_rule": "Best admissible-and-stable candidate by FEVD own-share rewards minus cross-loading penalties.",
+      "rotation_selection_tie_break_rule": "Higher selection score wins; exact ties break by smaller admissible search_rank and then earlier attempt_index.",
+      "artifact_path": "post_break_candidate_irfs/d_12.npz"
+    }
+  ]
+}

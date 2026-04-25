@@ -1,0 +1,38 @@
+{
+  "source_workbook": "D:\\PythonProjects\\AI_BVAR\\Data\\all_data.xlsx",
+  "source_sheet": "alldata",
+  "source_sha256": "e635dd5e9a75f36d90c82d1991586d551e320c6dce396d74c52f6d8c76bf507a",
+  "source_row_count": 468,
+  "source_column_count": 20,
+  "canonical_row_count": 468,
+  "canonical_columns": [
+    "date",
+    "cpi_raw",
+    "ruonia_raw",
+    "activity_raw",
+    "neer_raw",
+    "rubusd_raw",
+    "rubcny_raw"
+  ],
+  "source_fx_columns": {
+    "baseline": "NEER_BIS_2000",
+    "usdrub": "RUBUSD",
+    "cnyrub": "RUBCNY"
+  },
+  "missing_optional_fx_columns": [],
+  "supplementary_brent_columns": [
+    "date",
+    "brent_raw"
+  ],
+  "source_brent_column": "Brent",
+  "supplementary_brent_row_count": 468,
+  "parsed_date_count": 468,
+  "exchange_rate_variant": "baseline",
+  "selected_exchange_rate_source_column": "NEER_BIS_2000",
+  "selected_exchange_rate_formula": "-100 * Delta log(NEER_BIS_2000)",
+  "selected_exchange_rate_positive_direction": "Positive ex means RUB depreciation; NEER appreciation is inverted by construction.",
+  "effective_panel_rows": 131,
+  "effective_panel_start": "2015-02-28T00:00:00",
+  "effective_panel_end": "2025-12-31T00:00:00",
+  "warnings": []
+}

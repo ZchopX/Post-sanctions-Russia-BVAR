@@ -1,0 +1,58 @@
+{
+  "run_id": "2000-neer",
+  "source_plot_function": "src/aibvar/reporting/figures.py::write_persistence_comparison_figure",
+  "analysis_selected_transition_window": 2,
+  "analysis_post_break_start": "2022-05-31",
+  "configured_bootstrap_replications": 2000,
+  "summary_records": [
+    {
+      "regime": "pre_break",
+      "metric_type": "ar1_coefficient",
+      "point_estimate": 0.5772039096334647,
+      "interval_lower": 0.5031393402434281,
+      "interval_upper": 0.6493312614094281,
+      "valid_draws_share": 1.0
+    },
+    {
+      "regime": "pre_break",
+      "metric_type": "sum_ar_coefficients",
+      "point_estimate": 0.577094200886805,
+      "interval_lower": 0.5031393402434281,
+      "interval_upper": 0.6495122221353334,
+      "valid_draws_share": 1.0
+    },
+    {
+      "regime": "pre_break",
+      "metric_type": "half_life",
+      "point_estimate": 1.2612773887915307,
+      "interval_lower": 1.0091122340927694,
+      "interval_upper": 1.6052049707117173,
+      "valid_draws_share": 1.0
+    },
+    {
+      "regime": "post_break_selected",
+      "metric_type": "ar1_coefficient",
+      "point_estimate": 0.724918641671283,
+      "interval_lower": 0.5930770760275239,
+      "interval_upper": 0.8243527508561926,
+      "valid_draws_share": 1.0
+    },
+    {
+      "regime": "post_break_selected",
+      "metric_type": "sum_ar_coefficients",
+      "point_estimate": 0.7210237300046849,
+      "interval_lower": 0.5796508395921661,
+      "interval_upper": 0.8240711265200971,
+      "valid_draws_share": 1.0
+    },
+    {
+      "regime": "post_break_selected",
+      "metric_type": "half_life",
+      "point_estimate": 2.1546662314498652,
+      "interval_lower": 1.3267729201804925,
+      "interval_upper": 3.5885227746666173,
+      "valid_draws_share": 1.0
+    }
+  ],
+  "figure_path": "artifacts/runs/2000-neer/reports/figures/persistence_comparison_d2.png"
+}

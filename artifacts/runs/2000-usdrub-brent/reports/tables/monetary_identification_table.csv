@@ -1,0 +1,9 @@
+table_section,label,owner_draw_count,owner_draw_share,mean_share,median_share,min_share,max_share,pass_draw_count,pass_draw_share
+i_owner_distribution,supply,66.0,0.07333333333333333,,,,,,
+i_owner_distribution,monetary,13.0,0.014444444444444444,,,,,,
+i_owner_distribution,demand,155.0,0.17222222222222222,,,,,,
+i_owner_distribution,fx,666.0,0.74,,,,,,
+monetary_target,monetary_to_i,,,0.09520043535117984,0.05937028446246158,0.0031925322926586704,0.6464561960319012,72.0,0.08
+monetary_cross_loading,pi,,,0.15849413754839398,0.1167521683075527,0.0011297981050171883,0.8083463106707509,,
+monetary_cross_loading,y,,,0.13183588917627856,0.06472232012887114,0.0006753323830576181,0.7910904005840007,,
+monetary_cross_loading,ex,,,0.19029664199028493,0.09280665775582915,0.0002514814467991168,0.9325112492343822,,

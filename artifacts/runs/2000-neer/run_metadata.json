@@ -1,0 +1,32 @@
+{
+  "run_id": "2000-neer",
+  "dry_run": false,
+  "phase": "phase10_final_reporting_package",
+  "created_at_utc": "2026-04-22T05:07:40.551038+00:00",
+  "project_root": "D:\\PythonProjects\\AI_BVAR",
+  "artifacts_root": "D:\\PythonProjects\\AI_BVAR\\artifacts",
+  "run_dir": "D:\\PythonProjects\\AI_BVAR\\artifacts\\runs\\2000-neer",
+  "artifact_subdirectories": [
+    "data",
+    "erpt",
+    "irf",
+    "models",
+    "persistence",
+    "reports"
+  ],
+  "seed": 20260308,
+  "break_date": "2022-03",
+  "transition_window_candidates": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    9,
+    12
+  ],
+  "exchange_rate_variant": "baseline",
+  "exchange_rate_source_column": "NEER_BIS_2000",
+  "exchange_rate_formula": "-100 * Delta log(NEER_BIS_2000)",
+  "exchange_rate_positive_direction": "Positive ex means RUB depreciation; NEER appreciation is inverted by construction."
+}

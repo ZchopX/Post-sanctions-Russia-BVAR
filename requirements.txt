@@ -1,0 +1,30 @@
+# Pip fallback dependency set for AI_BVAR.
+# Canonical source remains environment.yml (Conda-first workflow).
+# Sync rule: update this file whenever Python dependencies change in environment.yml.
+#
+# Conda-only R packages are intentionally excluded here:
+# - r-base
+# - r-seasonal
+# - r-x13binary
+# If using pip fallback with rpy2, ensure system R is already installed.
+# TRAMO-SEATS primary backend (RJDemetra) may require additional R-side installation/configuration.
+# The conda-managed `r-seasonal` + `r-x13binary` path is the X-13 fallback backend.
+
+numpy>=1.26,<3.0
+pandas>=2.2,<3.0
+scipy>=1.12,<2.0
+statsmodels>=0.14,<0.15
+pyyaml>=6.0,<7.0
+openpyxl>=3.1,<4.0
+xlrd>=2.0,<3.0
+jupyterlab>=4.0,<5.0
+ipykernel>=6.0,<7.0
+nbclient>=0.10,<1.0
+nbformat>=5.10,<6.0
+matplotlib>=3.8,<4.0
+seaborn>=0.13,<0.14
+pytest>=8.0,<9.0
+tqdm>=4.66,<5.0
+cmdstanpy>=1.2,<2.0
+arviz>=0.18,<1.0
+rpy2>=3.5,<4.0

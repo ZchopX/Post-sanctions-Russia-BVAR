@@ -1,0 +1,35 @@
+# Sync rule: keep Python package entries mirrored in `requirements.txt`.
+# Exception: Conda-only packages (for example `r-base`, `r-seasonal`, `r-x13binary`)
+# stay only in this file.
+# Seasonality backend policy:
+# - TRAMO-SEATS primary via RJDemetra (installed/configured separately when required).
+# - `r-seasonal` + `r-x13binary` below provide the X-13 fallback path.
+name: ru_bvar
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pip
+  - numpy>=1.26,<3.0
+  - pandas>=2.2,<3.0
+  - scipy>=1.12,<2.0
+  - statsmodels>=0.14,<0.15
+  - pyyaml>=6.0,<7.0
+  - openpyxl>=3.1,<4.0
+  - xlrd>=2.0,<3.0
+  - jupyterlab>=4.0,<5.0
+  - ipykernel>=6.0,<7.0
+  - nbclient>=0.10,<1.0
+  - nbformat>=5.10,<6.0
+  - matplotlib>=3.8,<4.0
+  - seaborn>=0.13,<0.14
+  - pytest>=8.0,<9.0
+  - tqdm>=4.66,<5.0
+  - cmdstanpy>=1.2,<2.0
+  - arviz>=0.18,<1.0
+  # Pin the R stack to a single R 4.4 ABI for reliable win-64 Conda solves.
+  - r-base=4.4.*
+  - r-seasonal=1.10.0
+  - r-x13binary=1.1.61.2
+  - rpy2=3.6.4

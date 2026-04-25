@@ -1,0 +1,1444 @@
+{
+  "phase": "phase10_final_reporting_package",
+  "run_id": "2000-neer",
+  "exchange_rate_variant": "baseline",
+  "exchange_rate_source_column": "NEER_BIS_2000",
+  "exchange_rate_formula": "-100 * Delta log(NEER_BIS_2000)",
+  "exchange_rate_positive_direction": "Positive ex means RUB depreciation; NEER appreciation is inverted by construction.",
+  "phase10_status": "COMPLETED",
+  "failure_reason": null,
+  "input_artifacts": {
+    "run_metadata.json": {
+      "required": true,
+      "relative_path": "run_metadata.json",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "data/transformed_panel.csv": {
+      "required": true,
+      "relative_path": "data/transformed_panel.csv",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "models/prior_calibration.json": {
+      "required": true,
+      "relative_path": "models/prior_calibration.json",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "models/sample_diagnostics.json": {
+      "required": true,
+      "relative_path": "models/sample_diagnostics.json",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "models/transition_window_selection.json": {
+      "required": true,
+      "relative_path": "models/transition_window_selection.json",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "irf/irf_diagnostics.json": {
+      "required": true,
+      "relative_path": "irf/irf_diagnostics.json",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "irf/pre_break_structural_irfs.npz": {
+      "required": true,
+      "relative_path": "irf/pre_break_structural_irfs.npz",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "irf/post_break_candidate_irfs/d_1.npz": {
+      "required": true,
+      "relative_path": "irf/post_break_candidate_irfs/d_1.npz",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "erpt/erpt_results.json": {
+      "required": true,
+      "relative_path": "erpt/erpt_results.json",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "erpt/erpt_summary_tables.csv": {
+      "required": true,
+      "relative_path": "erpt/erpt_summary_tables.csv",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "erpt/erpt_warning_log.csv": {
+      "required": true,
+      "relative_path": "erpt/erpt_warning_log.csv",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "erpt/erpt_draws.npz": {
+      "required": true,
+      "relative_path": "erpt/erpt_draws.npz",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "persistence/persistence_results.json": {
+      "required": true,
+      "relative_path": "persistence/persistence_results.json",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "persistence/persistence_summary_tables.csv": {
+      "required": true,
+      "relative_path": "persistence/persistence_summary_tables.csv",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "persistence/persistence_warning_log.csv": {
+      "required": true,
+      "relative_path": "persistence/persistence_warning_log.csv",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "persistence/lp_validation.json": {
+      "required": true,
+      "relative_path": "persistence/lp_validation.json",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "persistence/persistence_draws.npz": {
+      "required": true,
+      "relative_path": "persistence/persistence_draws.npz",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "reports/robustness_matrix.json": {
+      "required": true,
+      "relative_path": "reports/robustness_matrix.json",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "reports/phase9_extension/phase9_extension_results.json": {
+      "required": false,
+      "relative_path": "reports/phase9_extension/phase9_extension_results.json",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "reports/phase9_extension/rolling_persistence_series.csv": {
+      "required": false,
+      "relative_path": "reports/phase9_extension/rolling_persistence_series.csv",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "reports/phase9_extension/anchor_window_erpt_summary_tables.csv": {
+      "required": false,
+      "relative_path": "reports/phase9_extension/anchor_window_erpt_summary_tables.csv",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "reports/phase9_extension/anchor_window_erpt_warning_log.csv": {
+      "required": false,
+      "relative_path": "reports/phase9_extension/anchor_window_erpt_warning_log.csv",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "reports/phase9_extension/anchor_window_erpt_draws.npz": {
+      "required": false,
+      "relative_path": "reports/phase9_extension/anchor_window_erpt_draws.npz",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    },
+    "reports/phase9_extension/phase9_extension_summary.md": {
+      "required": false,
+      "relative_path": "reports/phase9_extension/phase9_extension_summary.md",
+      "present": true,
+      "validation_status": "validated",
+      "error": null
+    }
+  },
+  "upstream_statuses": {
+    "phase6_status": "COMPLETED",
+    "phase7_status": "COMPLETED",
+    "phase8_status": "FAILED_REQUIRED_BRANCHES",
+    "phase9_status": "COMPLETED_PARTIAL_OUTPUTS"
+  },
+  "output_artifacts": {
+    "final_reporting_results": "reports/final_reporting_results.json",
+    "monetary_identification_diagnosis": "reports/monetary_identification_diagnosis.json",
+    "erpt_table": "reports/tables/erpt_table.csv",
+    "persistence_table": "reports/tables/persistence_table.csv",
+    "extension_table": "reports/tables/extension_table.csv",
+    "extension_summary_table": "reports/tables/extension_summary_table.csv",
+    "robustness_table": "reports/tables/robustness_table.csv",
+    "irf_diagnostics_table": "reports/tables/irf_diagnostics_table.csv",
+    "monetary_identification_table": "reports/tables/monetary_identification_table.csv",
+    "irf_profiles": "reports/figures/irf_profiles.png",
+    "erpt_horizon_profiles": "reports/figures/erpt_horizon_profiles.png",
+    "persistence_comparison": "reports/figures/persistence_comparison.png",
+    "extension_comparison": "reports/figures/extension_comparison.png",
+    "irf_supply_profiles": "reports/figures/irf_supply_profiles.png",
+    "irf_monetary_profiles": "reports/figures/irf_monetary_profiles.png",
+    "irf_demand_profiles": "reports/figures/irf_demand_profiles.png",
+    "irf_fx_profiles": "reports/figures/irf_fx_profiles.png",
+    "final_report": "reports/final_report.md",
+    "final_appendix": "reports/final_appendix.md"
+  },
+  "generated_tables": {
+    "erpt_table": {
+      "generated": true,
+      "relative_path": "reports/tables/erpt_table.csv"
+    },
+    "persistence_table": {
+      "generated": true,
+      "relative_path": "reports/tables/persistence_table.csv"
+    },
+    "extension_table": {
+      "generated": true,
+      "relative_path": "reports/tables/extension_table.csv"
+    },
+    "extension_summary_table": {
+      "generated": true,
+      "relative_path": "reports/tables/extension_summary_table.csv"
+    },
+    "robustness_table": {
+      "generated": true,
+      "relative_path": "reports/tables/robustness_table.csv"
+    },
+    "irf_diagnostics_table": {
+      "generated": true,
+      "relative_path": "reports/tables/irf_diagnostics_table.csv"
+    },
+    "monetary_identification_table": {
+      "generated": true,
+      "relative_path": "reports/tables/monetary_identification_table.csv"
+    }
+  },
+  "generated_figures": {
+    "irf_profiles": {
+      "generated": true,
+      "relative_path": "reports/figures/irf_profiles.png"
+    },
+    "erpt_horizon_profiles": {
+      "generated": true,
+      "relative_path": "reports/figures/erpt_horizon_profiles.png"
+    },
+    "persistence_comparison": {
+      "generated": true,
+      "relative_path": "reports/figures/persistence_comparison.png"
+    },
+    "extension_comparison": {
+      "generated": true,
+      "relative_path": "reports/figures/extension_comparison.png"
+    },
+    "irf_supply_profiles": {
+      "generated": true,
+      "relative_path": "reports/figures/irf_supply_profiles.png"
+    },
+    "irf_monetary_profiles": {
+      "generated": true,
+      "relative_path": "reports/figures/irf_monetary_profiles.png"
+    },
+    "irf_demand_profiles": {
+      "generated": true,
+      "relative_path": "reports/figures/irf_demand_profiles.png"
+    },
+    "irf_fx_profiles": {
+      "generated": true,
+      "relative_path": "reports/figures/irf_fx_profiles.png"
+    }
+  },
+  "warning_blocks": {
+    "baseline_erpt": {
+      "title": "ERPT Warnings",
+      "warning_rows": [
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "pre_break",
+          "horizon": 3,
+          "affected_draws": 197,
+          "total_draws": 1965,
+          "affected_share": 0.10025445292620865,
+          "threshold_value": 0.972888768295441,
+          "valid_draws": 1768,
+          "valid_draws_share": 0.8997455470737914,
+          "abs_cum_ex_summary": "{\"count\": 1965, \"min\": 0.0023623023559269096, \"p10\": 0.972888768295441, \"median\": 2.9468923046927524, \"p90\": 4.191625781897802, \"max\": 6.487666307606726}",
+          "timestamp": "2026-04-20T02:05:26.289981+00:00"
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "pre_break",
+          "horizon": 6,
+          "affected_draws": 197,
+          "total_draws": 1965,
+          "affected_share": 0.10025445292620865,
+          "threshold_value": 0.860254132236341,
+          "valid_draws": 1768,
+          "valid_draws_share": 0.8997455470737914,
+          "abs_cum_ex_summary": "{\"count\": 1965, \"min\": 0.0006885431042607075, \"p10\": 0.860254132236341, \"median\": 2.7653024867642464, \"p90\": 4.037230290459418, \"max\": 6.893606668225332}",
+          "timestamp": "2026-04-20T02:05:26.289981+00:00"
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "pre_break",
+          "horizon": 12,
+          "affected_draws": 197,
+          "total_draws": 1965,
+          "affected_share": 0.10025445292620865,
+          "threshold_value": 0.8965476945023672,
+          "valid_draws": 1768,
+          "valid_draws_share": 0.8997455470737914,
+          "abs_cum_ex_summary": "{\"count\": 1965, \"min\": 0.012459466571154498, \"p10\": 0.8965476945023672, \"median\": 2.750010774830787, \"p90\": 4.072266610600473, \"max\": 7.051554679011261}",
+          "timestamp": "2026-04-20T02:05:26.289981+00:00"
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "pre_break",
+          "horizon": 24,
+          "affected_draws": 197,
+          "total_draws": 1965,
+          "affected_share": 0.10025445292620865,
+          "threshold_value": 0.9389291981663493,
+          "valid_draws": 1768,
+          "valid_draws_share": 0.8997455470737914,
+          "abs_cum_ex_summary": "{\"count\": 1965, \"min\": 0.00350600241127658, \"p10\": 0.9389291981663493, \"median\": 2.785953612381656, \"p90\": 4.175157308021714, \"max\": 7.572530897954561}",
+          "timestamp": "2026-04-20T02:05:26.289981+00:00"
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "pre_break",
+          "horizon": 48,
+          "affected_draws": 197,
+          "total_draws": 1965,
+          "affected_share": 0.10025445292620865,
+          "threshold_value": 0.9227423998349514,
+          "valid_draws": 1768,
+          "valid_draws_share": 0.8997455470737914,
+          "abs_cum_ex_summary": "{\"count\": 1965, \"min\": 0.001456417511841941, \"p10\": 0.9227423998349514, \"median\": 2.8053169074695767, \"p90\": 4.318191771936943, \"max\": 8.514445519916785}",
+          "timestamp": "2026-04-20T02:05:26.289981+00:00"
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "pre_break",
+          "horizon": 3,
+          "affected_draws": 197,
+          "total_draws": 1965,
+          "affected_share": 0.10025445292620865,
+          "threshold_value": 0.972888768295441,
+          "valid_draws": 1768,
+          "valid_draws_share": 0.8997455470737914,
+          "abs_cum_ex_summary": "{\"count\": 1965, \"min\": 0.0023623023559269096, \"p10\": 0.972888768295441, \"median\": 2.9468923046927524, \"p90\": 4.191625781897802, \"max\": 6.487666307606726}",
+          "timestamp": "2026-04-20T02:05:26.289981+00:00"
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "pre_break",
+          "horizon": 6,
+          "affected_draws": 197,
+          "total_draws": 1965,
+          "affected_share": 0.10025445292620865,
+          "threshold_value": 0.860254132236341,
+          "valid_draws": 1768,
+          "valid_draws_share": 0.8997455470737914,
+          "abs_cum_ex_summary": "{\"count\": 1965, \"min\": 0.0006885431042607075, \"p10\": 0.860254132236341, \"median\": 2.7653024867642464, \"p90\": 4.037230290459418, \"max\": 6.893606668225332}",
+          "timestamp": "2026-04-20T02:05:26.289981+00:00"
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "pre_break",
+          "horizon": 12,
+          "affected_draws": 197,
+          "total_draws": 1965,
+          "affected_share": 0.10025445292620865,
+          "threshold_value": 0.8965476945023672,
+          "valid_draws": 1768,
+          "valid_draws_share": 0.8997455470737914,
+          "abs_cum_ex_summary": "{\"count\": 1965, \"min\": 0.012459466571154498, \"p10\": 0.8965476945023672, \"median\": 2.750010774830787, \"p90\": 4.072266610600473, \"max\": 7.051554679011261}",
+          "timestamp": "2026-04-20T02:05:26.289981+00:00"
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "pre_break",
+          "horizon": 24,
+          "affected_draws": 197,
+          "total_draws": 1965,
+          "affected_share": 0.10025445292620865,
+          "threshold_value": 0.9389291981663493,
+          "valid_draws": 1768,
+          "valid_draws_share": 0.8997455470737914,
+          "abs_cum_ex_summary": "{\"count\": 1965, \"min\": 0.00350600241127658, \"p10\": 0.9389291981663493, \"median\": 2.785953612381656, \"p90\": 4.175157308021714, \"max\": 7.572530897954561}",
+          "timestamp": "2026-04-20T02:05:26.289981+00:00"
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "pre_break",
+          "horizon": 48,
+          "affected_draws": 197,
+          "total_draws": 1965,
+          "affected_share": 0.10025445292620865,
+          "threshold_value": 0.9227423998349514,
+          "valid_draws": 1768,
+          "valid_draws_share": 0.8997455470737914,
+          "abs_cum_ex_summary": "{\"count\": 1965, \"min\": 0.001456417511841941, \"p10\": 0.9227423998349514, \"median\": 2.8053169074695767, \"p90\": 4.318191771936943, \"max\": 8.514445519916785}",
+          "timestamp": "2026-04-20T02:05:26.289981+00:00"
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "post_break_selected",
+          "horizon": 3,
+          "affected_draws": 89,
+          "total_draws": 886,
+          "affected_share": 0.10045146726862303,
+          "threshold_value": 1.5784618246689868,
+          "valid_draws": 797,
+          "valid_draws_share": 0.899548532731377,
+          "abs_cum_ex_summary": "{\"count\": 886, \"min\": 0.0033445546196338716, \"p10\": 1.5784618246689868, \"median\": 3.607157804368851, \"p90\": 4.7938156348994365, \"max\": 6.443533629141256}",
+          "timestamp": "2026-04-20T02:05:26.289981+00:00"
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "post_break_selected",
+          "horizon": 6,
+          "affected_draws": 89,
+          "total_draws": 886,
+          "affected_share": 0.10045146726862303,
+          "threshold_value": 1.0117015354640262,
+          "valid_draws": 797,
+          "valid_draws_share": 0.899548532731377,
+          "abs_cum_ex_summary": "{\"count\": 886, \"min\": 0.004832360697063498, \"p10\": 1.0117015354640262, \"median\": 3.0974111679366834, \"p90\": 4.35745025735285, \"max\": 5.922749066896553}",
+          "timestamp": "2026-04-20T02:05:26.289981+00:00"
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "post_break_selected",
+          "horizon": 12,
+          "affected_draws": 89,
+          "total_draws": 886,
+          "affected_share": 0.10045146726862303,
+          "threshold_value": 0.6783664521099398,
+          "valid_draws": 797,
+          "valid_draws_share": 0.899548532731377,
+          "abs_cum_ex_summary": "{\"count\": 886, \"min\": 0.004577176667970251, \"p10\": 0.6783664521099398, \"median\": 2.5850963277075065, \"p90\": 3.9458214829189266, \"max\": 5.782277614099153}",
+          "timestamp": "2026-04-20T02:05:26.289981+00:00"
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "post_break_selected",
+          "horizon": 24,
+          "affected_draws": 89,
+          "total_draws": 886,
+          "affected_share": 0.10045146726862303,
+          "threshold_value": 0.5156042945761801,
+          "valid_draws": 797,
+          "valid_draws_share": 0.899548532731377,
+          "abs_cum_ex_summary": "{\"count\": 886, \"min\": 0.0026680969934102655, \"p10\": 0.5156042945761801, \"median\": 2.1372765991909173, \"p90\": 3.777577485000969, \"max\": 6.496513945606532}",
+          "timestamp": "2026-04-20T02:05:26.289981+00:00"
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "post_break_selected",
+          "horizon": 48,
+          "affected_draws": 89,
+          "total_draws": 886,
+          "affected_share": 0.10045146726862303,
+          "threshold_value": 0.43805850042372774,
+          "valid_draws": 797,
+          "valid_draws_share": 0.899548532731377,
+          "abs_cum_ex_summary": "{\"count\": 886, \"min\": 0.005313599610893154, \"p10\": 0.43805850042372774, \"median\": 1.9261073483083413, \"p90\": 3.764295979196446, \"max\": 7.349268440050085}",
+          "timestamp": "2026-04-20T02:05:26.289981+00:00"
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "post_break_selected",
+          "horizon": 3,
+          "affected_draws": 89,
+          "total_draws": 886,
+          "affected_share": 0.10045146726862303,
+          "threshold_value": 1.5784618246689868,
+          "valid_draws": 797,
+          "valid_draws_share": 0.899548532731377,
+          "abs_cum_ex_summary": "{\"count\": 886, \"min\": 0.0033445546196338716, \"p10\": 1.5784618246689868, \"median\": 3.607157804368851, \"p90\": 4.7938156348994365, \"max\": 6.443533629141256}",
+          "timestamp": "2026-04-20T02:05:26.289981+00:00"
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "post_break_selected",
+          "horizon": 6,
+          "affected_draws": 89,
+          "total_draws": 886,
+          "affected_share": 0.10045146726862303,
+          "threshold_value": 1.0117015354640262,
+          "valid_draws": 797,
+          "valid_draws_share": 0.899548532731377,
+          "abs_cum_ex_summary": "{\"count\": 886, \"min\": 0.004832360697063498, \"p10\": 1.0117015354640262, \"median\": 3.0974111679366834, \"p90\": 4.35745025735285, \"max\": 5.922749066896553}",
+          "timestamp": "2026-04-20T02:05:26.289981+00:00"
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "post_break_selected",
+          "horizon": 12,
+          "affected_draws": 89,
+          "total_draws": 886,
+          "affected_share": 0.10045146726862303,
+          "threshold_value": 0.6783664521099398,
+          "valid_draws": 797,
+          "valid_draws_share": 0.899548532731377,
+          "abs_cum_ex_summary": "{\"count\": 886, \"min\": 0.004577176667970251, \"p10\": 0.6783664521099398, \"median\": 2.5850963277075065, \"p90\": 3.9458214829189266, \"max\": 5.782277614099153}",
+          "timestamp": "2026-04-20T02:05:26.289981+00:00"
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "post_break_selected",
+          "horizon": 24,
+          "affected_draws": 89,
+          "total_draws": 886,
+          "affected_share": 0.10045146726862303,
+          "threshold_value": 0.5156042945761801,
+          "valid_draws": 797,
+          "valid_draws_share": 0.899548532731377,
+          "abs_cum_ex_summary": "{\"count\": 886, \"min\": 0.0026680969934102655, \"p10\": 0.5156042945761801, \"median\": 2.1372765991909173, \"p90\": 3.777577485000969, \"max\": 6.496513945606532}",
+          "timestamp": "2026-04-20T02:05:26.289981+00:00"
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "post_break_selected",
+          "horizon": 48,
+          "affected_draws": 89,
+          "total_draws": 886,
+          "affected_share": 0.10045146726862303,
+          "threshold_value": 0.43805850042372774,
+          "valid_draws": 797,
+          "valid_draws_share": 0.899548532731377,
+          "abs_cum_ex_summary": "{\"count\": 886, \"min\": 0.005313599610893154, \"p10\": 0.43805850042372774, \"median\": 1.9261073483083413, \"p90\": 3.764295979196446, \"max\": 7.349268440050085}",
+          "timestamp": "2026-04-20T02:05:26.289981+00:00"
+        }
+      ],
+      "warning_count": 20,
+      "caveats": []
+    },
+    "baseline_persistence": {
+      "title": "Persistence Warnings",
+      "warning_rows": [
+        {
+          "warning_code": "WARN_PERSISTENCE_LP_UNRESOLVED",
+          "regime": null,
+          "metric_type": null,
+          "affected_draws": null,
+          "total_draws": null,
+          "affected_share": null,
+          "valid_draws": null,
+          "valid_draws_share": null,
+          "detail": "LP validation remains unresolved because the current repo does not yet provide a locked persistence target, a persisted structural shock series, and a sign-restriction draw-collapse rule.",
+          "timestamp": "2026-04-20T02:05:26.387411+00:00"
+        }
+      ],
+      "warning_count": 1,
+      "caveats": [
+        "LP validation remains unresolved and is reported as a methodology warning rather than hidden."
+      ]
+    },
+    "extension": {
+      "title": "Phase 9 Extension Caveats",
+      "warning_rows": [
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "anchor_2021_12",
+          "horizon": 3,
+          "affected_draws": 182,
+          "total_draws": 1817,
+          "affected_share": 0.10016510731975785,
+          "threshold_value": 0.5197127838178472,
+          "valid_draws": 1635,
+          "valid_draws_share": 0.8998348926802422,
+          "abs_cum_ex_summary": "{\"count\": 1817, \"min\": 0.002480420781930781, \"p10\": 0.5197127838178472, \"median\": 1.6273075353772608, \"p90\": 2.4831255067661506, \"max\": 4.188725969367152}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2021_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2021-12-31",
+          "window_start_date": "2017-01-31",
+          "window_end_date": "2021-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "anchor_2021_12",
+          "horizon": 6,
+          "affected_draws": 182,
+          "total_draws": 1817,
+          "affected_share": 0.10016510731975785,
+          "threshold_value": 0.4733842407818902,
+          "valid_draws": 1635,
+          "valid_draws_share": 0.8998348926802422,
+          "abs_cum_ex_summary": "{\"count\": 1817, \"min\": 0.005972866470845002, \"p10\": 0.4733842407818902, \"median\": 1.5983890342128166, \"p90\": 2.4762235650417868, \"max\": 4.231035719377682}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2021_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2021-12-31",
+          "window_start_date": "2017-01-31",
+          "window_end_date": "2021-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "anchor_2021_12",
+          "horizon": 12,
+          "affected_draws": 182,
+          "total_draws": 1817,
+          "affected_share": 0.10016510731975785,
+          "threshold_value": 0.45519708543792603,
+          "valid_draws": 1635,
+          "valid_draws_share": 0.8998348926802422,
+          "abs_cum_ex_summary": "{\"count\": 1817, \"min\": 0.0015965367793912763, \"p10\": 0.45519708543792603, \"median\": 1.578044183235015, \"p90\": 2.510337755234157, \"max\": 4.615430647511866}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2021_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2021-12-31",
+          "window_start_date": "2017-01-31",
+          "window_end_date": "2021-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "anchor_2021_12",
+          "horizon": 24,
+          "affected_draws": 182,
+          "total_draws": 1817,
+          "affected_share": 0.10016510731975785,
+          "threshold_value": 0.41505688182019906,
+          "valid_draws": 1635,
+          "valid_draws_share": 0.8998348926802422,
+          "abs_cum_ex_summary": "{\"count\": 1817, \"min\": 0.0009046544434330589, \"p10\": 0.41505688182019906, \"median\": 1.5957375393971, \"p90\": 2.568832015062675, \"max\": 4.711910167601301}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2021_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2021-12-31",
+          "window_start_date": "2017-01-31",
+          "window_end_date": "2021-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "secondary",
+          "is_primary_horizon": false
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "anchor_2021_12",
+          "horizon": 3,
+          "affected_draws": 182,
+          "total_draws": 1817,
+          "affected_share": 0.10016510731975785,
+          "threshold_value": 0.5197127838178472,
+          "valid_draws": 1635,
+          "valid_draws_share": 0.8998348926802422,
+          "abs_cum_ex_summary": "{\"count\": 1817, \"min\": 0.002480420781930781, \"p10\": 0.5197127838178472, \"median\": 1.6273075353772608, \"p90\": 2.4831255067661506, \"max\": 4.188725969367152}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2021_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2021-12-31",
+          "window_start_date": "2017-01-31",
+          "window_end_date": "2021-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "anchor_2021_12",
+          "horizon": 6,
+          "affected_draws": 182,
+          "total_draws": 1817,
+          "affected_share": 0.10016510731975785,
+          "threshold_value": 0.4733842407818902,
+          "valid_draws": 1635,
+          "valid_draws_share": 0.8998348926802422,
+          "abs_cum_ex_summary": "{\"count\": 1817, \"min\": 0.005972866470845002, \"p10\": 0.4733842407818902, \"median\": 1.5983890342128166, \"p90\": 2.4762235650417868, \"max\": 4.231035719377682}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2021_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2021-12-31",
+          "window_start_date": "2017-01-31",
+          "window_end_date": "2021-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "anchor_2021_12",
+          "horizon": 12,
+          "affected_draws": 182,
+          "total_draws": 1817,
+          "affected_share": 0.10016510731975785,
+          "threshold_value": 0.45519708543792603,
+          "valid_draws": 1635,
+          "valid_draws_share": 0.8998348926802422,
+          "abs_cum_ex_summary": "{\"count\": 1817, \"min\": 0.0015965367793912763, \"p10\": 0.45519708543792603, \"median\": 1.578044183235015, \"p90\": 2.510337755234157, \"max\": 4.615430647511866}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2021_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2021-12-31",
+          "window_start_date": "2017-01-31",
+          "window_end_date": "2021-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "anchor_2021_12",
+          "horizon": 24,
+          "affected_draws": 182,
+          "total_draws": 1817,
+          "affected_share": 0.10016510731975785,
+          "threshold_value": 0.41505688182019906,
+          "valid_draws": 1635,
+          "valid_draws_share": 0.8998348926802422,
+          "abs_cum_ex_summary": "{\"count\": 1817, \"min\": 0.0009046544434330589, \"p10\": 0.41505688182019906, \"median\": 1.5957375393971, \"p90\": 2.568832015062675, \"max\": 4.711910167601301}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2021_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2021-12-31",
+          "window_start_date": "2017-01-31",
+          "window_end_date": "2021-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "secondary",
+          "is_primary_horizon": false
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "anchor_2022_12",
+          "horizon": 3,
+          "affected_draws": 193,
+          "total_draws": 1929,
+          "affected_share": 0.10005184033177812,
+          "threshold_value": 0.22317080263565314,
+          "valid_draws": 1736,
+          "valid_draws_share": 0.8999481596682218,
+          "abs_cum_ex_summary": "{\"count\": 1929, \"min\": 0.0012092504458300901, \"p10\": 0.22317080263565314, \"median\": 1.2102552460052807, \"p90\": 2.8439427541208295, \"max\": 6.342467760112491}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2022_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2022-12-31",
+          "window_start_date": "2018-01-31",
+          "window_end_date": "2022-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "anchor_2022_12",
+          "horizon": 6,
+          "affected_draws": 193,
+          "total_draws": 1929,
+          "affected_share": 0.10005184033177812,
+          "threshold_value": 0.22837708070921794,
+          "valid_draws": 1736,
+          "valid_draws_share": 0.8999481596682218,
+          "abs_cum_ex_summary": "{\"count\": 1929, \"min\": 0.0002040208775087038, \"p10\": 0.22837708070921794, \"median\": 1.254744369084552, \"p90\": 3.372988810742117, \"max\": 7.688685020894798}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2022_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2022-12-31",
+          "window_start_date": "2018-01-31",
+          "window_end_date": "2022-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "anchor_2022_12",
+          "horizon": 12,
+          "affected_draws": 193,
+          "total_draws": 1929,
+          "affected_share": 0.10005184033177812,
+          "threshold_value": 0.31775830833316804,
+          "valid_draws": 1736,
+          "valid_draws_share": 0.8999481596682218,
+          "abs_cum_ex_summary": "{\"count\": 1929, \"min\": 0.0030058148508199795, \"p10\": 0.31775830833316804, \"median\": 1.8471439070824618, \"p90\": 4.94708154683176, \"max\": 15.625644349913264}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2022_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2022-12-31",
+          "window_start_date": "2018-01-31",
+          "window_end_date": "2022-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "anchor_2022_12",
+          "horizon": 24,
+          "affected_draws": 193,
+          "total_draws": 1929,
+          "affected_share": 0.10005184033177812,
+          "threshold_value": 0.4041071377347995,
+          "valid_draws": 1736,
+          "valid_draws_share": 0.8999481596682218,
+          "abs_cum_ex_summary": "{\"count\": 1929, \"min\": 0.012009157413069009, \"p10\": 0.4041071377347995, \"median\": 2.3132639157566937, \"p90\": 6.323557972210171, \"max\": 26.184802635912927}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2022_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2022-12-31",
+          "window_start_date": "2018-01-31",
+          "window_end_date": "2022-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "secondary",
+          "is_primary_horizon": false
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "anchor_2022_12",
+          "horizon": 3,
+          "affected_draws": 193,
+          "total_draws": 1929,
+          "affected_share": 0.10005184033177812,
+          "threshold_value": 0.22317080263565314,
+          "valid_draws": 1736,
+          "valid_draws_share": 0.8999481596682218,
+          "abs_cum_ex_summary": "{\"count\": 1929, \"min\": 0.0012092504458300901, \"p10\": 0.22317080263565314, \"median\": 1.2102552460052807, \"p90\": 2.8439427541208295, \"max\": 6.342467760112491}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2022_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2022-12-31",
+          "window_start_date": "2018-01-31",
+          "window_end_date": "2022-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "anchor_2022_12",
+          "horizon": 6,
+          "affected_draws": 193,
+          "total_draws": 1929,
+          "affected_share": 0.10005184033177812,
+          "threshold_value": 0.22837708070921794,
+          "valid_draws": 1736,
+          "valid_draws_share": 0.8999481596682218,
+          "abs_cum_ex_summary": "{\"count\": 1929, \"min\": 0.0002040208775087038, \"p10\": 0.22837708070921794, \"median\": 1.254744369084552, \"p90\": 3.372988810742117, \"max\": 7.688685020894798}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2022_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2022-12-31",
+          "window_start_date": "2018-01-31",
+          "window_end_date": "2022-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "anchor_2022_12",
+          "horizon": 12,
+          "affected_draws": 193,
+          "total_draws": 1929,
+          "affected_share": 0.10005184033177812,
+          "threshold_value": 0.31775830833316804,
+          "valid_draws": 1736,
+          "valid_draws_share": 0.8999481596682218,
+          "abs_cum_ex_summary": "{\"count\": 1929, \"min\": 0.0030058148508199795, \"p10\": 0.31775830833316804, \"median\": 1.8471439070824618, \"p90\": 4.94708154683176, \"max\": 15.625644349913264}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2022_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2022-12-31",
+          "window_start_date": "2018-01-31",
+          "window_end_date": "2022-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "anchor_2022_12",
+          "horizon": 24,
+          "affected_draws": 193,
+          "total_draws": 1929,
+          "affected_share": 0.10005184033177812,
+          "threshold_value": 0.4041071377347995,
+          "valid_draws": 1736,
+          "valid_draws_share": 0.8999481596682218,
+          "abs_cum_ex_summary": "{\"count\": 1929, \"min\": 0.012009157413069009, \"p10\": 0.4041071377347995, \"median\": 2.3132639157566937, \"p90\": 6.323557972210171, \"max\": 26.184802635912927}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2022_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2022-12-31",
+          "window_start_date": "2018-01-31",
+          "window_end_date": "2022-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "secondary",
+          "is_primary_horizon": false
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "anchor_2024_12",
+          "horizon": 3,
+          "affected_draws": 39,
+          "total_draws": 383,
+          "affected_share": 0.10182767624020887,
+          "threshold_value": 0.5134889448647088,
+          "valid_draws": 344,
+          "valid_draws_share": 0.8981723237597912,
+          "abs_cum_ex_summary": "{\"count\": 383, \"min\": 0.006989884003487407, \"p10\": 0.5134889448647088, \"median\": 2.466216835465838, \"p90\": 4.400187454983446, \"max\": 7.277653019039486}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2024_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2024-12-31",
+          "window_start_date": "2020-01-31",
+          "window_end_date": "2024-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "anchor_2024_12",
+          "horizon": 6,
+          "affected_draws": 39,
+          "total_draws": 383,
+          "affected_share": 0.10182767624020887,
+          "threshold_value": 0.3827145142632263,
+          "valid_draws": 344,
+          "valid_draws_share": 0.8981723237597912,
+          "abs_cum_ex_summary": "{\"count\": 383, \"min\": 0.034270807647391766, \"p10\": 0.3827145142632263, \"median\": 2.0299849423352234, \"p90\": 4.1151312245050145, \"max\": 9.998015184136705}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2024_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2024-12-31",
+          "window_start_date": "2020-01-31",
+          "window_end_date": "2024-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "anchor_2024_12",
+          "horizon": 12,
+          "affected_draws": 39,
+          "total_draws": 383,
+          "affected_share": 0.10182767624020887,
+          "threshold_value": 0.40754515122203094,
+          "valid_draws": 344,
+          "valid_draws_share": 0.8981723237597912,
+          "abs_cum_ex_summary": "{\"count\": 383, \"min\": 0.003350148568792677, \"p10\": 0.40754515122203094, \"median\": 2.0040179964294245, \"p90\": 4.638622491761719, \"max\": 11.746287550714134}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2024_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2024-12-31",
+          "window_start_date": "2020-01-31",
+          "window_end_date": "2024-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "anchor_2024_12",
+          "horizon": 24,
+          "affected_draws": 39,
+          "total_draws": 383,
+          "affected_share": 0.10182767624020887,
+          "threshold_value": 0.45141151436142085,
+          "valid_draws": 344,
+          "valid_draws_share": 0.8981723237597912,
+          "abs_cum_ex_summary": "{\"count\": 383, \"min\": 0.008084099544247866, \"p10\": 0.45141151436142085, \"median\": 2.531547513279254, \"p90\": 6.530197039472442, \"max\": 18.162620223364367}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2024_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2024-12-31",
+          "window_start_date": "2020-01-31",
+          "window_end_date": "2024-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "secondary",
+          "is_primary_horizon": false
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "anchor_2024_12",
+          "horizon": 3,
+          "affected_draws": 39,
+          "total_draws": 383,
+          "affected_share": 0.10182767624020887,
+          "threshold_value": 0.5134889448647088,
+          "valid_draws": 344,
+          "valid_draws_share": 0.8981723237597912,
+          "abs_cum_ex_summary": "{\"count\": 383, \"min\": 0.006989884003487407, \"p10\": 0.5134889448647088, \"median\": 2.466216835465838, \"p90\": 4.400187454983446, \"max\": 7.277653019039486}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2024_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2024-12-31",
+          "window_start_date": "2020-01-31",
+          "window_end_date": "2024-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "anchor_2024_12",
+          "horizon": 6,
+          "affected_draws": 39,
+          "total_draws": 383,
+          "affected_share": 0.10182767624020887,
+          "threshold_value": 0.3827145142632263,
+          "valid_draws": 344,
+          "valid_draws_share": 0.8981723237597912,
+          "abs_cum_ex_summary": "{\"count\": 383, \"min\": 0.034270807647391766, \"p10\": 0.3827145142632263, \"median\": 2.0299849423352234, \"p90\": 4.1151312245050145, \"max\": 9.998015184136705}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2024_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2024-12-31",
+          "window_start_date": "2020-01-31",
+          "window_end_date": "2024-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "anchor_2024_12",
+          "horizon": 12,
+          "affected_draws": 39,
+          "total_draws": 383,
+          "affected_share": 0.10182767624020887,
+          "threshold_value": 0.40754515122203094,
+          "valid_draws": 344,
+          "valid_draws_share": 0.8981723237597912,
+          "abs_cum_ex_summary": "{\"count\": 383, \"min\": 0.003350148568792677, \"p10\": 0.40754515122203094, \"median\": 2.0040179964294245, \"p90\": 4.638622491761719, \"max\": 11.746287550714134}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2024_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2024-12-31",
+          "window_start_date": "2020-01-31",
+          "window_end_date": "2024-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "anchor_2024_12",
+          "horizon": 24,
+          "affected_draws": 39,
+          "total_draws": 383,
+          "affected_share": 0.10182767624020887,
+          "threshold_value": 0.45141151436142085,
+          "valid_draws": 344,
+          "valid_draws_share": 0.8981723237597912,
+          "abs_cum_ex_summary": "{\"count\": 383, \"min\": 0.008084099544247866, \"p10\": 0.45141151436142085, \"median\": 2.531547513279254, \"p90\": 6.530197039472442, \"max\": 18.162620223364367}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "anchor_2024_12",
+          "anchor_source": "fixed",
+          "anchor_end_date": "2024-12-31",
+          "window_start_date": "2020-01-31",
+          "window_end_date": "2024-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "secondary",
+          "is_primary_horizon": false
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "latest_available",
+          "horizon": 3,
+          "affected_draws": 157,
+          "total_draws": 1563,
+          "affected_share": 0.10044785668586052,
+          "threshold_value": 0.6749118249822716,
+          "valid_draws": 1406,
+          "valid_draws_share": 0.8995521433141395,
+          "abs_cum_ex_summary": "{\"count\": 1563, \"min\": 0.00155521273384851, \"p10\": 0.6749118249822716, \"median\": 2.616106990951142, \"p90\": 4.6515436839008135, \"max\": 7.935726449194105}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "latest_available",
+          "anchor_source": "latest_available",
+          "anchor_end_date": "2025-12-31",
+          "window_start_date": "2021-01-31",
+          "window_end_date": "2025-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "latest_available",
+          "horizon": 6,
+          "affected_draws": 157,
+          "total_draws": 1563,
+          "affected_share": 0.10044785668586052,
+          "threshold_value": 0.4409261076513171,
+          "valid_draws": 1406,
+          "valid_draws_share": 0.8995521433141395,
+          "abs_cum_ex_summary": "{\"count\": 1563, \"min\": 0.0017474229099168626, \"p10\": 0.4409261076513171, \"median\": 2.1083663330638434, \"p90\": 4.186736194901661, \"max\": 7.842044838880191}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "latest_available",
+          "anchor_source": "latest_available",
+          "anchor_end_date": "2025-12-31",
+          "window_start_date": "2021-01-31",
+          "window_end_date": "2025-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "latest_available",
+          "horizon": 12,
+          "affected_draws": 157,
+          "total_draws": 1563,
+          "affected_share": 0.10044785668586052,
+          "threshold_value": 0.41281375810837817,
+          "valid_draws": 1406,
+          "valid_draws_share": 0.8995521433141395,
+          "abs_cum_ex_summary": "{\"count\": 1563, \"min\": 0.005899041214867784, \"p10\": 0.41281375810837817, \"median\": 1.9175675363601692, \"p90\": 4.240588957641375, \"max\": 9.666106185224185}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "latest_available",
+          "anchor_source": "latest_available",
+          "anchor_end_date": "2025-12-31",
+          "window_start_date": "2021-01-31",
+          "window_end_date": "2025-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_DENOM_SMALL",
+          "regime": "latest_available",
+          "horizon": 24,
+          "affected_draws": 157,
+          "total_draws": 1563,
+          "affected_share": 0.10044785668586052,
+          "threshold_value": 0.364132092383143,
+          "valid_draws": 1406,
+          "valid_draws_share": 0.8995521433141395,
+          "abs_cum_ex_summary": "{\"count\": 1563, \"min\": 0.012650745450605698, \"p10\": 0.364132092383143, \"median\": 1.909517940890038, \"p90\": 4.683778436542464, \"max\": 11.980112807753258}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "latest_available",
+          "anchor_source": "latest_available",
+          "anchor_end_date": "2025-12-31",
+          "window_start_date": "2021-01-31",
+          "window_end_date": "2025-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "secondary",
+          "is_primary_horizon": false
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "latest_available",
+          "horizon": 3,
+          "affected_draws": 157,
+          "total_draws": 1563,
+          "affected_share": 0.10044785668586052,
+          "threshold_value": 0.6749118249822716,
+          "valid_draws": 1406,
+          "valid_draws_share": 0.8995521433141395,
+          "abs_cum_ex_summary": "{\"count\": 1563, \"min\": 0.00155521273384851, \"p10\": 0.6749118249822716, \"median\": 2.616106990951142, \"p90\": 4.6515436839008135, \"max\": 7.935726449194105}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "latest_available",
+          "anchor_source": "latest_available",
+          "anchor_end_date": "2025-12-31",
+          "window_start_date": "2021-01-31",
+          "window_end_date": "2025-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "latest_available",
+          "horizon": 6,
+          "affected_draws": 157,
+          "total_draws": 1563,
+          "affected_share": 0.10044785668586052,
+          "threshold_value": 0.4409261076513171,
+          "valid_draws": 1406,
+          "valid_draws_share": 0.8995521433141395,
+          "abs_cum_ex_summary": "{\"count\": 1563, \"min\": 0.0017474229099168626, \"p10\": 0.4409261076513171, \"median\": 2.1083663330638434, \"p90\": 4.186736194901661, \"max\": 7.842044838880191}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "latest_available",
+          "anchor_source": "latest_available",
+          "anchor_end_date": "2025-12-31",
+          "window_start_date": "2021-01-31",
+          "window_end_date": "2025-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "latest_available",
+          "horizon": 12,
+          "affected_draws": 157,
+          "total_draws": 1563,
+          "affected_share": 0.10044785668586052,
+          "threshold_value": 0.41281375810837817,
+          "valid_draws": 1406,
+          "valid_draws_share": 0.8995521433141395,
+          "abs_cum_ex_summary": "{\"count\": 1563, \"min\": 0.005899041214867784, \"p10\": 0.41281375810837817, \"median\": 1.9175675363601692, \"p90\": 4.240588957641375, \"max\": 9.666106185224185}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "latest_available",
+          "anchor_source": "latest_available",
+          "anchor_end_date": "2025-12-31",
+          "window_start_date": "2021-01-31",
+          "window_end_date": "2025-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "primary",
+          "is_primary_horizon": true
+        },
+        {
+          "warning_code": "WARN_ERPT_EFFECTIVE_SAMPLE",
+          "regime": "latest_available",
+          "horizon": 24,
+          "affected_draws": 157,
+          "total_draws": 1563,
+          "affected_share": 0.10044785668586052,
+          "threshold_value": 0.364132092383143,
+          "valid_draws": 1406,
+          "valid_draws_share": 0.8995521433141395,
+          "abs_cum_ex_summary": "{\"count\": 1563, \"min\": 0.012650745450605698, \"p10\": 0.364132092383143, \"median\": 1.909517940890038, \"p90\": 4.683778436542464, \"max\": 11.980112807753258}",
+          "timestamp": "2026-04-20T03:09:03.362263+00:00",
+          "anchor_id": "latest_available",
+          "anchor_source": "latest_available",
+          "anchor_end_date": "2025-12-31",
+          "window_start_date": "2021-01-31",
+          "window_end_date": "2025-12-31",
+          "status": "COMPLETED",
+          "horizon_role": "secondary",
+          "is_primary_horizon": false
+        }
+      ],
+      "warning_count": 32,
+      "caveats": [
+        "Phase 9 reported partial extension outputs.",
+        "Phase 9 extension contains partial outputs; completed extension surfaces are reported with caveats while incomplete rows remain visible in appendix tables.",
+        "Rolling persistence includes 246 incomplete rows."
+      ]
+    },
+    "robustness": {
+      "title": "Robustness Caveats",
+      "warning_rows": [],
+      "warning_count": 0,
+      "caveats": [
+        "fevd_dominance: FAILED (FEVD_DOMINANCE_THRESHOLD_NOT_MET: posterior median FEVD shares fell below 0.25 for monetary->i.)",
+        "stan_bvar_robustness: FAILED_RUNTIME_BACKEND (STAN_BACKEND_EXECUTION_FAILURE: Argument \"refresh\" must be a positive integer value, found 0.)"
+      ]
+    },
+    "brent": {
+      "title": "Brent Robustness Caveats",
+      "warning_rows": [],
+      "warning_count": 0,
+      "caveats": [
+        "Brent robustness branch is disabled for this run."
+      ]
+    }
+  },
+  "extension_input_caveats": [
+    "Phase 9 reported partial extension outputs."
+  ],
+  "monetary_identification_diagnosis": {
+    "phase": "phase10_final_reporting_package",
+    "run_id": "2000-neer",
+    "selected_transition_window": 1,
+    "source_artifacts": {
+      "selected_post_break_irfs": "irf/post_break_candidate_irfs/d_1.npz",
+      "phase4_diagnostics": "irf/irf_diagnostics.json",
+      "phase8_robustness_matrix": "reports/robustness_matrix.json"
+    },
+    "decision_context": {
+      "regime": "post_break_selected",
+      "decision_statistic": "median_share",
+      "description": "Descriptive diagnosis for the selected post-break monetary FEVD mapping."
+    },
+    "monetary_target_mapping": {
+      "shock_name": "monetary",
+      "variable_name": "i"
+    },
+    "accepted_structural_draw_count": 886,
+    "threshold_horizon": 12,
+    "threshold_value": 0.25,
+    "monetary_to_i_summary": {
+      "point_estimate": 0.06338560197081725,
+      "interval_lower": 0.020264517264237468,
+      "interval_upper": 0.1943197079413988,
+      "mean_share": 0.09948133265602921,
+      "median_share": 0.06338560197081725,
+      "min_share": 0.002338761042854225,
+      "max_share": 0.6351129444995299,
+      "pass_draw_count": 83,
+      "pass_draw_share": 0.09367945823927765
+    },
+    "i_owner_distribution": [
+      {
+        "shock_name": "supply",
+        "owner_draw_count": 82,
+        "owner_draw_share": 0.09255079006772009
+      },
+      {
+        "shock_name": "monetary",
+        "owner_draw_count": 18,
+        "owner_draw_share": 0.020316027088036117
+      },
+      {
+        "shock_name": "demand",
+        "owner_draw_count": 189,
+        "owner_draw_share": 0.21331828442437922
+      },
+      {
+        "shock_name": "fx",
+        "owner_draw_count": 597,
+        "owner_draw_share": 0.6738148984198645
+      }
+    ],
+    "monetary_cross_loading_summary": {
+      "pi": {
+        "variable_name": "pi",
+        "point_estimate": 0.11353081715463638,
+        "interval_lower": 0.025494161393980187,
+        "interval_upper": 0.30156236079425014,
+        "mean_share": 0.1593020584077654,
+        "median_share": 0.11353081715463638,
+        "min_share": 0.0008780162129890633,
+        "max_share": 0.8108087573441
+      },
+      "y": {
+        "variable_name": "y",
+        "point_estimate": 0.0710392273559913,
+        "interval_lower": 0.01486825542713016,
+        "interval_upper": 0.25620595771776383,
+        "mean_share": 0.13374592768355228,
+        "median_share": 0.0710392273559913,
+        "min_share": 0.0006078439841154062,
+        "max_share": 0.8908917353469595
+      },
+      "ex": {
+        "variable_name": "ex",
+        "point_estimate": 0.08529597244944562,
+        "interval_lower": 0.01798491312403786,
+        "interval_upper": 0.39990307439057865,
+        "mean_share": 0.18555978215443658,
+        "median_share": 0.08529597244944562,
+        "min_share": 0.0008337646043522453,
+        "max_share": 0.9180296010215034
+      }
+    },
+    "monetary_failure_summary": {
+      "below_threshold_draw_count": 803,
+      "below_threshold_draw_share": 0.9063205417607223,
+      "outcompeted_draw_count": 868,
+      "outcompeted_draw_share": 0.9796839729119639,
+      "competitor_gap_interval_lower": -0.6624325195230423,
+      "competitor_gap_interval_upper": -0.2851203737947835,
+      "median_competitor_gap": -0.4794687942405145,
+      "mean_competitor_gap": -0.468383350145595,
+      "cross_loading_outcomes": {
+        "pi": {
+          "exceeds_target_draw_count": 572,
+          "exceeds_target_draw_share": 0.6455981941309256
+        },
+        "y": {
+          "exceeds_target_draw_count": 460,
+          "exceeds_target_draw_share": 0.5191873589164786
+        },
+        "ex": {
+          "exceeds_target_draw_count": 531,
+          "exceeds_target_draw_share": 0.5993227990970654
+        }
+      }
+    },
+    "interpretation_flags": {
+      "monetary_target_not_dominant": true,
+      "thin_structural_draw_surface": false,
+      "fx_outcompetes_monetary_in_i": true,
+      "demand_outcompetes_monetary_in_i": false
+    },
+    "selected_candidate_quality_summary": {
+      "selection_score": {
+        "mean": 0.9498115286871993,
+        "min": -0.6911493638592081,
+        "max": 2.8584385004258253
+      },
+      "own_target_share_sum": {
+        "mean": 1.4709916260890419,
+        "min": 0.4074401193301681,
+        "max": 3.002767178441373
+      },
+      "primary_cross_loading_penalty": {
+        "mean": 0.3376346749599429,
+        "min": 0.01584808802923967,
+        "max": 1.3638183639083123
+      },
+      "secondary_cross_loading_penalty": {
+        "mean": 0.7341816897675979,
+        "min": 0.07717373548745894,
+        "max": 1.8037079231280786
+      },
+      "fx_to_ex_share": {
+        "mean": 0.5380435755932653,
+        "min": 0.002743307967931696,
+        "max": 0.9534436366825209
+      },
+      "demand_to_y_share": {
+        "mean": 0.39014005967919385,
+        "min": 0.0041384013112518245,
+        "max": 0.9496301065688858
+      },
+      "fx_to_y_share": {
+        "mean": 0.12624448075249253,
+        "min": 0.0011398740205297091,
+        "max": 0.6624413035465876
+      },
+      "demand_to_ex_share": {
+        "mean": 0.21139019420745045,
+        "min": 0.010741868595713506,
+        "max": 0.7854993534220649
+      },
+      "fx_demand_separation_gap": {
+        "mean": 0.590548960312516,
+        "min": -1.1604965730127832,
+        "max": 1.7308351060361118
+      }
+    },
+    "rotation_search_summary": {
+      "mean_attempts_used": 214.472,
+      "admissible_candidate_total": 16000,
+      "stable_candidate_total": 6869,
+      "mean_admissible_candidates_per_draw": 8.0,
+      "mean_admissible_candidates_per_sign_accepted_draw": 8.0,
+      "mean_stable_candidates_per_sign_accepted_draw": 3.4345,
+      "refinement_attempted_draw_count": 0,
+      "selected_from_refinement_draw_count": 0
+    }
+  },
+  "extension_caveat_flags": {
+    "baseline_only_mode": false,
+    "phase9_missing_or_invalid": false,
+    "phase9_partial": true,
+    "phase9_failed_no_outputs": false
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "exchange_rate_variant": "usdrub",
+  "exchange_rate_source_column": "RUBUSD",
+  "exchange_rate_formula": "+100 * Delta log(RUBUSD)",
+  "exchange_rate_positive_direction": "Positive ex means RUB depreciation; a higher RUBUSD level is a weaker RUB.",
+  "phase": "phase7_persistence_estimation",
+  "run_id": "2000-usdrub-brent",
+  "break_date": "2022-03",
+  "selected_transition_window": 1,
+  "phase7_status": "COMPLETED",
+  "failure_reason": null,
+  "configured_p_max": 12,
+  "configured_bootstrap_replications": 2000,
+  "base_seed": 20260308,
+  "phase7_assumption_reference": {
+    "path": ".agent/references/Phase7_Half_Life_And_Warning_Assumption_2026-03-16.md"
+  },
+  "phase7_method_assumption_reference": {
+    "path": ".agent/references/Phase7_Persistence_Method_Assumption_2026-03-16.md"
+  },
+  "input_contract": {
+    "required_input_artifacts": [
+      "data/transformed_panel.csv",
+      "models/transition_window_selection.json"
+    ],
+    "optional_continuity_artifacts_present": [
+      "erpt/erpt_results.json"
+    ],
+    "selected_transition_window": 1
+  },
+  "regime_statuses": [
+    {
+      "regime": "pre_break",
+      "sample_start_date": "2015-02-28",
+      "sample_end_date": "2022-02-28",
+      "row_count": 85,
+      "minimum_rows_for_ar1": 2,
+      "ar1_feasible": true,
+      "lower_bound_inclusive": null,
+      "upper_bound_exclusive": "2022-03-31",
+      "selected_transition_window": null,
+      "failure_reason": null
+    },
+    {
+      "regime": "post_break_selected",
+      "sample_start_date": "2022-04-30",
+      "sample_end_date": "2025-12-31",
+      "row_count": 45,
+      "minimum_rows_for_ar1": 2,
+      "ar1_feasible": true,
+      "lower_bound_inclusive": "2022-04-30",
+      "upper_bound_exclusive": null,
+      "selected_transition_window": 1,
+      "failure_reason": null
+    }
+  ],
+  "regime_results": [
+    {
+      "regime": "pre_break",
+      "estimation_executed": true,
+      "observed_sample": {
+        "regime": "pre_break",
+        "row_count": 85,
+        "ar1_coefficient": 0.5888444282330909,
+        "sum_ar_coefficients": 0.5888444282330909,
+        "half_life": 1.3088293118728875,
+        "selected_lag_order": 1,
+        "ar1_fit": {
+          "lag_order": 1,
+          "intercept": 0.17006476374317886,
+          "coefficients": [
+            0.5888444282330909
+          ],
+          "sample_size": 85,
+          "effective_observations": 84,
+          "bic": -281.13405568736835
+        },
+        "selected_ar_fit": {
+          "lag_order": 1,
+          "intercept": 0.17006476374317886,
+          "coefficients": [
+            0.5888444282330909
+          ],
+          "sample_size": 85,
+          "effective_observations": 84,
+          "bic": -281.13405568736835
+        }
+      },
+      "bootstrap_metadata": {
+        "base_seed": 20260308,
+        "executed_replication_count": 2000,
+        "configured_replication_count": 2000
+      },
+      "status": {
+        "regime": "pre_break",
+        "sample_start_date": "2015-02-28",
+        "sample_end_date": "2022-02-28",
+        "row_count": 85,
+        "minimum_rows_for_ar1": 2,
+        "ar1_feasible": true,
+        "lower_bound_inclusive": null,
+        "upper_bound_exclusive": "2022-03-31",
+        "selected_transition_window": null,
+        "failure_reason": null
+      },
+      "summary_records": [
+        {
+          "regime": "pre_break",
+          "metric_type": "ar1_coefficient",
+          "point_estimate": 0.5772039096334647,
+          "interval_lower": 0.5031393402434281,
+          "interval_upper": 0.6493312614094281,
+          "valid_draws_share": 1.0
+        },
+        {
+          "regime": "pre_break",
+          "metric_type": "sum_ar_coefficients",
+          "point_estimate": 0.577094200886805,
+          "interval_lower": 0.5031393402434281,
+          "interval_upper": 0.6495122221353334,
+          "valid_draws_share": 1.0
+        },
+        {
+          "regime": "pre_break",
+          "metric_type": "half_life",
+          "point_estimate": 1.2612773887915307,
+          "interval_lower": 1.0091122340927694,
+          "interval_upper": 1.6052049707117173,
+          "valid_draws_share": 1.0
+        }
+      ]
+    },
+    {
+      "regime": "post_break_selected",
+      "estimation_executed": true,
+      "observed_sample": {
+        "regime": "post_break_selected",
+        "row_count": 45,
+        "ar1_coefficient": 0.5909487471617941,
+        "sum_ar_coefficients": 0.7368296380938761,
+        "half_life": 1.3177052026760045,
+        "selected_lag_order": 2,
+        "ar1_fit": {
+          "lag_order": 1,
+          "intercept": 0.1896522643691446,
+          "coefficients": [
+            0.5909487471617941
+          ],
+          "sample_size": 45,
+          "effective_observations": 44,
+          "bic": -112.98672929582493
+        },
+        "selected_ar_fit": {
+          "lag_order": 2,
+          "intercept": 0.14204414669030693,
+          "coefficients": [
+            0.9098140082750358,
+            -0.17298437018115964
+          ],
+          "sample_size": 45,
+          "effective_observations": 43,
+          "bic": -130.66588167902214
+        }
+      },
+      "bootstrap_metadata": {
+        "base_seed": 20260308,
+        "executed_replication_count": 2000,
+        "configured_replication_count": 2000
+      },
+      "status": {
+        "regime": "post_break_selected",
+        "sample_start_date": "2022-04-30",
+        "sample_end_date": "2025-12-31",
+        "row_count": 45,
+        "minimum_rows_for_ar1": 2,
+        "ar1_feasible": true,
+        "lower_bound_inclusive": "2022-04-30",
+        "upper_bound_exclusive": null,
+        "selected_transition_window": 1,
+        "failure_reason": null
+      },
+      "summary_records": [
+        {
+          "regime": "post_break_selected",
+          "metric_type": "ar1_coefficient",
+          "point_estimate": 0.5276595941987599,
+          "interval_lower": 0.399270504156735,
+          "interval_upper": 0.6333187242777926,
+          "valid_draws_share": 1.0
+        },
+        {
+          "regime": "post_break_selected",
+          "metric_type": "sum_ar_coefficients",
+          "point_estimate": 0.6831620881745558,
+          "interval_lower": 0.5663924225361335,
+          "interval_upper": 0.7748490842883483,
+          "valid_draws_share": 1.0
+        },
+        {
+          "regime": "post_break_selected",
+          "metric_type": "half_life",
+          "point_estimate": 1.084221757503033,
+          "interval_lower": 0.7549668573917205,
+          "interval_upper": 1.5174590636470162,
+          "valid_draws_share": 1.0
+        }
+      ]
+    }
+  ],
+  "summary_records": [
+    {
+      "regime": "pre_break",
+      "metric_type": "ar1_coefficient",
+      "point_estimate": 0.5772039096334647,
+      "interval_lower": 0.5031393402434281,
+      "interval_upper": 0.6493312614094281,
+      "valid_draws_share": 1.0
+    },
+    {
+      "regime": "pre_break",
+      "metric_type": "sum_ar_coefficients",
+      "point_estimate": 0.577094200886805,
+      "interval_lower": 0.5031393402434281,
+      "interval_upper": 0.6495122221353334,
+      "valid_draws_share": 1.0
+    },
+    {
+      "regime": "pre_break",
+      "metric_type": "half_life",
+      "point_estimate": 1.2612773887915307,
+      "interval_lower": 1.0091122340927694,
+      "interval_upper": 1.6052049707117173,
+      "valid_draws_share": 1.0
+    },
+    {
+      "regime": "post_break_selected",
+      "metric_type": "ar1_coefficient",
+      "point_estimate": 0.5276595941987599,
+      "interval_lower": 0.399270504156735,
+      "interval_upper": 0.6333187242777926,
+      "valid_draws_share": 1.0
+    },
+    {
+      "regime": "post_break_selected",
+      "metric_type": "sum_ar_coefficients",
+      "point_estimate": 0.6831620881745558,
+      "interval_lower": 0.5663924225361335,
+      "interval_upper": 0.7748490842883483,
+      "valid_draws_share": 1.0
+    },
+    {
+      "regime": "post_break_selected",
+      "metric_type": "half_life",
+      "point_estimate": 1.084221757503033,
+      "interval_lower": 0.7549668573917205,
+      "interval_upper": 1.5174590636470162,
+      "valid_draws_share": 1.0
+    }
+  ],
+  "warnings": [
+    {
+      "warning_code": "WARN_PERSISTENCE_LP_UNRESOLVED",
+      "regime": null,
+      "metric_type": null,
+      "affected_draws": null,
+      "total_draws": null,
+      "affected_share": null,
+      "valid_draws": null,
+      "valid_draws_share": null,
+      "detail": "LP validation remains unresolved because the current repo does not yet provide a locked persistence target, a persisted structural shock series, and a sign-restriction draw-collapse rule.",
+      "timestamp": "2026-04-20T06:44:36.797580+00:00"
+    }
+  ],
+  "lp_validation": {
+    "phase": "phase7_persistence_estimation",
+    "run_id": "2000-usdrub-brent",
+    "lp_validation_status": "UNRESOLVED_METHODOLOGY",
+    "executed": false,
+    "reason": "LP validation remains unresolved because the current repo does not yet provide a locked persistence target, a persisted structural shock series, and a sign-restriction draw-collapse rule.",
+    "selected_transition_window": 1,
+    "missing_inputs": [
+      "persisted_structural_shock_series",
+      "time_varying_persistence_target",
+      "sign_restriction_draw_collapse_rule"
+    ],
+    "linked_issue_path": ".agent/reviews/phase-7-persistence-lp-integration-issue.md"
+  }
+}

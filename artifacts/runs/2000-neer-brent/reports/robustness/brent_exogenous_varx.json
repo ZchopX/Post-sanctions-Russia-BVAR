@@ -1,0 +1,184 @@
+{
+  "branch_id": "brent_exogenous_varx",
+  "selected_transition_window": 1,
+  "branch_result": {
+    "branch_id": "brent_exogenous_varx",
+    "status": "PASSED",
+    "failure_reason": null,
+    "selected_transition_window": 1,
+    "artifact_path": "reports/robustness/brent_exogenous_varx.json",
+    "diagnostic_summary": {
+      "lag_order": 2,
+      "ruonia_first_difference": false,
+      "nonlinear_mode": "none",
+      "pre_break_row_count": 85,
+      "post_break_row_count": 45,
+      "selected_transition_window": 1,
+      "pre_break_structural_draw_count": 1933,
+      "post_break_structural_draw_count": 797,
+      "selected_tightness": 0.3
+    }
+  },
+  "specification": {
+    "lag_order": 2,
+    "ruonia_first_difference": false,
+    "ruonia_own_first_lag_prior_mean": 1.0,
+    "nonlinear_mode": "none",
+    "nonlinear_regressor_labels": [],
+    "exogenous_variable_name": "brent_exog",
+    "exogenous_lag_labels": [
+      "brent_exog_lag1",
+      "brent_exog_lag2"
+    ],
+    "exogenous_tightness_multiplier": 1.0,
+    "exogenous_transform": "diff_log_100"
+  },
+  "pre_break": {
+    "sample_start_date": "2015-02-28",
+    "sample_end_date": "2022-02-28",
+    "row_count": 85,
+    "effective_rows_after_lags": 83,
+    "regressor_count": 11,
+    "adequacy_status": "OK",
+    "draw_count": 2000,
+    "regressor_labels": [
+      "const",
+      "pi_lag1",
+      "i_lag1",
+      "y_lag1",
+      "ex_lag1",
+      "pi_lag2",
+      "i_lag2",
+      "y_lag2",
+      "ex_lag2",
+      "brent_exog_lag1",
+      "brent_exog_lag2"
+    ],
+    "selected_tightness": 0.3,
+    "selected_log_marginal_likelihood": -402.60828869258626,
+    "innovation_scales": {
+      "pi": 0.1744881928361517,
+      "i": 0.3527137861958018,
+      "y": 0.8659937352495405,
+      "ex": 3.5281256555748017
+    },
+    "ruonia_own_first_lag_prior_mean": 1.0,
+    "structural_summary": {
+      "reduced_form_draw_count": 2000,
+      "sign_accepted_draw_count": 2000,
+      "sign_rejected_draw_count": 0,
+      "stability_pass_draw_count": 1933,
+      "stability_rejected_draw_count": 67,
+      "sign_acceptance_rate": 1.0,
+      "stability_pass_rate": 0.9665,
+      "conditional_stability_pass_rate_given_sign_acceptance": 0.9665,
+      "zero_acceptance_flag": false,
+      "rotation_search_summary": {
+        "mean_attempts_used": 191.4485,
+        "admissible_candidate_total": 16000,
+        "stable_candidate_total": 15421,
+        "mean_admissible_candidates_per_sign_accepted_draw": 8.0,
+        "mean_stable_candidates_per_sign_accepted_draw": 7.7105,
+        "refinement_attempted_draw_count": 1
+      },
+      "selected_candidate_quality_summary": {
+        "selection_score_mean": 1.0731182935063641,
+        "fx_to_ex_share_mean": 0.49529935041455403,
+        "demand_to_y_share_mean": 0.3993708587953282,
+        "fx_to_y_share_mean": 0.10792031106469467,
+        "demand_to_ex_share_mean": 0.2543115634719447
+      }
+    }
+  },
+  "post_break_selected": {
+    "sample_start_date": "2022-04-30",
+    "sample_end_date": "2025-12-31",
+    "row_count": 45,
+    "effective_rows_after_lags": 41,
+    "regressor_count": 11,
+    "adequacy_status": "OK",
+    "draw_count": 2000,
+    "regressor_labels": [
+      "const",
+      "pi_lag1",
+      "i_lag1",
+      "y_lag1",
+      "ex_lag1",
+      "pi_lag2",
+      "i_lag2",
+      "y_lag2",
+      "ex_lag2",
+      "brent_exog_lag1",
+      "brent_exog_lag2"
+    ],
+    "selected_tightness": 0.3,
+    "selected_log_marginal_likelihood": -402.60828869258626,
+    "innovation_scales": {
+      "pi": 0.1744881928361517,
+      "i": 0.3527137861958018,
+      "y": 0.8659937352495405,
+      "ex": 3.5281256555748017
+    },
+    "ruonia_own_first_lag_prior_mean": 1.0,
+    "structural_summary": {
+      "reduced_form_draw_count": 2000,
+      "sign_accepted_draw_count": 2000,
+      "sign_rejected_draw_count": 0,
+      "stability_pass_draw_count": 797,
+      "stability_rejected_draw_count": 1203,
+      "sign_acceptance_rate": 1.0,
+      "stability_pass_rate": 0.3985,
+      "conditional_stability_pass_rate_given_sign_acceptance": 0.3985,
+      "zero_acceptance_flag": false,
+      "rotation_search_summary": {
+        "mean_attempts_used": 197.984,
+        "admissible_candidate_total": 16000,
+        "stable_candidate_total": 6154,
+        "mean_admissible_candidates_per_sign_accepted_draw": 8.0,
+        "mean_stable_candidates_per_sign_accepted_draw": 3.077,
+        "refinement_attempted_draw_count": 0
+      },
+      "selected_candidate_quality_summary": {
+        "selection_score_mean": 0.9148368485269924,
+        "fx_to_ex_share_mean": 0.5129608780062743,
+        "demand_to_y_share_mean": 0.37147238598022686,
+        "fx_to_y_share_mean": 0.1323994522575836,
+        "demand_to_ex_share_mean": 0.2125287482967221
+      }
+    }
+  },
+  "variable_order": [
+    "pi",
+    "i",
+    "y",
+    "ex"
+  ],
+  "shock_order": [
+    "supply",
+    "monetary",
+    "demand",
+    "fx"
+  ],
+  "exogenous_series": {
+    "series_name": "brent_exog",
+    "source_column": "Brent",
+    "transform": "diff_log_100",
+    "row_count": 132,
+    "non_missing_row_count": 128,
+    "sample_start_date": "2015-01-31",
+    "sample_end_date": "2025-12-31"
+  },
+  "artifact_paths": {
+    "detail_json": "reports/robustness/brent_exogenous_varx.json",
+    "structural_surfaces": {
+      "pre_break": "reports/robustness/brent_exogenous_varx/pre_break_structural_irfs.npz",
+      "post_break_selected": "reports/robustness/brent_exogenous_varx/post_break_selected_structural_irfs.npz"
+    },
+    "brent_erpt": {
+      "results_json": "reports/robustness/brent_exogenous_varx/erpt/brent_erpt_results.json",
+      "summary_csv": "reports/robustness/brent_exogenous_varx/erpt/brent_erpt_summary_table.csv",
+      "warning_csv": "reports/robustness/brent_exogenous_varx/erpt/brent_erpt_warning_log.csv",
+      "draws_npz": "reports/robustness/brent_exogenous_varx/erpt/brent_erpt_draws.npz"
+    }
+  }
+}
